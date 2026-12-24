@@ -55,8 +55,8 @@ const stuecke = computed(() => {
         </tr>
       </tbody>
     </table>
-    <svg v-else-if="art === 'saeulen'" :viewBox="`0 0 ${BREITE} ${hoehe + 40}`" aria-hidden="true">
-      <text x="2" y="10" class="dg-achsentext">{{ zaehlt }}</text>
+    <svg v-else-if="art === 'saeulen'" :viewBox="`0 -16 ${BREITE} ${hoehe + 56}`" aria-hidden="true">
+      <text x="2" y="-2" class="dg-achsentext">{{ zaehlt }}</text>
       <line v-for="v in linien" :key="v" x1="34" x2="314" :y1="y(v) + 8" :y2="y(v) + 8" class="dg-linie" />
       <text v-for="v in achse" :key="v" x="30" :y="y(v) + 12" class="dg-zahl" text-anchor="end">{{ v }}</text>
       <g v-for="(k, i) in kategorien" :key="k">

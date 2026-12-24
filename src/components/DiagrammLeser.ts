@@ -162,7 +162,9 @@ export function generate(seed: number, props: Props): Task {
   }
   // aussage: stimmt, stimmt nicht oder dazu sagt das Diagramm nichts
   const wahl = Math.floor(next() * 3);
-  const [hoch, tief] = (d.werte[a] as number) > (d.werte[b] as number) ? [a, b] : [b, a];
+  // Zwei Gruppen mit verschiedenen Werten: bei gleichen wäre keiner der beiden Sätze wahr.
+  const c = reihe.find((i) => d.werte[i] !== d.werte[a]) ?? b;
+  const [hoch, tief] = (d.werte[a] as number) > (d.werte[c] as number) ? [a, c] : [c, a];
   const satz =
     wahl === 2
       ? (thema.nichts[Math.floor(next() * thema.nichts.length)] as string)

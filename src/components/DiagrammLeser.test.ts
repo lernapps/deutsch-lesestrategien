@@ -75,3 +75,14 @@ test("die eingetippte Zahl wird mit Komma, Punkt und Leerzeichen gelesen", () =>
   expect(gelesen("12,0")).toBe(12);
   expect(Number.isNaN(gelesen("zwölf"))).toBe(true);
 });
+
+test("Kreis-Aussagen vergleichen nie zwei gleich große Stücke", () => {
+  for (let seed = 1; seed <= 600; seed++) {
+    const task = generate(seed, props("kreis", "aussage"));
+    if (task.richtig === "nichts") continue;
+    const satz = task.text.match(/„([^“]+)“.*„([^“]+)“/);
+    if (satz === null) continue;
+    const wert = (k: string) => task.daten.werte[task.daten.kategorien.indexOf(k)];
+    expect(wert(satz[1] as string), String(seed)).not.toBe(wert(satz[2] as string));
+  }
+});
