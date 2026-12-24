@@ -2,3 +2,11 @@
 title: Sachtexte lesen
 summary: Du nutzt die Bauteile eines Sachtextes, um Informationen zu finden.
 pages: [bauteile, informationen-finden]
+selfAssessment:
+  pages:
+    - exercises:
+        - /sachtexte/bauteile/#bt-sortieren
+        - /sachtexte/bauteile/#bt-sortieren
+    - exercises:
+        - /sachtexte/bauteile/#bt-zweck
+        - /sachtexte/bauteile/#bt-ordnen

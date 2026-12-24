@@ -2,3 +2,11 @@
 title: Tabellen und Diagramme lesen
 summary: Du liest Zahlen aus Tabellen, Säulen, Balken und Kreisen ab.
 pages: [tabellen, saeulen-und-balken, kreisdiagramme]
+selfAssessment:
+  pages:
+    - exercises:
+        - /diagramme/tabellen/#tb-lesen
+        - /diagramme/tabellen/#tb-lesen
+    - exercises:
+        - /diagramme/saeulen-und-balken/#sb-saeulen
+        - /diagramme/kreisdiagramme/#kd-anteil

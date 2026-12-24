@@ -53,7 +53,7 @@ Lernlandkarte, Bauauftrag #1487, Regeln #488, Konzept K-16 (`docs/konzepte/` in 
 
 ## Adding a chapter or round
 
-1. Baustein auf der Karte, Strang prüfen; Karte nicht ändern. 2. Fakten prüfen. 3. Texte in `src/data/` bzw. `src/texts/`. 4. Seite nach Muster `src/markieren-und-gliedern/schluesselwoerter.yaml`, in `chapter.yaml` und `app.yaml` eintragen. 5. `npx --no -- lernapps check`, Commit.
+1. Baustein auf der Karte, Strang prüfen; Karte nicht ändern. 2. Fakten prüfen. 3. Texte in `src/data/` bzw. `src/texts/`. 4. Seite nach Muster `src/markieren-und-gliedern/schluesselwoerter.yaml`, in `chapter.yaml` und `app.yaml` eintragen. 5. Eine bis drei ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (nur Aufgaben, die ohne ihre Seite verständlich sind). 6. `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
