@@ -152,6 +152,17 @@ blocks:
             correct: false
             info: "Der Anfang spielt keine Rolle."
         explanation: "Die Kernaussage muss den ganzen Text tragen."
+      - type: matching
+        id: kw-paare
+        text: "Was passt zu welcher Kernaussage?"
+        pairs:
+          - left: "„Ein Tier frisst Würmer, Insekten und Beeren.“"
+            right: "Amseln fressen Verschiedenes."
+          - left: "„Ein Tier atmet ohne Lunge durch die Haut.“"
+            right: "Der Regenwurm braucht eine feuchte Haut."
+          - left: "„Ein Tier staut Wasser vor seiner Burg.“"
+            right: "Der Biber sichert den Eingang seiner Wohnung."
+        explanation: "Die Kernaussage fasst zusammen, was der Satz im Ganzen bedeutet."
       - type: text
         text: |
           Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.

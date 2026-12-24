@@ -174,6 +174,15 @@ blocks:
             correct: false
             info: "Das Thema ist Schule, die Gedanken sind verschieden."
         explanation: "Ein Thema kann mehrere Gedanken enthalten."
+      - type: ordering
+        id: sa-reihe
+        text: "Ein Text über einen Garten hat vier Abschnitte. Er beginnt im Frühling und endet im Winter. Ordne die Überschriften."
+        items:
+          - "Säen im Frühling"
+          - "Gießen im Sommer"
+          - "Ernten im Herbst"
+          - "Ruhe im Winter"
+        explanation: "Überschriften zeigen auch den Gang des Textes."
       - type: text
         text: |
           Du kannst jetzt gliedern. Als Nächstes setzt du Marker und Schere zusammen ein.
