@@ -111,7 +111,7 @@ blocks:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
           auftraege: { data: leseauftraege }
-          stand: 1
+          stand: 2
           texte:
             frage: Welches Werkzeug hilft dir hier?
             falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
@@ -119,10 +119,10 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: vorwissen
+              answer: technik
           rejected:
             - seed: 1
-              answer: nicht-vorwissen
+              answer: nicht-technik
       - type: open-task
         id: ta-offen
         task: |
@@ -145,4 +145,4 @@ blocks:
           Materialliste gezielt. Schließlich lese ich die Schritte genau, weil sonst etwas falsch zusammenkommt.
       - type: text
         text: |
-          Damit ist das Fach „Vor dem Lesen“ voll. Im nächsten Kapitel liest du mit dem Marker und der Schere.
+          Damit ist das Fach „Vor dem Lesen“ voll. Im nächsten Kapitel arbeitest du beim Lesen mit dem Text.

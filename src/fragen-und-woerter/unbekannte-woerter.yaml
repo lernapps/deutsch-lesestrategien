@@ -61,7 +61,7 @@ blocks:
         props:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
-          stand: 3
+          stand: 6
           neu: neu
           hilft: Hilft dir,
           diese: "woerterbuch"
@@ -78,7 +78,7 @@ blocks:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
           auftraege: { data: leseauftraege }
-          stand: 3
+          stand: 6
           texte:
             frage: Welches Werkzeug hilft dir hier?
             falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"

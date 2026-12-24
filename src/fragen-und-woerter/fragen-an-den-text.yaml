@@ -71,7 +71,7 @@ blocks:
         props:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
-          stand: 3
+          stand: 5
           neu: neu
           hilft: Hilft dir,
           diese: "fragezeichen"
@@ -88,7 +88,7 @@ blocks:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
           auftraege: { data: leseauftraege }
-          stand: 3
+          stand: 5
           texte:
             frage: Welches Werkzeug hilft dir hier?
             falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
@@ -96,10 +96,10 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: woerterbuch
+              answer: fragezeichen
           rejected:
             - seed: 1
-              answer: nicht-woerterbuch
+              answer: nicht-fragezeichen
       - type: vue-component
         id: fr-sortieren
         component: Sortieren

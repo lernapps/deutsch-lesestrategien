@@ -62,20 +62,20 @@ blocks:
       - type: text
         text: |
           Das Werkzeug dazu heißt **Marker**. Er liegt im Lese-Werkzeugkasten: Hier siehst du, was du bisher darin hast.
-          „neu“ kommt auf dieser Seite dazu. Die **Schere** nutzt du auf der nächsten Seite. Das Fach „Nach dem Lesen“
+          „neu“ kommt auf dieser Seite dazu. Das Fach „Nach dem Lesen“
           füllt sich später.
       - type: vue-component
         component: WerkzeugkastenAnzeige
         props:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
-          stand: 2
+          stand: 3
           neu: neu
           hilft: Hilft dir,
           diese: marker
         nojs: |
           Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der
-          Marker (wenige Wörter hervorheben), außerdem die Schere (Text in Abschnitte teilen).
+          Marker (wenige Wörter hervorheben).
   - type: section
     id: uebung
     title: Übung
@@ -87,7 +87,7 @@ blocks:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
           auftraege: { data: leseauftraege }
-          stand: 2
+          stand: 3
           texte:
             frage: Welches Werkzeug hilft dir hier?
             falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
@@ -95,13 +95,14 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: schere
+              answer: marker
           rejected:
             - seed: 1
-              answer: marker
+              answer: nicht-marker
       - type: single-choice
         id: sw-keine
-        text: "„Igel halten keine Winterruhe, sondern Winterschlaf.“ Mia streicht „keine“, weil es so klein ist. Was stimmt?"
+        text: "„Igel halten keine Winterruhe, sondern Winterschlaf.“ Mia streicht „keine“, weil es so klein ist. Was
+          stimmt?"
         options:
           - text: Mia hat recht, kleine Wörter sind nie Schlüsselwörter.
             correct: false
@@ -118,7 +119,8 @@ blocks:
         explanation: Verneinungen wie „nicht“ und „kein“ markierst du immer mit.
       - type: multiple-choice
         id: sw-wann
-        text: "„Im Herbst frisst der Igel viel, im Winter schläft er in seinem Laubnest.“ Ava will wissen, wann der Igel was tut. Welche Wörter markiert sie?"
+        text: "„Im Herbst frisst der Igel viel, im Winter schläft er in seinem Laubnest.“ Ava will wissen, wann der Igel
+          was tut. Welche Wörter markiert sie?"
         options:
           - text: Herbst
             correct: true
@@ -141,7 +143,8 @@ blocks:
         explanation: Dein Leseziel entscheidet mit, welche Wörter wichtig sind.
       - type: single-choice
         id: sw-tim
-        text: "Satz: „Fledermäuse stoßen Rufe aus, die Menschen nicht hören.“ Tim markiert: Fledermäuse, Rufe, Menschen, hören. Morgen liest er nur diese Wörter. Was passiert?"
+        text: "Satz: „Fledermäuse stoßen Rufe aus, die Menschen nicht hören.“ Tim markiert: Fledermäuse, Rufe, Menschen,
+          hören. Morgen liest er nur diese Wörter. Was passiert?"
         options:
           - text: Er denkt, Menschen hören die Rufe.
             correct: true
@@ -166,8 +169,11 @@ blocks:
           meldungen: &meldungen
             unbeantwortet: Tippe zuerst die Wörter an, die den Sinn tragen.
             zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
-            verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern: Stimmt er dann noch?"
-            fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}: Lies ihn nur mit deinen Wörtern. Weißt du dann, wer oder was gemeint ist und was passiert?"
+            verneinung:
+              "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern: Stimmt
+              er dann noch?"
+            fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}: Lies ihn nur mit
+              deinen Wörtern. Weißt du dann, wer oder was gemeint ist und was passiert?"
             unnoetig: "„{wort}“ trägt hier nicht den Sinn. Sagt der Satz ohne dieses Wort noch dasselbe?"
             anzahl: "Prüfe die Zahl der Schnitte. Gesucht: {m}."
             grenze: "Der Schnitt nach Satz {satz} passt nicht. Worum geht es vor dem Strich, worum danach?"
@@ -189,4 +195,4 @@ blocks:
             - seed: 1
               answer: { woerter: ["0:0"], schnitte: [], titel: [] }
       - type: text
-        text: Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du einen Text mit der Schere in Abschnitte.
+        text: Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du einen Text in Abschnitte.

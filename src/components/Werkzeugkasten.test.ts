@@ -23,7 +23,7 @@ test("Daten: jeder Auftrag nennt ein Werkzeug, jedes Werkzeug ein Fach, Kennunge
 });
 
 test("viele Startwerte: nur Werkzeuge aus dem Kasten, immer gleich viele, Lösung richtig, falsch falsch", () => {
-  for (const stand of [1, 2, 3, 4, 5, 6]) {
+  for (const stand of [1, 2, 3, 4, 5, 6, 7, 8, 9]) {
     const p = props(stand);
     if (vorrat(p).length === 0) continue;
     for (let seed = 1; seed <= 200; seed++) {
@@ -37,8 +37,8 @@ test("viele Startwerte: nur Werkzeuge aus dem Kasten, immer gleich viele, Lösun
 });
 
 test("jede zweite Aufgabe übt ein Werkzeug des Standes, die Meldung nennt das gewählte und verrät nicht das richtige", () => {
-  const p = props(2);
-  const neu = new Set(["marker", "schere"]);
+  const p = props(3);
+  const neu = new Set(["marker"]);
   for (let seed = 1; seed <= 100; seed += 2) expect(neu.has(generate(seed, p).richtig)).toBe(true);
   const task = generate(1, p);
   const falsch = imKasten(p).find((w) => w.id !== task.richtig)!;

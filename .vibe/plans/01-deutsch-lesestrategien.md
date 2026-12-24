@@ -48,8 +48,8 @@ Kinder lernen, einen Text in drei Schritten zu lesen (vorher Ziel und Technik, d
 - Quellen, geöffnet: Lernlandkarte Deutsch (`map/deutsch.yaml` in lernapps/apps), Recherche `.vibe/research-deutsch.md` (Zeilen zu den 8 Bausteinen; KMK 4.3/4.4 und Lehrpläne dort zitiert, die Originale nicht selbst gelesen), Bauauftrag und Regeln im Spiegel `docs/konzepte/epic/`, K-16. Fakten der Übungstexte und Worterklärungen prüfe ich beim Schreiben an DWDS und weiteren Quellen (noch ungeprüft). Texte: selbst geschrieben, CC BY 4.0.
 - Offen: `TextMarker` neben `markingExercise` (K-16, offener Punkt 1), Entscheidung mit dem Plan.
 - Prüfungen (Sub-Agenten): Kind und Fach Deutsch auf der Musterseite und auf allen Seiten, Fable-Prüfer am Ende, danach Nachprüfung der geänderten Seiten. Funde behoben: falsche oder mehrdeutige Lösungsschlüssel („nicht/kein“, Zitate, Diagramm-Aussagen), Lücken zum Auftrag (Kap. 3–6), zu leichte Aufgaben, Sprache, Fakten. Die Korrekturen nach der Nachprüfung hat niemand mehr gespielt (nur Tests und Build).
-- Nicht umgesetzt: Werkzeugkasten fragt je Kapitel statt je Seite (Schere, Lesetechnik, Wörterbuch schon eine Seite früher); Bauteile-Aufgaben sind fest statt generiert; Lesetexte und Markierleiste von K-16 sind bei 360 px eng (Plattform).
-- Fakten: Worterklärungen (Kobel, Tornister, Biotop, Joppe) an DWDS; Tiere an NABU, ANL, FU Berlin, Planet Wissen, Spektrum, Greenpeace (Suchergebnisse, nicht alle Seiten geöffnet). Ungeprüft an Quelle: Klebzunge des Froschs.
+- Nicht umgesetzt: Bauteile-Aufgaben sind fest statt generiert; Lesetexte und Markierleiste von K-16 sind bei 360 px eng (Plattform).
+- Fakten: Worterklärungen (Kobel, Tornister, Biotop, Joppe) an DWDS; Tiere an NABU, ANL, FU Berlin, Planet Wissen, Spektrum, Greenpeace (Suchergebnisse, nicht alle Seiten geöffnet). Die ungeprüfte Klebzunge des Froschs ist gestrichen; Werkzeugkasten wächst je Seite (Orchestrator).
 
 ## Explore
 

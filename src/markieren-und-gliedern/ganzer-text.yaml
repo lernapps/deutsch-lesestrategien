@@ -52,7 +52,7 @@ blocks:
         props:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
-          stand: 2
+          stand: 4
           neu: neu
           hilft: Hilft dir,
           diese: "marker,schere"
@@ -69,7 +69,7 @@ blocks:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
           auftraege: { data: leseauftraege }
-          stand: 2
+          stand: 4
           texte:
             frage: Welches Werkzeug hilft dir hier?
             falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
@@ -233,8 +233,7 @@ blocks:
         id: gt-offen
         task: |
           Lies: „Frösche legen im Frühling Eier ins Wasser. Aus den Eiern schlüpfen Kaulquappen. Nach einigen
-          Wochen wachsen ihnen Beine. Der erwachsene Frosch geht an Land. Er fängt mit seiner klebrigen Zunge
-          Fliegen.“ Teile den Text in zwei Sinnabschnitte, gib jedem eine Überschrift und nenne je zwei
+          Wochen wachsen ihnen Beine. Der erwachsene Frosch geht an Land. Er frisst Fliegen und andere Insekten.“ Teile den Text in zwei Sinnabschnitte, gib jedem eine Überschrift und nenne je zwei
           Schlüsselwörter.
         points:
           - text: "Der Schnitt liegt dort, wo es nicht mehr um das Heranwachsen geht."

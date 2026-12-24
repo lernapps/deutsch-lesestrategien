@@ -94,10 +94,10 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: vorwissen
+              answer: erwartung
           rejected:
             - seed: 1
-              answer: nicht-vorwissen
+              answer: nicht-erwartung
       - type: vue-component
         id: lz-sortieren
         component: Sortieren

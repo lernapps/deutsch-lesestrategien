@@ -62,7 +62,7 @@ blocks:
         props:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
-          stand: 1
+          stand: 2
           neu: neu
           hilft: Hilft dir,
           diese: "technik"
@@ -79,7 +79,7 @@ blocks:
           werkzeuge: { data: werkzeuge }
           faecher: { data: faecher }
           auftraege: { data: leseauftraege }
-          stand: 1
+          stand: 2
           texte:
             frage: Welches Werkzeug hilft dir hier?
             falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
@@ -87,10 +87,10 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: vorwissen
+              answer: technik
           rejected:
             - seed: 1
-              answer: nicht-vorwissen
+              answer: nicht-technik
       - type: vue-component
         id: lt-sortieren
         component: Sortieren

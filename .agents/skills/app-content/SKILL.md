@@ -35,7 +35,7 @@ Einheiten-App `subject: deutsch`. Stränge: `lesen` (Kapitel 1–4), `texte-medi
 
 Komponenten in `src/components/` (Herkunft im Dateikopf). `Werkzeugkasten` und `WerkzeugkastenAnzeige` werden hier zuerst gebaut; `TextMarker`, `DiagrammLeser`, `DiagrammAnsicht` sind eigene; `Sortieren` und `Zufall` sind aus lernapps/deutsch-schreiben-planen-beschreiben (b8595fc) kopiert; `TextReader` und `MarkingExercise` sind K-16-Hüllen aus deutsch-maerchen-fabeln-sagen. Daten in `src/data/`, Texte für Kinder kommen über Props.
 
-- Werkzeug wählen: `Werkzeugkasten`, Aufgaben `src/data/leseauftraege.yaml`, Werkzeuge `src/data/werkzeuge.yaml` (Feld `ab`: Kapitel, ab dem das Werkzeug im Kasten liegt).
+- Werkzeug wählen: `Werkzeugkasten`, Aufgaben `src/data/leseauftraege.yaml`, Werkzeuge `src/data/werkzeuge.yaml` (Feld `ab` zählt die Seiten mit neuem Werkzeug von 1 bis 9; `stand` einer Seite ist die Zahl der letzten bis dahin, damit ein Werkzeug erst auf der Seite erscheint, die es einführt).
 - Markieren und Gliedern: `TextMarker`, Daten `src/data/markiertexte.yaml`: im Satz `*Pflichtwort*` und `~erlaubtes Wort~`, `grenzen` (Schnitt nach Satz n, mit erlaubten Nachbarstellen), je Abschnitt `titel` (richtig, zwei schwächere). Spielraum: ein weiteres Wort. Nichts vormarkiert.
 - Stelle zeigen: `MarkingExercise` (Zitate); ganzen Text lesen: `TextReader`. Auftrag nennt nur das Merkmal.
 - Zuordnen: `Sortieren` (Daten `src/data/sortieren.yaml`, Runde je Übung).
@@ -50,7 +50,7 @@ Werkzeugkasten und Diagramme als Komponenten (SVG, Farben nur aus den Variablen 
 
 ## Sources
 
-Lernlandkarte, Bauauftrag #1487, Regeln #488, Konzept K-16 (`docs/konzepte/` in lernapps/app-templates, Branch `konzepte/deutsch`). Übungstexte selbst geschrieben, CC BY 4.0. Fakten und Worterklärungen an DWDS und Lexika geprüft (Liste in `app.yaml` `sources`); Ungeprüftes wird nicht verwendet.
+Lernlandkarte, Bauauftrag #1487, Regeln #488, Konzept K-16 (`docs/konzepte/` in lernapps/app-templates, Branch `konzepte/deutsch`). Übungstexte selbst geschrieben, CC BY 4.0. Fakten und Worterklärungen an DWDS und Lexika geprüft (Frosch: NABU Grasfrosch) (Liste in `app.yaml` `sources`); Ungeprüftes wird nicht verwendet.
 
 ## Adding a chapter or round
 
