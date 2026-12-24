@@ -5,7 +5,7 @@
 import { computed, useId } from "vue";
 
 const props = defineProps<{
-  art: "tabelle" | "saeulen" | "balken" | "kreis";
+  art: "tabelle" | "saeulen" | "balken" | "kreis" | "beides";
   titel: string;
   zaehlt: string;
   kategorien: string[];
@@ -41,7 +41,7 @@ const stuecke = computed(() => {
 <template>
   <figure class="diagramm">
     <figcaption>{{ titel }}</figcaption>
-    <table v-if="art === 'tabelle'" class="dg-tabelle">
+    <table v-if="art === 'tabelle' || art === 'beides'" class="dg-tabelle">
       <thead>
         <tr>
           <th scope="col">{{ kategorie }}</th>
@@ -55,7 +55,7 @@ const stuecke = computed(() => {
         </tr>
       </tbody>
     </table>
-    <svg v-else-if="art === 'saeulen'" :viewBox="`0 -16 ${BREITE} ${hoehe + 56}`" aria-hidden="true">
+    <svg v-if="art === 'saeulen' || art === 'beides'" :viewBox="`0 -16 ${BREITE} ${hoehe + 56}`" aria-hidden="true">
       <text x="2" y="-2" class="dg-achsentext">{{ zaehlt }}</text>
       <line v-for="v in linien" :key="v" x1="34" x2="314" :y1="y(v) + 8" :y2="y(v) + 8" class="dg-linie" />
       <text v-for="v in achse" :key="v" x="30" :y="y(v) + 12" class="dg-zahl" text-anchor="end">{{ v }}</text>
@@ -83,7 +83,7 @@ const stuecke = computed(() => {
         <text x="86" :y="i * 40 + 25" class="dg-name" text-anchor="end">{{ k }}</text>
       </g>
     </svg>
-    <div v-else class="dg-kreis">
+    <div v-else-if="art === 'kreis'" class="dg-kreis">
       <svg viewBox="0 0 200 200" aria-hidden="true">
         <defs>
           <pattern :id="`${id}-1`" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -111,7 +111,7 @@ const stuecke = computed(() => {
         </li>
       </ul>
     </div>
-    <div v-if="art !== 'tabelle'" class="dg-vorlesen">
+    <div v-if="art !== 'tabelle' && art !== 'beides'" class="dg-vorlesen">
       <table>
         <caption>
           {{

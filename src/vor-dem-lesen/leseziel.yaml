@@ -17,7 +17,8 @@ blocks:
           Überschrift „Wie Kraken ihre Farbe wechseln“.
       - type: single-choice
         id: lz-einstieg
-        text: "Du willst nachher ein Plakat über Kraken machen. Was bringt dir vor dem Lesen am meisten?"
+        text: "Du willst nachher ein Plakat über Kraken machen. Was sagt dir vor dem Lesen am besten, worauf du achten
+          musst?"
         options:
           - text: "Mir überlegen, was auf das Plakat soll"
             correct: true

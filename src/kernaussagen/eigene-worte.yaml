@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Lies: „Der Regenwurm gräbt Gänge durch den Boden.“
+          Lies: „Im Herbst verstecken Eichhörnchen viele Nüsse.“
       - type: single-choice
         id: ew-einstieg
         text: "Im Satz steht: „Im Herbst verstecken Eichhörnchen viele Nüsse.“ Welcher Satz sagt dasselbe mit anderen
@@ -150,23 +150,38 @@ blocks:
             correct: false
             info: "Länge hilft nicht, wenn der Sinn nicht stimmt."
         explanation: "Prüfe: stimmt, kurz, eigene Worte."
+      - type: ordering
+        id: ew-zusammen
+        text: "Ein Text über den Regenwurm hat die Zwischenüberschriften „Atmen“, „Graben“ und „Düngen“. Ordne die drei
+          Sätze zur Zusammenfassung in dieser Reihenfolge."
+        items:
+          - "Der Regenwurm atmet durch seine feuchte Haut."
+          - "Er lockert die Erde, indem er Gänge anlegt."
+          - "Aus verrottetem Laub macht er Nährstoffe für Pflanzen."
+        explanation: "Die Zwischenüberschriften geben den Weg der Zusammenfassung vor."
       - type: open-task
         id: ew-offen
         task: |
-          Lies den Text über den Regenwurm im Kapitel „Beim Lesen markieren und gliedern“ oder denk an das, was
-          du über ihn weißt. Sage in zwei Sätzen mit eigenen Worten, was er für den Boden tut.
+          Lies den ganzen Text und geh mit deinem Werkzeugkasten durch: „Das Amselmännchen ist schwarz und hat
+          einen gelben Schnabel. Das Weibchen ist braun. / Amseln fressen Regenwürmer und Insekten. Im Herbst
+          picken sie Beeren. / Im Frühling baut das Weibchen ein Nest. Beide Eltern füttern die Küken.“
+          Schreibe: dein Leseziel, je Abschnitt eine Überschrift und die Kernaussage in zwei Sätzen.
         points:
-          - text: "Die Aussage stimmt: Gänge für Luft und Wasser, Dünger aus Laub."
-            source: /kernaussagen/kernaussage-waehlen/#regel
-          - text: "Du sagst das Wichtigste, nicht alle Einzelheiten."
+          - text: "Dein Leseziel sagt, wofür du den Text liest."
+            source: /vor-dem-lesen/leseziel/#regel
+          - text: "Drei Überschriften, die zum ganzen Abschnitt passen."
+            source: /markieren-und-gliedern/sinnabschnitte/#regel
+          - text: "Die Kernaussage nennt das Wichtigste, nicht jede Einzelheit."
             source: /kernaussagen/kernaussage-waehlen/#regel
           - text: "Du hast eigene Worte benutzt."
             source: /kernaussagen/eigene-worte/#regel
-          - text: "Zwei ganze Sätze."
-            kind: form
         solution: |
-          Regenwürmer lockern den Boden, sodass Luft und Regen hineinkommen. Weil sie Laub fressen, entsteht
-          guter Dünger für Pflanzen.
+          Leseziel: „Ich will wissen, wie Amseln leben.“
+
+          Überschriften: „Aussehen“, „Nahrung“, „Nachwuchs“.
+
+          Kernaussage: Amseln sehen je nach Geschlecht verschieden aus und fressen vieles. Ihre Jungen ziehen
+          beide Eltern groß.
       - type: text
         text: |
           Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtexte gebaut sind.

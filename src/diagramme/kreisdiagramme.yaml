@@ -110,7 +110,7 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
+            wertFalsch: "Such „{a}“ noch einmal."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
@@ -146,7 +146,7 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
+            wertFalsch: "Such „{a}“ noch einmal."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein

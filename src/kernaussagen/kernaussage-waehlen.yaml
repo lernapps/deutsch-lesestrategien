@@ -102,21 +102,21 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                k3: eng
-                g7: weit
-                k5: weit
                 k1: passt
-                k4: weit
+                k8: eng
+                k5: weit
+                k9: weit
                 k2: eng
+                g7: weit
           rejected:
             - seed: 1
               answer:
-                k3: weit
-                g7: weit
+                k1: eng
+                k8: eng
                 k5: weit
-                k1: passt
-                k4: weit
+                k9: weit
                 k2: eng
+                g7: weit
       - type: single-choice
         id: kw-biber
         text: "Zum Text über den Biber: „Er frisst nur Pflanzen, wohnt in einer Burg mit Eingang unter Wasser und staut
@@ -157,11 +157,11 @@ blocks:
         text: "Jeder kurze Text hat eine Kernaussage. Ordne zu."
         pairs:
           - left: "„Amseln fressen Würmer. Sie picken Insekten. Im Herbst holen sie sich Beeren.“"
-            right: "Amseln fressen ganz Verschiedenes."
+            right: "Ihre Nahrung ist sehr abwechslungsreich."
           - left: "„Amseln bauen ein Nest. Sie legen Eier. Beide Eltern füttern die Küken.“"
-            right: "Amseln ziehen ihre Jungen gemeinsam groß."
+            right: "Vater und Mutter ziehen den Nachwuchs groß."
           - left: "„Amselmännchen sind schwarz. Ihr Schnabel ist gelb. Die Weibchen sind braun.“"
-            right: "Männchen und Weibchen sehen verschieden aus."
+            right: "An der Farbe erkennt man, wer Männchen ist."
         explanation: "Die Kernaussage fasst alle Sätze eines Textes zusammen."
       - type: text
         text: |

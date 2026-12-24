@@ -18,6 +18,8 @@ blocks:
         blocks:
           - type: text
             text: |
+              Fast jedes Kind kennt den Igel. Aber wie lebt er wirklich?
+
               **Nahrung**
 
               Igel fressen vor allem Käfer, Würmer und andere kleine Tiere.
@@ -56,9 +58,19 @@ blocks:
     title: "Die Bauteile"
     blocks:
       - type: definition
-        term: Bauteile
-        explanation: "Die Teile eines Sachtextes, aus denen er zusammengesetzt ist, zum Beispiel Überschrift, Absatz und
-          Kasten."
+        term: Überschrift
+        explanation: "Sie nennt das Thema der ganzen Seite."
+      - type: definition
+        term: Einleitung
+        explanation: "Die ersten Sätze. Sie führen in das Thema hinein."
+      - type: text
+        text: Die **Zwischenüberschrift** kennst du schon. Hier nennt sie das Thema eines Abschnitts.
+      - type: definition
+        term: Bildunterschrift
+        explanation: "Sie erklärt, was ein Bild zeigt."
+      - type: definition
+        term: Kasten
+        explanation: "Er ergänzt den Text mit Zusatzwissen."
       - type: example
         title: "Beispiel"
         blocks:
@@ -123,21 +135,21 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                s1: suche
-                g9: zusatz
-                q1: zusatz
                 s2: suche
-                p1: bild
-                p2: bild
+                q2: zusatz
+                q1: zusatz
+                q3: zusatz
+                p3: bild
+                g9: zusatz
           rejected:
             - seed: 1
               answer:
-                s1: zusatz
-                g9: zusatz
+                s2: zusatz
+                q2: zusatz
                 q1: zusatz
-                s2: suche
-                p1: bild
-                p2: bild
+                q3: zusatz
+                p3: bild
+                g9: zusatz
       - type: matching
         id: bt-zweck
         text: "Was verrät dir welches Bauteil?"
@@ -151,6 +163,16 @@ blocks:
           - left: "Kasten"
             right: "eine Zusatzinformation"
         explanation: "Jedes Bauteil hat eine Aufgabe."
+      - type: ordering
+        id: bt-ordnen
+        text: "Die Teile einer Sachtext-Seite sind vertauscht. Bringe sie in die übliche Ordnung von oben nach unten."
+        items:
+          - "Überschrift: „Die Fledermaus“"
+          - "Einleitung: „Sie fliegt, aber sie ist kein Vogel.“"
+          - "Zwischenüberschrift: „Jagen bei Nacht“"
+          - "Absatz: „Mit Rufen findet sie Insekten.“"
+          - "Kasten: „Wusstest du? Sie schläft kopfüber.“"
+        explanation: "Erst Thema, dann Einstieg, dann Abschnitte, Zusatz am Ende."
       - type: single-choice
         id: bt-bild
         text: "Auf der Seite oben: Wo steht, ob Igel schwimmen können?"

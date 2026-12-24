@@ -119,8 +119,8 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                - from: 16
-                  to: 25
+                - from: 34
+                  to: 43
           rejected:
             - seed: 1
               answer:
@@ -135,6 +135,41 @@ blocks:
           - "„Durch den Winter“ genau lesen"
           - "Die Antwort mit dem Satz vergleichen"
         explanation: "Vom Wegweiser zum Satz."
+      - type: single-choice
+        id: if-kasten
+        text: "Wo im Text erfährst du, was aus einem vergessenen Nussversteck werden kann?"
+        options:
+          - text: "in der Einleitung"
+            correct: false
+            info: "Sie führt ins Thema ein und stellt eine Frage."
+          - text: "im Kasten „Wusstest du?“"
+            correct: true
+            info: "Dort steht das Zusatzwissen."
+          - text: "in der Bildunterschrift"
+            correct: false
+            info: "Sie sagt, was das Bild zeigt."
+          - text: "unter „Wo es wohnt“"
+            correct: false
+            info: "Dort geht es um den Kobel."
+        explanation: "Zusatzwissen steht oft in einem Kasten."
+      - type: single-choice
+        id: if-zwei
+        text: "Ein Kind sagt: „Das Eichhörnchen vergräbt Nüsse im Laub, und diese Vorräte findet es auch unter Schnee.“
+          Woher stammen die beiden Angaben?"
+        options:
+          - text: "beide aus der Einleitung"
+            correct: false
+            info: "Die Einleitung nennt weder Nüsse noch Schnee."
+          - text: "aus Bildunterschrift und „Durch den Winter“"
+            correct: true
+            info: "Das Vergraben im Laub steht beim Bild, der Schnee im Absatz."
+          - text: "beide aus „Was es frisst“"
+            correct: false
+            info: "Dort steht nur, was es frisst."
+          - text: "aus Kasten und Überschrift"
+            correct: false
+            info: "Im Kasten geht es um junge Bäume."
+        explanation: "Manche Antwort setzt du aus zwei Bauteilen zusammen."
       - type: single-choice
         id: if-winter
         text: "Was stimmt laut Text?"

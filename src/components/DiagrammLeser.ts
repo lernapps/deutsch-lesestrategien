@@ -21,7 +21,7 @@ export interface Daten {
   werte: number[];
 }
 
-export type Art = "tabelle" | "saeulen" | "balken" | "kreis";
+export type Art = "tabelle" | "saeulen" | "balken" | "kreis" | "beides";
 export type Frage = "wert" | "groesster" | "kleinster" | "unterschied" | "anteil" | "aussage";
 
 export interface Texte {
@@ -71,6 +71,8 @@ export interface Task {
   /** Leer bei Zahlen-Antworten. */
   optionen: Option[];
   richtig: string;
+  /** Die Gruppe, nach der bei „wert“ gefragt ist. */
+  a?: string | undefined;
 }
 
 export type Answer = string;
@@ -135,7 +137,7 @@ export function generate(seed: number, props: Props): Task {
   const werte = (x: Record<string, string>) => fuellen(t[frage], x);
   const vars = { a: kat(a), b: kat(b), zaehlt: d.zaehlt };
   if (frage === "wert") {
-    return { ...basis, text: werte(vars), optionen: [], richtig: zahlOderText(d.werte[a] as number) };
+    return { ...basis, a: kat(a), text: werte(vars), optionen: [], richtig: zahlOderText(d.werte[a] as number) };
   }
   if (frage === "unterschied") {
     const [hoch, tief] = (d.werte[a] as number) > (d.werte[b] as number) ? [a, b] : [b, a];
@@ -154,7 +156,10 @@ export function generate(seed: number, props: Props): Task {
   if (frage === "anteil") {
     // Nur Stücke, die genau einem der vier Sätze entsprechen.
     const moeglich = reihe.filter((i) => anteilArt(d.werte[i] as number) !== "zwischen");
-    const i = moeglich[0] ?? a;
+    // Erst eine der vorkommenden Arten ziehen, sonst überwiegt „ein Viertel“.
+    const arten = [...new Set(moeglich.map((i) => anteilArt(d.werte[i] as number)))];
+    const gesucht = arten[Math.floor(next() * arten.length)];
+    const i = moeglich.find((x) => anteilArt(d.werte[x] as number) === gesucht) ?? a;
     const namen = { haelfte: t.haelfte, viertel: t.viertel, mehr: t.mehrAlsHaelfte, weniger: t.wenigerAlsViertel };
     return {
       ...basis,
@@ -166,7 +171,10 @@ export function generate(seed: number, props: Props): Task {
   // aussage: stimmt, stimmt nicht oder dazu sagt das Diagramm nichts
   const wahl = Math.floor(next() * 3);
   // Zwei Gruppen mit verschiedenen Werten: bei gleichen wäre keiner der beiden Sätze wahr.
-  const c = reihe.find((i) => d.werte[i] !== d.werte[a]) ?? b;
+  // Im Kreis ohne Zahlen nur deutlich verschieden große Stücke vergleichen.
+  const abstand = props.art === "kreis" ? 15 : 1;
+  const passt = (i: number) => Math.abs((d.werte[i] as number) - (d.werte[a] as number)) >= abstand;
+  const c = reihe.find(passt) ?? b;
   const [hoch, tief] = (d.werte[a] as number) > (d.werte[c] as number) ? [a, c] : [c, a];
   const satz =
     wahl === 2
@@ -207,7 +215,7 @@ export function wrong(task: Task): Answer {
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (answer === undefined) return undefined;
   const t = props.texte;
-  if (task.frage === "wert") return t.wertFalsch;
+  if (task.frage === "wert") return fuellen(t.wertFalsch, { a: task.a ?? "", eingabe: answer });
   if (task.frage === "unterschied") return t.unterschiedFalsch;
   if (task.frage === "groesster" || task.frage === "kleinster") return t.extremFalsch;
   if (task.frage === "anteil") return t.anteilFalsch;

@@ -114,7 +114,7 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
+            wertFalsch: "Such die Zeile „{a}“ und lies in derselben Zeile weiter. Dort steht nicht {eingabe}."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
@@ -150,7 +150,7 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
+            wertFalsch: "Such die Zeile „{a}“ und lies in derselben Zeile weiter. Dort steht nicht {eingabe}."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
@@ -163,23 +163,41 @@ blocks:
           rejected:
             - seed: 1
               answer: falsch
+      - type: table
+        caption: Besuche im Tierpark Kleinwiesental (ausgedacht)
+        header: [Gehege, Mai, Juni]
+        rows:
+          - [Ziegen, "40", "70"]
+          - [Eulen, "55", "45"]
+          - [Otter, "60", "90"]
+      - type: number
+        id: tb-zwei
+        text: "Um wie viele Besuche ist das Gehege der Otter im Juni öfter besucht worden als im Mai?"
+        answer: 30
+        tolerance: 0
+        mistakes:
+          - answer: 90
+            message: Das ist die Zahl im Juni. Gefragt ist der Unterschied zum Mai.
+          - answer: 150
+            message: Du hast zusammengezählt. Gefragt ist der Unterschied.
+        explanation: "Zeile Otter, Spalten Mai und Juni: 90 minus 60 ist 30."
       - type: single-choice
-        id: tb-grund
-        text: "Was kann eine Tabelle mit Buchzahlen nicht sagen?"
+        id: tb-spalte
+        text: "Welches Gehege wurde in der Tabelle oben nur im Mai öfter besucht als im Juni?"
         options:
-          - text: "wie viele Bücher im Juni gelesen wurden"
+          - text: "die Ziegen"
             correct: false
-            info: "Das steht in der Zeile Juni."
-          - text: "in welchem Monat am wenigsten gelesen wurde"
-            correct: false
-            info: "Das liest du aus den Zahlen."
-          - text: "warum im Juni mehr gelesen wurde"
+            info: "Im Juni waren es mehr als im Mai."
+          - text: "die Eulen"
             correct: true
-            info: "Der Grund steht nicht in Zahlen."
-          - text: "wie groß der Unterschied zwischen Mai und Juli ist"
+            info: "Im Mai 55, im Juni 45."
+          - text: "die Otter"
             correct: false
-            info: "Das rechnest du aus zwei Zahlen."
-        explanation: "Zahlen zeigen, was ist, nicht warum."
+            info: "Im Juni waren es mehr als im Mai."
+          - text: "keines"
+            correct: false
+            info: "Vergleiche in jeder Zeile beide Spalten."
+        explanation: "Zeile wählen, dann zwei Spalten vergleichen."
       - type: text
         text: |
           Du liest Tabellen. Als Nächstes zeichnen Säulen und Balken die Zahlen.

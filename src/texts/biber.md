@@ -10,4 +10,4 @@ Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell. Seine
 
 Er frisst nur Pflanzen. Im Winter nagt er vor allem die Rinde von Bäumen.
 
-Oft wohnt er in einer Burg aus Ästen und Schlamm. Der Eingang liegt unter Wasser. Ist das Wasser zu flach, staut er es mit Dämmen.
+Oft wohnt er in einer Burg aus Ästen und Schlamm. Der Eingang liegt unter Wasser. Ist das Wasser zu flach, staut er es mit Dämmen, damit der Eingang unter Wasser bleibt.

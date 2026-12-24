@@ -19,7 +19,7 @@
     - "*Honigbienen* ~zeigen~ einander mit einem *Tanz*, wo es ~gutes~ *Futter* gibt."
     - "Die ~Tänzerin~ ~wackelt~ dabei ~heftig~ mit dem ~Hinterleib~."
     - "Die *Richtung*, in die sie beim ~Wackeln~ läuft, ~verrät~ den anderen den ~Weg~ zum Futter."
-    - "Je ~länger~ das *Wackeln* ~dauert~, desto *weiter* ist der ~Weg~."
+    - "Je *länger* das ~Wackeln~ ~dauert~, desto *weiter* ist der ~Weg~."
 # Zum Gliedern und für den ganzen Text. Fakten: NABU (Amsel, Biber, Eichhörnchen, Regenwurm), Greenpeace, Spektrum (Krake).
 - id: amsel
   titel: Die Amsel
@@ -38,7 +38,7 @@
     - titel: So sieht sie aus
       falsch:
         - { text: Der gelbe Schnabel, hinweis: "Nennt die Überschrift den ganzen Abschnitt oder nur eine Einzelheit?" }
-        - { text: Vögel im Winter, hinweis: "Kommt das in diesem Abschnitt überhaupt vor?" }
+        - { text: Alles über Vögel, hinweis: "Kommt das in diesem Abschnitt überhaupt vor?" }
     - titel: Was sie frisst
       falsch:
         - { text: Beeren im Herbst, hinweis: "Gilt das für den ganzen Abschnitt oder nur für einen Satz?" }
@@ -46,7 +46,7 @@
     - titel: Nachwuchs
       falsch:
         - { text: Das Nest, hinweis: "Nennt die Überschrift alles: Nest, Eier und Küken?" }
-        - { text: Eier zählen, hinweis: "Was passiert in den Sätzen noch alles?" }
+        - { text: Der Nestbau, hinweis: "Was passiert in den Sätzen noch alles?" }
 - id: biber
   titel: Der Biber
   saetze:
@@ -56,7 +56,7 @@
     - "Im Winter nagt er vor allem die Rinde von Bäumen."
     - "Oft wohnt er in einer Burg aus Ästen und Schlamm."
     - "Der Eingang liegt unter Wasser."
-    - "Ist das Wasser zu flach, staut er es mit Dämmen."
+    - "Ist das Wasser zu flach, staut er es mit Dämmen, damit der Eingang unter Wasser bleibt."
   grenzen:
     - { nach: 2 }
     - { nach: 4 }
@@ -72,7 +72,7 @@
     - titel: Wohnen und Bauen
       falsch:
         - { text: Der Eingang, hinweis: "Ist das ein Teil oder das Thema des ganzen Abschnitts?" }
-        - { text: Schwimmen lernen, hinweis: "Wovon handeln die drei Sätze?" }
+        - { text: Tiere am Wasser, hinweis: "Wovon handeln die drei Sätze?" }
 - id: krake
   titel: Der Krake
   saetze:
@@ -80,7 +80,7 @@
     - "Er hat *keine* *Knochen* und ~zwängt~ sich durch ~enge~ Spalten."
     - "Mit seinem harten *Schnabel* ~knackt~ er die ~Schalen~ von ~Krebsen~ und ~Muscheln~."
     - "Außerdem hat er ~drei~ *Herzen*."
-    - "Seine *Haut* kann in ~Sekunden~ ~Farbe~ und ~Muster~ *wechseln*."
+    - "Seine *Haut* kann in ~Sekunden~ *Farbe* und ~Muster~ *wechseln*."
     - "So *tarnt* er sich vor ~Feinden~ zwischen Steinen und Algen."
   grenzen:
     - { nach: 4 }
@@ -98,10 +98,10 @@
   saetze:
     - "Der *Regenwurm* hat *keine* *Lunge*, er *atmet* durch die *Haut*."
     - "Deshalb darf er *nicht* *austrocknen*."
-    - "Er ~lebt~ im Boden und ~gräbt~ dort lange *Gänge*."
-    - "Durch die Gänge ~gelangen~ *Luft* und Wasser in die Erde."
+    - "Er ~lebt~ im ~Boden~ und ~gräbt~ dort lange *Gänge*."
+    - "Durch die Gänge ~gelangen~ *Luft* und ~Wasser~ in die ~Erde~."
     - "~Außerdem~ zieht er altes *Laub* hinunter und ~frisst~ es."
-    - "Aus seinem Kot wird ~guter~ *Dünger* für ~Pflanzen~."
+    - "Aus seinem ~Kot~ wird ~guter~ *Dünger* für ~Pflanzen~."
   grenzen:
     - { nach: 2 }
   abschnitte:
@@ -112,4 +112,30 @@
     - titel: Was er für den Boden tut
       falsch:
         - { text: Sein Kot, hinweis: "Nennt das nur den letzten Satz oder alles?" }
-        - { text: Feinde des Wurms, hinweis: "Kommt ein Feind vor?" }
+        - { text: Tiere im Garten, hinweis: "Kommt ein Feind vor?" }
+- id: schulgarten
+  titel: Unser Schulgarten
+  saetze:
+    - "Hinter der Turnhalle liegt unser Schulgarten."
+    - "Dort wachsen Möhren, Salat und Erdbeeren."
+    - "In einer Ecke blühen Sonnenblumen."
+    - "Jeden Montag gießt die Gartengruppe die Beete."
+    - "Sie zupft auch das Unkraut heraus."
+    - "Im Sommer verkaufen wir die Ernte beim Schulfest."
+    - "Vom Geld kaufen wir neue Samen."
+  grenzen:
+    - { nach: 3 }
+    - { nach: 5 }
+  abschnitte:
+    - titel: Was im Garten wächst
+      falsch:
+        - { text: "Sonnenblumen", hinweis: "Nennt das alles, was in den Sätzen wächst?" }
+        - { text: "Unsere Schule", hinweis: "Geht es um die ganze Schule?" }
+    - titel: Die Pflege der Beete
+      falsch:
+        - { text: "Das Unkraut", hinweis: "Ist das nur ein Teil der Arbeit?" }
+        - { text: "Was Kinder montags tun", hinweis: "Kinder tun montags vieles. Worum geht es hier?" }
+    - titel: Was mit der Ernte passiert
+      falsch:
+        - { text: "Neue Samen", hinweis: "Passt das auch zum ersten Satz des Abschnitts?" }
+        - { text: "Das Schulfest", hinweis: "Geht es um das ganze Fest?" }

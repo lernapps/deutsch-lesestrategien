@@ -89,7 +89,7 @@ blocks:
           auswahl: krake
           modus: alles
           meldungen:
-            unbeantwortet: Tippe zuerst an, was gefragt ist.
+            unbeantwortet: "Markiere, schneide und wähle zu jedem Abschnitt eine Überschrift, was der Auftrag verlangt."
             zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
             verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern."
             fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}."
@@ -119,6 +119,7 @@ blocks:
                   - 2:3
                   - 3:4
                   - 4:1
+                  - 4:5
                   - 4:8
                   - 5:1
                 schnitte:
@@ -137,6 +138,7 @@ blocks:
                   - 2:3
                   - 3:4
                   - 4:1
+                  - 4:5
                   - 4:8
                   - 5:1
                 schnitte:
@@ -146,21 +148,21 @@ blocks:
                   - Tarnung durch Farbe
       - type: single-choice
         id: gt-ueber
-        text: "Ein Abschnitt erzählt, dass der Biber in einer Burg wohnt, dass ihr Eingang unter Wasser liegt und dass
-          er Dämme baut. Welche Überschrift passt?"
+        text: "Ein Abschnitt erzählt, dass Eichhörnchen im Herbst Nüsse verstecken, sie mit der Nase wiederfinden und
+          manche vergessen. Welche Überschrift passt?"
         options:
-          - text: "Was der Biber frisst"
+          - text: "Nüsse"
             correct: false
-            info: "Vom Fressen ist in diesen Sätzen keine Rede."
-          - text: "Wohnen und Bauen"
+            info: "Zu eng: Verstecken, Finden und Vergessen fehlen."
+          - text: "Der Vorrat für den Winter"
             correct: true
-            info: "Alle drei Aussagen handeln von seinem Zuhause und seinen Bauten."
-          - text: "Der Eingang"
+            info: "Alle drei Aussagen handeln vom Vorrat."
+          - text: "Tiere im Wald"
             correct: false
-            info: "Zu eng: Burg und Dämme fehlen."
-          - text: "Tiere am Wasser"
+            info: "Zu weit: Es geht um Eichhörnchen und ihre Verstecke."
+          - text: "Die Nase"
             correct: false
-            info: "Zu weit: Es geht nur um den Biber."
+            info: "Das ist nur ein Teil eines Satzes."
         explanation: "Die Überschrift nennt, was alle Sätze verbindet."
       - type: vue-component
         id: gt-wurm
@@ -170,7 +172,7 @@ blocks:
           auswahl: regenwurm
           modus: alles
           meldungen:
-            unbeantwortet: Tippe zuerst an, was gefragt ist.
+            unbeantwortet: "Markiere, schneide und wähle zu jedem Abschnitt eine Überschrift, was der Auftrag verlangt."
             zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
             verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern."
             fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}."
@@ -230,19 +232,24 @@ blocks:
       - type: open-task
         id: gt-offen
         task: |
-          Denk an den Text über den Regenwurm. Schreibe für jeden der zwei Sinnabschnitte eine eigene
-          Überschrift und je zwei Schlüsselwörter.
+          Lies: „Frösche legen im Frühling Eier ins Wasser. Aus den Eiern schlüpfen Kaulquappen. Nach einigen
+          Wochen wachsen ihnen Beine. Der erwachsene Frosch geht an Land. Er fängt mit seiner klebrigen Zunge
+          Fliegen.“ Teile den Text in zwei Sinnabschnitte, gib jedem eine Überschrift und nenne je zwei
+          Schlüsselwörter.
         points:
-          - text: "Zwei Überschriften, eine zum Atmen und eine zum Nutzen für den Boden."
+          - text: "Der Schnitt liegt dort, wo es nicht mehr um das Heranwachsen geht."
             source: /markieren-und-gliedern/sinnabschnitte/#regel
-          - text: "Je Abschnitt wenige Schlüsselwörter."
+          - text: "Jede Überschrift passt zum ganzen Abschnitt."
+            source: /markieren-und-gliedern/sinnabschnitte/#regel
+          - text: "Je Abschnitt nur wenige Schlüsselwörter."
             source: /markieren-und-gliedern/schluesselwoerter/#regel
-          - text: "Die Überschriften passen zum ganzen Abschnitt."
-            source: /markieren-und-gliedern/sinnabschnitte/#regel
         solution: |
-          Abschnitt 1: „Atmen ohne Lunge“ (Haut, atmet).
+          Schnitt nach dem dritten Satz (auch nach dem vierten ist er begründbar, wenn die Überschrift dazu
+          passt).
 
-          Abschnitt 2: „Helfer im Boden“ (Gänge, Dünger).
+          Abschnitt 1: „Vom Ei zur Kaulquappe mit Beinen“ (Eier, Kaulquappen).
+
+          Abschnitt 2: „Das Leben als Frosch“ (Land, Fliegen).
       - type: text
         text: |
           Du hast das Fach „Beim Lesen“ zur Hälfte gefüllt. Als Nächstes stellst du Fragen an den Text.

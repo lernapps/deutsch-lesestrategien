@@ -13,7 +13,7 @@
   zaehlt: Bücher
   kategorien: [Krimis, Sachbücher, Comics, Märchen]
   nichts:
-    - "Die meisten Kinder lesen am liebsten Comics."
+    - "Comics liest man schneller als Krimis."
     - "Die Sachbücher sind länger als die Krimis."
 - id: haustiere
   spalte: Haustier
@@ -21,7 +21,7 @@
   zaehlt: Tiere
   kategorien: [Hunde, Katzen, Fische, Hamster]
   nichts:
-    - "Katzen sind beliebter als Hunde, weil sie ruhiger sind."
+    - "Katzen sind ruhiger als Hunde."
     - "Die Kinder kümmern sich gut um ihre Tiere."
 - id: ausflug
   spalte: Ziel

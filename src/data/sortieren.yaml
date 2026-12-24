@@ -81,7 +81,7 @@
       }
     - id: g3
       fach: suchen
-      text: "Ein langer Kochtext: Du willst nur wissen, wie viele Eier hinein müssen."
+      text: "Ein langes Rezept: Du willst nur wissen, wie viele Eier hinein müssen."
       hinweis: "Liest du alles, oder suchst du eine Angabe?"
       grenzfall: "Ein Rezept liest man oft genau. Hier willst du aber nur eine Angabe, also suchst du gezielt."
     - id: g4
@@ -105,7 +105,7 @@
     - {
         id: f2,
         fach: eine,
-        text: "Was frisst der Biber im Winter besonders gern?",
+        text: "Was frisst der Biber im Winter vor allem?",
         hinweis: "Steht die Antwort in einem einzigen Satz?",
       }
     - {
@@ -117,7 +117,7 @@
     - {
         id: f4,
         fach: mehrere,
-        text: "Was frisst der Biber, und was davon besonders im Winter?",
+        text: "Was frisst der Biber, und was davon vor allem im Winter?",
         hinweis: "Reicht ein Satz, oder brauchst du zwei?",
       }
     - { id: f5, fach: nicht, text: "Wie alt wird ein Biber?", hinweis: "Suche im Text nach einer Zahl zum Alter." }
@@ -162,7 +162,7 @@
       }
     - id: g6
       fach: buch
-      text: "Zaunkönig"
+      text: "Der Zaunkönig wiegt nur etwa zehn Gramm."
       hinweis: "Führen die Teile des Wortes hier wirklich zum Ziel?"
       grenzfall: "Ein „Zaunkönig“ ist kein König, sondern ein kleiner Vogel. Hier täuschen die Wortbausteine. Schlag nach."
 - id: kern
@@ -174,6 +174,20 @@
     - { id: eng, name: Zu eng }
     - { id: weit, name: Zu weit }
   karten:
+    - {
+        id: k6,
+        fach: passt,
+        text: "Durch Würmer wird der Boden luftig und fruchtbar.",
+        hinweis: "Deckt der Satz beide Teile des Textes ab?",
+      }
+    - {
+        id: k7,
+        fach: eng,
+        text: "Durch die Gänge dringt Wasser ein.",
+        hinweis: "Ist das alles, was der Text berichtet?",
+      }
+    - { id: k8, fach: eng, text: "Aus Laub wird fruchtbare Erde.", hinweis: "Fehlt etwas, das im Text auch steht?" }
+    - { id: k9, fach: weit, text: "In der Natur hängt alles zusammen.", hinweis: "Spricht der Text so allgemein?" }
     - {
         id: k1,
         fach: passt,
@@ -245,12 +259,31 @@
       hinweis: "Was ist anders als im Text? Reicht das?"
       grenzfall: "Ein einzelnes Wort mehr macht noch keine eigenen Worte. Der Satz ist fast abgeschrieben."
 - id: bauteile
-  auftrag: Ein Sachtext hat Bauteile. Wozu dient jeder?
+  auftrag: Ein Sachtext hat Bauteile. Wozu dient jedes?
   faecher:
     - { id: suche, name: Hilft beim Finden }
     - { id: bild, name: Gehört zum Bild }
     - { id: zusatz, name: Extra neben dem Haupttext }
   karten:
+    - { id: s4, fach: suche, text: "Die großen Wörter über einem Teil des Textes", hinweis: "Wofür schaust du sie an?" }
+    - {
+        id: p3,
+        fach: bild,
+        text: "Ein kurzer Satz direkt unter einer Zeichnung",
+        hinweis: "Zu welchem Teil der Seite gehört er?",
+      }
+    - {
+        id: q2,
+        fach: zusatz,
+        text: "Ein umrahmtes Feld mit einem Rekord aus der Tierwelt",
+        hinweis: "Braucht der Haupttext dieses Feld?",
+      }
+    - {
+        id: q3,
+        fach: zusatz,
+        text: "Eine Erklärung eines Fachworts am Seitenrand",
+        hinweis: "Steht sie im Haupttext oder daneben?",
+      }
     - { id: s1, fach: suche, text: "Überschrift", hinweis: "Hilft dieses Teil beim Auffinden eines Themas?" }
     - {
         id: s2,

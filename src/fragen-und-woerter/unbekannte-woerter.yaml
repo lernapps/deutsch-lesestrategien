@@ -34,6 +34,14 @@ blocks:
     id: regel
     title: "Drei Wege zur Bedeutung"
     blocks:
+      - type: note
+        title: "In dieser Reihenfolge"
+        blocks:
+          - type: text
+            text: |
+              **Erstens:** Lies den Satz und den nächsten: Erklärt er das Wort? **Zweitens:** Zerlege das Wort
+              und prüfe, ob die Bedeutung in den Satz passt. **Drittens:** Hilft beides nicht, schlag im
+              Wörterbuch nach.
       - type: example
         title: "Beispiel"
         blocks:
@@ -115,35 +123,89 @@ blocks:
                 c2: zusammen
       - type: matching
         id: uw-bausteine
-        text: "Welche Bedeutung passt zu den Wortbausteinen?"
+        text: "Welche Umschreibung passt zum Wort?"
         pairs:
           - left: "dämmerungsaktiv"
-            right: "in der Dämmerung wach und auf Futtersuche"
+            right: "unterwegs, wenn es gerade hell oder dunkel wird"
           - left: "Nagezahn"
-            right: "Zahn zum Abnagen"
+            right: "damit kann ein Tier Holz anknabbern"
           - left: "Vorratslager"
-            right: "Ort, an dem etwas für später liegt"
+            right: "hier liegt, was man erst später braucht"
           - left: "Saugnapf"
-            right: "Scheibe, die sich festsaugt"
+            right: "eine runde Stelle, die am Glas kleben bleibt"
         explanation: "Die Teile eines Wortes verraten oft, was es meint."
       - type: single-choice
         id: uw-buch
-        text: "„Im Meer schwebt Plankton.“ Du kennst „Plankton“ nicht. Satz und Wortbausteine helfen dir nicht. Was tust
-          du?"
+        text: "„Im Meer schwebt Plankton.“ Du kennst „Plankton“ nicht. Was hilft dir hier wirklich weiter?"
         options:
-          - text: "Du rätst, dass es eine Art Fisch ist."
+          - text: "im Satz nach einer Erklärung suchen"
             correct: false
-            info: "Raten ist riskant: Plankton sind meist winzige Lebewesen, die im Wasser treiben."
-          - text: "Du schlägst das Wort im Wörterbuch nach."
+            info: "Der Satz sagt nur, dass es schwebt."
+          - text: "das Wort in bekannte Teile zerlegen"
+            correct: false
+            info: "„Plankton“ lässt sich nicht in bekannte deutsche Teile teilen."
+          - text: "das Wort im Wörterbuch nachschlagen"
             correct: true
-            info: "Weder Satz noch Bausteine sagen genug: Jetzt hilft das Wörterbuch."
-          - text: "Du überliest es und hoffst, dass es unwichtig ist."
+            info: "Weder Satz noch Bausteine reichen."
+          - text: "das Wort überlesen und weitermachen"
             correct: false
             info: "Vielleicht ist es gerade wichtig."
-          - text: "Du liest den Satz nur noch langsamer."
-            correct: false
-            info: "Im Satz steht nicht genug."
         explanation: "Wenn Satz und Bausteine nicht reichen, schlag nach."
+      - type: text
+        text: |
+          Lies: „Am Strand bauten wir eine Burg. Dann kamen die **Gezeiten**: Das Wasser stieg langsam, und am
+          Nachmittag stand die Burg unter Wasser.“
+      - type: single-choice
+        id: uw-gezeiten
+        text: "Was bedeutet „Gezeiten“ hier? Suche den Hinweis im Text."
+        options:
+          - text: "das regelmäßige Steigen und Fallen des Meeres"
+            correct: true
+            info: "„Das Wasser stieg“ erklärt das Wort."
+          - text: "die Uhrzeiten, zu denen der Strand öffnet"
+            correct: false
+            info: "Der Text spricht vom Wasser, nicht von Öffnungszeiten."
+          - text: "die Wolken, die den Regen bringen"
+            correct: false
+            info: "Von Regen steht nichts da."
+          - text: "die Pausen beim Bauen der Burg"
+            correct: false
+            info: "Die Pausen kommen nicht vor."
+        explanation: "Der Satz danach verrät oft die Bedeutung."
+      - type: single-choice
+        id: uw-frage
+        text: "Zum Strandtext: Warum stand die Burg am Nachmittag unter Wasser?"
+        options:
+          - text: "Weil es stark geregnet hat"
+            correct: false
+            info: "Regen kommt im Text nicht vor."
+          - text: "Weil das Meer mit der Flut gestiegen ist"
+            correct: true
+            info: "Die Gezeiten lassen das Wasser steigen."
+          - text: "Weil die Kinder Wasser hineingeschüttet haben"
+            correct: false
+            info: "Davon steht nichts da."
+          - text: "Weil der Sand nach unten gesunken ist"
+            correct: false
+            info: "Der Text sagt, dass das Wasser stieg."
+        explanation: "Erst wenn du das Wort kennst, verstehst du den Grund."
+      - type: single-choice
+        id: uw-taeuscht
+        text: "„Der Ohrwurm, den ich seit dem Frühstück habe, geht mir nicht aus dem Kopf.“ Was ist hier gemeint?"
+        options:
+          - text: "ein kleines Tier, das im Ohr wohnt"
+            correct: false
+            info: "Die Bausteine täuschen: Im Satz geht es um das, was im Kopf bleibt."
+          - text: "ein Lied, das man ständig im Kopf hört"
+            correct: true
+            info: "„Geht mir nicht aus dem Kopf“ zeigt, dass es eine Melodie ist."
+          - text: "ein Regenwurm aus dem Garten"
+            correct: false
+            info: "Vom Garten steht nichts im Satz."
+          - text: "ein Schmerz im Ohr beim Essen"
+            correct: false
+            info: "Der Satz spricht nicht von Schmerzen."
+        explanation: "Wortbausteine prüfst du immer am Satz."
       - type: open-task
         id: uw-offen
         task: |
@@ -159,8 +221,8 @@ blocks:
           - text: "Ganze Sätze."
             kind: form
         solution: |
-          „Nachtaktiv“ heißt, dass ein Tier in der Nacht wach ist. Ich komme darauf durch die Bausteine „Nacht“
-          und „aktiv“. Meine Frage: Wann schlafen Fledermäuse?
+          „Winterfest“ heißt: so gebaut, dass es den Winter aushält. Ich komme darauf durch die Bausteine
+          „Winter“ und „fest“. Meine Frage: Woraus baut der Igel sein Nest?
       - type: text
         text: |
           Das Fach „Beim Lesen“ ist voll. Im nächsten Kapitel sagst du, was drinsteht.

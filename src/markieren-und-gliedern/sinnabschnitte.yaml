@@ -92,31 +92,31 @@ blocks:
               answer: nicht-schere
       - type: single-choice
         id: sa-titel
-        text: "Sätze: „Amseln fressen Würmer. Im Herbst picken sie auch Beeren.“ Welche Überschrift passt zum ganzen
+        text: "Sätze: „Igel suchen nachts Käfer. Sie verspeisen auch Würmer.“ Welche Überschrift passt zum ganzen
           Abschnitt?"
         options:
-          - text: "Regenwürmer im Garten"
+          - text: "Käfer in der Nacht"
             correct: false
-            info: "Der zweite Satz handelt von Beeren."
-          - text: "Was Amseln fressen"
+            info: "Der zweite Satz handelt von Würmern."
+          - text: "Was Igel fressen"
             correct: true
-            info: "Würmer und Beeren sind beide Nahrung."
-          - text: "Vögel im Herbst"
+            info: "Käfer und Würmer sind beide Nahrung."
+          - text: "Tiere in der Nacht"
             correct: false
-            info: "Der erste Satz gilt nicht nur für den Herbst."
-          - text: "Die Amsel"
+            info: "Zu weit: Es geht nur um Igel."
+          - text: "Der Igel"
             correct: false
-            info: "Das passt zu jedem Teil eines Textes über Amseln und sagt nicht, worum es hier geht."
+            info: "Das passt zu jedem Teil eines Textes über Igel."
         explanation: "Nicht zu eng, nicht zu weit."
       - type: vue-component
         id: sa-gliedern
         component: TextMarker
         props:
           texte: { data: markiertexte }
-          auswahl: amsel,biber
+          auswahl: amsel,biber,schulgarten
           modus: gliedern
           meldungen:
-            unbeantwortet: Tippe zuerst an, was gefragt ist.
+            unbeantwortet: "Markiere, schneide und wähle zu jedem Abschnitt eine Überschrift, was der Auftrag verlangt."
             zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
             verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern."
             fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}."
@@ -153,7 +153,7 @@ blocks:
                   - 2
                   - 4
                 titel:
-                  - Vögel im Winter
+                  - Alles über Vögel
                   - Wo sie wohnt
                   - Das Nest
       - type: single-choice
@@ -167,7 +167,7 @@ blocks:
           - text: "Der dritte Satz"
             correct: true
             info: "Jetzt geht es um die Pause: ein neuer Gedanke."
-          - text: "Der erste und zweite Satz"
+          - text: "Auch schon der zweite Satz"
             correct: false
             info: "Sie gehören zusammen."
           - text: "Keiner, alles ist Schule"
@@ -178,7 +178,7 @@ blocks:
         id: sa-reihe
         text: "Vier Absätze eines Textes über eine Klassenfahrt beginnen so. Ordne sie."
         items:
-          - "„Schon Wochen vorher packten wir Listen und überlegten, was mitmuss.“"
+          - "„Schon Wochen vorher schrieben wir Packlisten.“"
           - "„Endlich am Morgen: Der Bus stand vor der Schule.“"
           - "„Am dritten Tag stiegen wir auf den Berg.“"
           - "„Wieder zu Hause, erzählten wir, was uns am besten gefallen hatte.“"

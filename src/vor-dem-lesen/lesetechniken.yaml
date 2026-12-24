@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Auf dieser Seite wählst du, wie du liest. Probiere es vorab: Am Bahnhof hängt ein langer Fahrplan.
+          Auf dieser Seite wählst du, wie du liest.
       - type: single-choice
         id: lt-einstieg
         text: "Am Bahnhof hängt ein langer Fahrplan. Du willst wissen, wann der Bus zur Schule fährt. Was tust du?"

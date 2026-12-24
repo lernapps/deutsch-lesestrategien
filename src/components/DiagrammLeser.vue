@@ -15,7 +15,7 @@ const props = defineProps<{
     kategorien: string[];
     nichts: string[];
   }[];
-  art: "tabelle" | "saeulen" | "balken" | "kreis";
+  art: "tabelle" | "saeulen" | "balken" | "kreis" | "beides";
   /** @verbatim */
   fragen: string;
   texte: {

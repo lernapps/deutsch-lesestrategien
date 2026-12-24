@@ -108,7 +108,7 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
+            wertFalsch: "Such „{a}“ und fahr vom Ende der Säule oder des Balkens zur Achse. Dort steht nicht {eingabe}."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
@@ -144,7 +144,7 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
+            wertFalsch: "Such „{a}“ und fahr vom Ende der Säule oder des Balkens zur Achse. Dort steht nicht {eingabe}."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
@@ -157,6 +157,44 @@ blocks:
           rejected:
             - seed: 1
               answer: Zoo
+      - type: vue-component
+        id: sb-beides
+        component: DiagrammLeser
+        props:
+          themen: { data: diagramm-themen }
+          art: beides
+          fragen: aussage,unterschied,aussage
+          texte:
+            wert: "Wie viele {zaehlt} sind es bei „{a}“?"
+            groesster: Welche Gruppe hat am meisten?
+            kleinster: Welche Gruppe hat am wenigsten?
+            unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
+            anteil: "Welcher Satz passt zum Stück „{a}“?"
+            aussage: "Stimmt das? {a}"
+            stimmt: Stimmt
+            stimmtNicht: Stimmt nicht
+            nichts: Dazu sagen die Zahlen nichts
+            haelfte: genau die Hälfte
+            viertel: genau ein Viertel
+            mehrAlsHaelfte: mehr als die Hälfte
+            wenigerAlsViertel: weniger als ein Viertel
+            zahl: Deine Zahl
+            unbeantwortet: Gib zuerst eine Antwort.
+            wertFalsch: "Such „{a}“ und fahr vom Ende der Säule oder des Balkens zur Achse. Dort steht nicht {eingabe}."
+            unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
+            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
+              rechter Winkel."
+            aussageFalsch:
+              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
+              Diagramm sie nicht."
+        examples:
+          accepted:
+            - seed: 1
+              answer: stimmt
+          rejected:
+            - seed: 1
+              answer: falsch
       - type: single-choice
         id: sb-zweck
         text: "Du willst auf einen Blick vergleichen, wie viele Kinder Hunde, Katzen oder Fische haben. Was eignet sich
@@ -171,9 +209,9 @@ blocks:
           - text: "ein einziger Satz ohne Zahlen"
             correct: false
             info: "Vergleichen braucht Zahlen oder Höhen."
-          - text: "ein Foto von einem der Haustiere"
+          - text: "eine Geschichte über ein einzelnes Haustier"
             correct: false
-            info: "Ein Foto zeigt nicht, wie viele es sind."
+            info: "Eine Geschichte zeigt nicht, wie viele es sind."
         explanation: "Vergleichen ist die Stärke von Säulen."
       - type: text
         text: |
