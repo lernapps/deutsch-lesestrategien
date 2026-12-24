@@ -111,24 +111,27 @@ const stuecke = computed(() => {
         </li>
       </ul>
     </div>
-    <table v-if="art !== 'tabelle'" class="dg-vorlesen">
-      <caption>
-        {{
-          titel
-        }}
-      </caption>
-      <tbody>
-        <tr v-for="(k, i) in kategorien" :key="k">
-          <th scope="row">{{ k }}</th>
-          <td>{{ werte[i] }} {{ zaehlt }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div v-if="art !== 'tabelle'" class="dg-vorlesen">
+      <table>
+        <caption>
+          {{
+            titel
+          }}
+        </caption>
+        <tbody>
+          <tr v-for="(k, i) in kategorien" :key="k">
+            <th scope="row">{{ k }}</th>
+            <td>{{ werte[i] }} {{ zaehlt }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </figure>
 </template>
 
 <style scoped>
 .diagramm {
+  position: relative;
   margin: 0.5rem 0;
   min-width: 0;
 }
