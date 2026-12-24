@@ -52,10 +52,11 @@ Wörter markiert. „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz h
 
 ### So findest du Schlüsselwörter
 
-- **Schlüsselwort**: Ein Wort, das den Sinn eines Satzes trägt. Ohne dieses Wort verstehst du nicht mehr, worum es geht.
+- **Schlüsselwort**: Ein Wort, das zum Wichtigsten eines Satzes gehört. Ohne dieses Wort fehlt dir etwas Wichtiges.
 
-Markiere nur wenige Wörter. Bei jedem Wort hilft die **Streichprobe**: Streiche es in Gedanken. Sagt der Satz
-noch dasselbe? Dann ist es kein Schlüsselwort.
+Markiere nur wenige Wörter. Bei jedem Wort hilft die **Streichprobe**: Streiche es in Gedanken. Weißt du ohne
+das Wort noch, was das Wichtige ist? Dann ist es kein Schlüsselwort. Ein „nicht“ oder „kein“ markierst du immer
+mit, denn es dreht den Sinn um.
 
 **Beispiel: Beispiel**
 
@@ -72,11 +73,13 @@ Interaktiv: Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartun
 
 - Aufgabe `sw-werkzeug` (unten)
 
-- Aufgabe `sw-streichprobe` (unten)
+- Aufgabe `sw-keine` (unten)
+
+- Aufgabe `sw-wann` (unten)
+
+- Aufgabe `sw-tim` (unten)
 
 - Aufgabe `sw-markieren` (unten)
-
-- Aufgabe `sw-welche` (unten)
 
 Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du einen Text mit der Schere in Abschnitte.
 
@@ -85,10 +88,10 @@ Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du e
 - Aufgabe: Welche Markierung hilft dir morgen am besten, wenn du nur noch die markierten Wörter liest?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die, Eule, jagt, nachts, und, dreht, dabei, ihren, Kopf, fast – Fast alles ist markiert. So fällt nichts mehr auf.
+  - ✗ Die, Eule, jagt, nachts, und, dreht, ihren, Kopf – Fast alles ist markiert. So fällt nichts mehr auf.
   - ✓ Eule, jagt, nachts, dreht, Kopf – Diese Wörter sagen, wer etwas tut, wann und was: genug, um dich zu erinnern.
-  - ✗ dabei, ihren, fast, ganz – Diese Wörter sagen allein nichts. Von der Eule erfährst du so nichts.
-  - ✗ dreht – Ein einzelnes Wort ist zu wenig. Wer dreht sich, und wann?
+  - ✗ Eule, nachts, dabei, fast, ganz – „Dabei“, „fast“ und „ganz“ sagen allein nichts, und was die Eule tut, fehlt.
+  - ✗ jagt, dreht, fast, herum – Hier fehlt, wer das tut. Wer dreht was, und wann?
 - Lösung: Eule, jagt, nachts, dreht, Kopf
 - Erklärung: Gut markiert ist wenig und inhaltsreich. Die markierten Wörter allein sollen dich an den Sinn erinnern.
 - Link: [../?via=tutor#sw-drei-markierungen](../?via=tutor#sw-drei-markierungen)
@@ -109,24 +112,52 @@ Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du e
   - Nr. 5: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
   - Nr. 6: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
   - Nr. 7: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
-  - Nr. 8: Welches Werkzeug hilft dir hier? Du willst in einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
+  - Nr. 8: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
   - Nr. 9: Welches Werkzeug hilft dir hier? Du willst nachher die Bananenpizza nachbacken. Du fragst dich, was du dafür aus dem Rezept holen musst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
   - Nr. 10: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und vermutest, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
   - Nr. 11: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
   - Nr. 12: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen sammelst du mit deiner Nachbarin, was ihr über Ritter wisst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
 
-### Aufgabe sw-streichprobe
+### Aufgabe sw-keine
 
-- Aufgabe: Satz: „Der Biber fällt mit seinen scharfen Zähnen sogar dicke Bäume.“ Welches Wort kannst du streichen, ohne dass der Sinn sich ändert?
+- Aufgabe: „Igel halten keine Winterruhe, sondern Winterschlaf.“ Mia streicht „keine“, weil es so klein ist. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zähnen – Ohne „Zähnen“ weißt du nicht mehr, womit der Biber die Bäume fällt.
-  - ✗ Bäume – Ohne „Bäume“ weißt du nicht mehr, was er fällt.
-  - ✓ sogar – „Sogar“ zeigt nur Erstaunen. Der Biber fällt die Bäume auch ohne das Wort.
-  - ✗ fällt – Ohne „fällt“ fehlt, was der Biber tut.
-- Lösung: sogar
-- Erklärung: Die Streichprobe: Was du weglassen kannst, ohne dass der Sinn fehlt, markierst du nicht.
-- Link: [../?via=tutor#sw-streichprobe](../?via=tutor#sw-streichprobe)
+  - ✗ Mia hat recht, kleine Wörter sind nie Schlüsselwörter. – Die Länge eines Wortes zählt nicht. Es zählt, was fehlt, wenn du es streichst.
+  - ✓ Ohne „keine“ liest du, dass Igel Winterruhe halten. – „Keine“ dreht den Sinn um: Ohne das Wort steht da das Gegenteil.
+  - ✗ Mia sollte lieber „Winterschlaf“ streichen. – Ohne „Winterschlaf“ weißt du nicht, was Igel stattdessen tun.
+  - ✗ „Keine“ und „sondern“ kann sie beide streichen. – Ohne „keine“ steht nur noch da, dass Igel Winterruhe halten. Das ist falsch.
+- Lösung: Ohne „keine“ liest du, dass Igel Winterruhe halten.
+- Erklärung: Verneinungen wie „nicht“ und „kein“ markierst du immer mit.
+- Link: [../?via=tutor#sw-keine](../?via=tutor#sw-keine)
+
+### Aufgabe sw-wann
+
+- Aufgabe: „Im Herbst frisst der Igel viel, im Winter schläft er in seinem Laubnest.“ Ava will wissen, wann der Igel was tut. Welche Wörter markiert sie?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Herbst – Das sagt, wann.
+  - ✓ frisst – Das sagt, was er im Herbst tut.
+  - ✗ Laubnest – Das sagt, wo er schläft. Danach fragt Ava nicht.
+  - ✓ Winter – Das sagt, wann.
+  - ✓ schläft – Das sagt, was er im Winter tut.
+  - ✗ viel – Ohne „viel“ weißt du trotzdem, wann er was tut.
+- Lösung: Herbst; frisst; Winter; schläft
+- Erklärung: Dein Leseziel entscheidet mit, welche Wörter wichtig sind.
+- Link: [../?via=tutor#sw-wann](../?via=tutor#sw-wann)
+
+### Aufgabe sw-tim
+
+- Aufgabe: Satz: „Fledermäuse stoßen Rufe aus, die Menschen nicht hören.“ Tim markiert: Fledermäuse, Rufe, Menschen, hören. Morgen liest er nur diese Wörter. Was passiert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er denkt, Menschen hören die Rufe. – Es fehlt „nicht“. Die markierten Wörter erzählen dann das Gegenteil.
+  - ✗ Er weiß nicht mehr, welches Tier ruft. – „Fledermäuse“ ist markiert, das Tier weiß er also noch.
+  - ✗ Er weiß alles, denn vier Wörter reichen. – Lies die vier Wörter allein. Was behaupten sie über Menschen?
+  - ✗ Er denkt, die Menschen rufen die Fledermäuse. – Er weiß noch, dass die Rufe zu den Fledermäusen gehören. Etwas anderes fehlt ihm.
+- Lösung: Er denkt, Menschen hören die Rufe.
+- Erklärung: Prüfe deine Markierungen, indem du sie allein liest. Stimmt das, was sie sagen?
+- Link: [../?via=tutor#sw-tim](../?via=tutor#sw-tim)
 
 ### Aufgabe sw-markieren
 
@@ -139,20 +170,6 @@ Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du e
   - F3: Die Überschrift nennt nur eine Einzelheit.
 - Link zu Nummer n: `../?sw-markieren=n&via=tutor#sw-markieren`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Markiere die Schlüsselwörter. **Der Igel im Winter** 1. Im Herbst frisst der Igel sehr viel und bildet eine dicke Fettschicht. 2. Dann baut er aus Laub ein dichtes Nest. 3. Dort hält er monatelang Winterschlaf. 4. Dabei sinkt seine Körpertemperatur stark, und sein Herz schlägt ganz langsam. → Lösung: Schlüsselwörter: Igel, Fettschicht, Laub, Nest, Winterschlaf, Körpertemperatur
-  - Nr. 2: Markiere die Schlüsselwörter. **Jäger in der Nacht** 1. Fledermäuse sind nachtaktiv: Am Tag schlafen sie kopfüber in einem Versteck. 2. Nachts jagen die Arten bei uns vor allem Insekten. 3. Dabei stoßen sie sehr hohe Rufe aus, die Menschen nicht hören. 4. Aus dem Echo erkennen sie, wo ein Hindernis oder eine Beute ist. → Lösung: Schlüsselwörter: Fledermäuse, nachtaktiv, Insekten, Rufe, Echo
-  - Nr. 3: Markiere die Schlüsselwörter. **Der Tanz der Bienen** 1. Honigbienen zeigen einander mit einem Tanz, wo es gutes Futter gibt. 2. Die Tänzerin wackelt dabei heftig mit dem Hinterleib. 3. Die Haltung ihres Körpers verrät den anderen die Richtung zum Futter. 4. Je länger das Wackeln dauert, desto weiter ist der Weg. → Lösung: Schlüsselwörter: Honigbienen, Tanz, Futter, Richtung, weiter
-
-### Aufgabe sw-welche
-
-- Aufgabe: Satz: „Im Winter frieren viele Teiche zu, und die Fische bleiben unten im tiefen Wasser.“ Welche Wörter tragen den Sinn?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Teiche – Sie sagen, worum es geht.
-  - ✗ und – „Und“ verbindet nur zwei Sätze.
-  - ✓ Fische – Sie sind die Tiere, um die es geht.
-  - ✗ viele – Ohne „viele“ bleibt der Sinn gleich.
-  - ✓ Wasser – Dort bleiben die Fische.
-- Lösung: Teiche; Fische; Wasser
-- Erklärung: Frag bei jedem Wort, ob du ohne es noch wüsstest, worum es geht.
-- Link: [../?via=tutor#sw-welche](../?via=tutor#sw-welche)
+  - Nr. 1: Markiere die Schlüsselwörter. **Der Igel im Winter** 1. Im Herbst frisst der Igel sehr viel und bildet eine dicke Fettschicht. 2. Dann baut er aus Laub ein dichtes Nest. 3. Dort hält er monatelang Winterschlaf. 4. Dabei sinkt seine Körpertemperatur stark, und sein Herz schlägt ganz langsam. → Lösung: Schlüsselwörter: Igel, Fettschicht, Laub, Nest, Winterschlaf, sinkt, Körpertemperatur
+  - Nr. 2: Markiere die Schlüsselwörter. **Jäger in der Nacht** 1. Fledermäuse sind nachtaktiv: Am Tag schlafen sie kopfüber in einem Versteck. 2. Nachts jagen die Arten bei uns vor allem Insekten. 3. Dabei stoßen sie sehr hohe Rufe aus, die Menschen nicht hören. 4. Aus dem Echo erkennen sie, wo ein Hindernis oder eine Beute ist. → Lösung: Schlüsselwörter: Fledermäuse, nachtaktiv, Insekten, Rufe, nicht, hören, Echo
+  - Nr. 3: Markiere die Schlüsselwörter. **Der Tanz der Bienen** 1. Honigbienen zeigen einander mit einem Tanz, wo es gutes Futter gibt. 2. Die Tänzerin wackelt dabei heftig mit dem Hinterleib. 3. Die Richtung, in die sie beim Wackeln läuft, verrät den anderen den Weg zum Futter. 4. Je länger das Wackeln dauert, desto weiter ist der Weg. → Lösung: Schlüsselwörter: Honigbienen, Tanz, Futter, Richtung, Wackeln, weiter
