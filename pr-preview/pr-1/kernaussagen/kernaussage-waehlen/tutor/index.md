@@ -76,6 +76,8 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
 
 - Aufgabe `kw-probe` (unten)
 
+- Aufgabe `kw-paare` (unten)
+
 Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.
 
 ### Aufgabe kw-einstieg
@@ -188,8 +190,7 @@ Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.
   - Nr. 58: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Regenwürmer fressen altes Laub. - Tiere sind für die Natur wichtig. - Regenwürmer lockern und düngen den Boden. - Regenwürmer graben Gänge. - Regenwürmer sind wichtig. - Im Boden leben viele nützliche Tiere. → Lösung: - Regenwürmer fressen altes Laub. → Zu eng - Tiere sind für die Natur wichtig. → Zu weit - Regenwürmer lockern und düngen den Boden. → Passt - Regenwürmer graben Gänge. → Zu eng - Regenwürmer sind wichtig. → Zu weit - Im Boden leben viele nützliche Tiere. → Zu weit
   - Nr. 59: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Regenwürmer fressen altes Laub. - Tiere sind für die Natur wichtig. - Regenwürmer lockern und düngen den Boden. - Regenwürmer sind wichtig. - Im Boden leben viele nützliche Tiere. - Regenwürmer graben Gänge. → Lösung: - Regenwürmer fressen altes Laub. → Zu eng - Tiere sind für die Natur wichtig. → Zu weit - Regenwürmer lockern und düngen den Boden. → Passt - Regenwürmer sind wichtig. → Zu weit - Im Boden leben viele nützliche Tiere. → Zu weit - Regenwürmer graben Gänge. → Zu eng
   - Nr. 60: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Regenwürmer sind wichtig. - Regenwürmer fressen altes Laub. - Regenwürmer lockern und düngen den Boden. - Im Boden leben viele nützliche Tiere. - Tiere sind für die Natur wichtig. - Regenwürmer graben Gänge. → Lösung: - Regenwürmer sind wichtig. → Zu weit - Regenwürmer fressen altes Laub. → Zu eng - Regenwürmer lockern und düngen den Boden. → Passt - Im Boden leben viele nützliche Tiere. → Zu weit - Tiere sind für die Natur wichtig. → Zu weit - Regenwürmer graben Gänge. → Zu eng
-  - Nr. 61: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Regenwürmer graben Gänge. - Regenwürmer sind wichtig. - Im Boden leben viele nützliche Tiere. - Regenwürmer lockern und düngen den Boden. - Tiere sind für die Natur wichtig. - Regenwürmer fressen altes Laub. → Lösung: - Regenwürmer graben Gänge. → Zu eng - Regenwürmer sind wichtig. → Zu weit - Im Boden leben viele nützliche Tiere. → Zu weit - Regenwürmer lockern und düngen den Boden. → Passt - Tiere sind für die Natur wichtig. → Zu weit - Regenwürmer fressen altes Laub. → Zu eng
-- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe kw-biber
 
@@ -216,3 +217,11 @@ Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.
 - Lösung: Ein großer Teil des Textes passt nicht dazu.
 - Erklärung: Die Kernaussage muss den ganzen Text tragen.
 - Link: [../?via=tutor#kw-probe](../?via=tutor#kw-probe)
+
+### Aufgabe kw-paare
+
+- Aufgabe: Was passt zu welcher Kernaussage?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Ein Tier frisst Würmer, Insekten und Beeren.“ – Amseln fressen Verschiedenes.; „Ein Tier atmet ohne Lunge durch die Haut.“ – Der Regenwurm braucht eine feuchte Haut.; „Ein Tier staut Wasser vor seiner Burg.“ – Der Biber sichert den Eingang seiner Wohnung.
+- Erklärung: Die Kernaussage fasst zusammen, was der Satz im Ganzen bedeutet.
+- Link: [../?via=tutor#kw-paare](../?via=tutor#kw-paare)

@@ -78,6 +78,8 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker und Schere.
 
 - Aufgabe `sa-grenze` (unten)
 
+- Aufgabe `sa-reihe` (unten)
+
 Du kannst jetzt gliedern. Als Nächstes setzt du Marker und Schere zusammen ein.
 
 ### Aufgabe sa-einstieg
@@ -219,3 +221,11 @@ Du kannst jetzt gliedern. Als Nächstes setzt du Marker und Schere zusammen ein.
 - Lösung: Der dritte Satz
 - Erklärung: Ein Thema kann mehrere Gedanken enthalten.
 - Link: [../?via=tutor#sa-grenze](../?via=tutor#sa-grenze)
+
+### Aufgabe sa-reihe
+
+- Aufgabe: Ein Text über einen Garten hat vier Abschnitte. Er beginnt im Frühling und endet im Winter. Ordne die Überschriften.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Säen im Frühling, 2. Gießen im Sommer, 3. Ernten im Herbst, 4. Ruhe im Winter
+- Erklärung: Überschriften zeigen auch den Gang des Textes.
+- Link: [../?via=tutor#sa-reihe](../?via=tutor#sa-reihe)
