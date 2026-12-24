@@ -207,7 +207,7 @@ Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtex
 
 ### Aufgabe ew-offen
 
-- Aufgabe: Lies den ganzen Text und geh mit deinem Werkzeugkasten durch: „Das Amselmännchen ist schwarz und hat einen gelben Schnabel. Das Weibchen ist braun. / Amseln fressen Regenwürmer und Insekten. Im Herbst picken sie Beeren. / Im Frühling baut das Weibchen ein Nest. Beide Eltern füttern die Küken.“ Schreibe: dein Leseziel, je Abschnitt eine Überschrift und die Kernaussage in zwei Sätzen.
+- Aufgabe: Lies den Text und bearbeite ihn mit deinem Werkzeugkasten durch: „Das Amselmännchen ist schwarz und hat einen gelben Schnabel. Das Weibchen ist braun. / Amseln fressen Regenwürmer und Insekten. Im Herbst picken sie Beeren. / Im Frühling baut das Weibchen ein Nest. Beide Eltern füttern die Küken.“ Schreibe: dein Leseziel, je Abschnitt eine Überschrift und die Kernaussage in zwei Sätzen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Dein Leseziel sagt, wofür du den Text liest. Quelle: [/vor-dem-lesen/leseziel/#regel](../../../vor-dem-lesen/leseziel/#regel)
