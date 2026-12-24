@@ -74,7 +74,14 @@ const stuecke = computed(() => {
     </svg>
     <svg v-else-if="art === 'balken'" :viewBox="`0 0 ${BREITE} ${kategorien.length * 40 + 50}`" aria-hidden="true">
       <line v-for="v in linien" :key="v" :x1="x(v)" :x2="x(v)" y1="0" :y2="kategorien.length * 40" class="dg-linie" />
-      <text v-for="v in achse" :key="v" :x="x(v)" :y="kategorien.length * 40 + 16" class="dg-zahl" text-anchor="middle">
+      <text
+        v-for="v in achse.filter((a) => a % 4 === 0)"
+        :key="v"
+        :x="x(v)"
+        :y="kategorien.length * 40 + 16"
+        class="dg-zahl"
+        text-anchor="middle"
+      >
         {{ v }}
       </text>
       <text x="190" :y="kategorien.length * 40 + 36" class="dg-achsentext" text-anchor="middle">{{ zaehlt }}</text>
