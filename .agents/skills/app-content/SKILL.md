@@ -5,59 +5,56 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Gymnasium, Deutsch als Muttersprache, Richtstufe 5-6 (nur intern; in Texten der App keine Klassenstufe, Regeln des Epics #488, Nachtrag 1). Orientierung: Lernlandkarte Deutsch (`https://lernapps.net/apps/map/deutsch.json`), Recherche `.vibe/research-deutsch.md` in lernapps/apps (KMK-Bildungsstandards 4.3 Lesestrategien, 4.4 Sachtexte). Vorgabe: Bauauftrag lernapps/apps#1487. Kein Material des Creators.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Einheiten-App `subject: deutsch`. Stränge: `lesen` (Kapitel 1–4), `texte-medien` (Kapitel 5–6). Die Übungs-`id`s stehen in den Seitendateien und beginnen mit dem Kürzel der Seite.
+
+1. `vor-dem-lesen`: `leseziel` (`lesen-vorbereiten`), `lesetechniken` und `techniken-anwenden` (`lesetechniken`).
+2. `markieren-und-gliedern`: `schluesselwoerter`, `sinnabschnitte`, `ganzer-text` (`markieren-und-gliedern`).
+3. `fragen-und-woerter`: `das-brauchst-du` (recap `deutsch/im-woerterbuch-nachschlagen`), `fragen-an-den-text` (`fragen-an-den-text`), `unbekannte-woerter` (`unbekannte-woerter-klaeren`).
+4. `kernaussagen`: `kernaussage-waehlen`, `eigene-worte` (`kernaussagen-wiedergeben`).
+5. `sachtexte`: `bauteile`, `informationen-finden` (`sachtext-aufbau`).
+6. `diagramme`: `tabellen`, `saeulen-und-balken`, `kreisdiagramme` (`diagramme-lesen`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Jede Lernseite: `einstieg` (Ziel in Ich-Form, eine erste Aufgabe), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (von leicht zu schwer, mindestens vier Übungen, mindestens zwei Arten, mindestens eine eingebaute Frage). Schlusssatz mit dem Nächsten.
+- Das Modell ist der Lese-Werkzeugkasten mit den Fächern „Vor dem Lesen“, „Beim Lesen“, „Nach dem Lesen“ und zwei eigenen Werkzeugen (Bauplan, Diagramm-Leser). Jede Übungsrunde beginnt mit `Werkzeugkasten` (Leseauftrag → Werkzeug).
+- Jedes Kapitel endet mit einer `open-task` (Checkliste, Musterlösung). `scope` auf jeder Seite (die App hat offene Aufgaben).
+- Höchstens 350 Wörter Lesetext je Seite. Keine Rahmengeschichte.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“; kurze Sätze. Begriffe überall gleich: Lese-Werkzeugkasten, Fach, Werkzeug, Leseziel, Vorwissen, Erwartung, Lesetechnik (überfliegen, gezielt suchen, genau lesen), Schlüsselwort, Marker, Schere, Sinnabschnitt, Zwischenüberschrift, Fragezeichen, Wörterbuch, Kernaussage, Bauplan, Bauteil, Bildunterschrift, Kasten, Diagramm-Leser, Säulen-, Balken-, Kreisdiagramm, Achse. Fachwörter beim ersten Auftreten erklären und als `definition` ins Glossar. Probe zum Markieren: die Streichprobe („Sagt der Text ohne dieses Wort noch dasselbe?“).
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Komponenten in `src/components/` (Herkunft im Dateikopf). `Werkzeugkasten` und `WerkzeugkastenAnzeige` werden hier zuerst gebaut; `TextMarker`, `DiagrammLeser`, `DiagrammAnzeige` sind eigene; `Sortieren` und `Zufall` sind aus lernapps/deutsch-schreiben-planen-beschreiben (b8595fc) kopiert; `TextReader` und `MarkingExercise` sind K-16-Hüllen aus deutsch-maerchen-fabeln-sagen. Daten in `src/data/`, Texte für Kinder kommen über Props.
+
+- Werkzeug wählen: `Werkzeugkasten`, Aufgaben `src/data/leseauftraege.yaml`, Werkzeuge `src/data/werkzeuge.yaml` (Feld `ab`: Kapitel, ab dem das Werkzeug im Kasten liegt).
+- Markieren und Gliedern: `TextMarker`, Daten `src/data/markiertexte.yaml`: im Satz `*Pflichtwort*` und `~erlaubtes Wort~`, `grenzen` (Schnitt nach Satz n, mit erlaubten Nachbarstellen), je Abschnitt `titel` (richtig, zwei schwächere). Spielraum: ein weiteres Wort. Nichts vormarkiert.
+- Stelle zeigen: `MarkingExercise` (Zitate); ganzen Text lesen: `TextReader`. Auftrag nennt nur das Merkmal.
+- Zuordnen: `Sortieren` (Daten `src/data/sortieren.yaml`, Runde je Übung).
+- Diagramme: `DiagrammLeser`, `DiagrammAnzeige`, Daten `src/data/diagramm-themen.yaml` (ausgedacht, so gekennzeichnet).
+- Feste Fragen: Ablenker aus demselben Text oder Satz, etwa gleich lang, immer gleich viele Optionen. Die Runtime mischt `single-choice` fest nach der `id`; `src/components/Zufall.test.ts` prüft, dass die richtige Option an allen Plätzen steht.
+- Rückmeldung sagt warum (Probe oder Fehlertyp) und verrät die Lösung nicht.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Werkzeugkasten und Diagramme als Komponenten (SVG, Farben nur aus den Variablen der Runtime, jede Zahl auch als Tabelle für Vorleseprogramme). Keine Fotos, keine fremden Bilder.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte, Bauauftrag #1487, Regeln #488, Konzept K-16 (`docs/konzepte/` in lernapps/app-templates, Branch `konzepte/deutsch`). Übungstexte selbst geschrieben, CC BY 4.0. Fakten und Worterklärungen an DWDS und Lexika geprüft (Liste in `app.yaml` `sources`); Ungeprüftes wird nicht verwendet.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Baustein auf der Karte, Strang prüfen; Karte nicht ändern. 2. Fakten prüfen. 3. Texte in `src/data/` bzw. `src/texts/`. 4. Seite nach Muster `src/markieren-und-gliedern/schluesselwoerter.yaml`, in `chapter.yaml` und `app.yaml` eintragen. 5. `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
