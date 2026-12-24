@@ -45,7 +45,7 @@ Text zudecken, sagen, prüfen.
 
 ### Nicht abschreiben
 
-Lies: „Der Regenwurm gräbt Gänge durch den Boden.“
+Lies: „Im Herbst verstecken Eichhörnchen viele Nüsse.“
 
 - Aufgabe `ew-einstieg` (unten)
 
@@ -78,6 +78,8 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
 - Aufgabe `ew-reihe` (unten)
 
 - Aufgabe `ew-pruefen` (unten)
+
+- Aufgabe `ew-zusammen` (unten)
 
 - Aufgabe `ew-offen` (unten)
 
@@ -172,8 +174,7 @@ Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtex
   - Nr. 37: Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jeder Satz soll das wiedergeben. Wie gut gelingt das? In eigenen Worten · Abgeschrieben · Verfälscht - Eichhörnchen verstecken im Herbst viele Nüsse. - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. - Eichhörnchen verstecken im Herbst sehr viele Nüsse. - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Lösung: - Eichhörnchen verstecken im Herbst viele Nüsse. → Abgeschrieben - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Abgeschrieben - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. → In eigenen Worten - Eichhörnchen verstecken im Herbst sehr viele Nüsse. → Abgeschrieben - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. → In eigenen Worten - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Verfälscht
   - Nr. 38: Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jeder Satz soll das wiedergeben. Wie gut gelingt das? In eigenen Worten · Abgeschrieben · Verfälscht - Eichhörnchen verstecken im Herbst sehr viele Nüsse. - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. - Eichhörnchen verstecken im Herbst viele Nüsse. → Lösung: - Eichhörnchen verstecken im Herbst sehr viele Nüsse. → Abgeschrieben - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Verfälscht - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. → In eigenen Worten - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Abgeschrieben - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. → In eigenen Worten - Eichhörnchen verstecken im Herbst viele Nüsse. → Abgeschrieben
   - Nr. 39: Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jeder Satz soll das wiedergeben. Wie gut gelingt das? In eigenen Worten · Abgeschrieben · Verfälscht - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. - Eichhörnchen verstecken im Herbst viele Nüsse. - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. - Eichhörnchen verstecken im Herbst sehr viele Nüsse. - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. → Lösung: - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Abgeschrieben - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. → In eigenen Worten - Eichhörnchen verstecken im Herbst viele Nüsse. → Abgeschrieben - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Verfälscht - Eichhörnchen verstecken im Herbst sehr viele Nüsse. → Abgeschrieben - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. → In eigenen Worten
-  - Nr. 40: Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jeder Satz soll das wiedergeben. Wie gut gelingt das? In eigenen Worten · Abgeschrieben · Verfälscht - Eichhörnchen verstecken im Herbst sehr viele Nüsse. - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. - Eichhörnchen verstecken im Herbst viele Nüsse. - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. - Sie merken sich jede Nuss und vergessen keine. - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Lösung: - Eichhörnchen verstecken im Herbst sehr viele Nüsse. → Abgeschrieben - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. → In eigenen Worten - Eichhörnchen verstecken im Herbst viele Nüsse. → Abgeschrieben - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Verfälscht - Sie merken sich jede Nuss und vergessen keine. → Verfälscht - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Abgeschrieben
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ew-reihe
 
@@ -196,15 +197,23 @@ Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtex
 - Erklärung: Prüfe: stimmt, kurz, eigene Worte.
 - Link: [../?via=tutor#ew-pruefen](../?via=tutor#ew-pruefen)
 
+### Aufgabe ew-zusammen
+
+- Aufgabe: Ein Text über den Regenwurm hat die Zwischenüberschriften „Atmen“, „Graben“ und „Düngen“. Ordne die drei Sätze zur Zusammenfassung in dieser Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Der Regenwurm atmet durch seine feuchte Haut., 2. Er lockert die Erde, indem er Gänge anlegt., 3. Aus verrottetem Laub macht er Nährstoffe für Pflanzen.
+- Erklärung: Die Zwischenüberschriften geben den Weg der Zusammenfassung vor.
+- Link: [../?via=tutor#ew-zusammen](../?via=tutor#ew-zusammen)
+
 ### Aufgabe ew-offen
 
-- Aufgabe: Lies den Text über den Regenwurm im Kapitel „Beim Lesen markieren und gliedern“ oder denk an das, was du über ihn weißt. Sage in zwei Sätzen mit eigenen Worten, was er für den Boden tut.
+- Aufgabe: Lies den ganzen Text und geh mit deinem Werkzeugkasten durch: „Das Amselmännchen ist schwarz und hat einen gelben Schnabel. Das Weibchen ist braun. / Amseln fressen Regenwürmer und Insekten. Im Herbst picken sie Beeren. / Im Frühling baut das Weibchen ein Nest. Beide Eltern füttern die Küken.“ Schreibe: dein Leseziel, je Abschnitt eine Überschrift und die Kernaussage in zwei Sätzen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Aussage stimmt: Gänge für Luft und Wasser, Dünger aus Laub. Quelle: [/kernaussagen/kernaussage-waehlen/#regel](../../../kernaussagen/kernaussage-waehlen/#regel)
-  - P2 (Inhalt) Du sagst das Wichtigste, nicht alle Einzelheiten. Quelle: [/kernaussagen/kernaussage-waehlen/#regel](../../../kernaussagen/kernaussage-waehlen/#regel)
-  - P3 (Inhalt) Du hast eigene Worte benutzt. Quelle: [/kernaussagen/eigene-worte/#regel](../../../kernaussagen/eigene-worte/#regel)
-  - P4 (Form) Zwei ganze Sätze.
-- Musterantwort: Regenwürmer lockern den Boden, sodass Luft und Regen hineinkommen. Weil sie Laub fressen, entsteht guter Dünger für Pflanzen.
+  - P1 (Inhalt) Dein Leseziel sagt, wofür du den Text liest. Quelle: [/vor-dem-lesen/leseziel/#regel](../../../vor-dem-lesen/leseziel/#regel)
+  - P2 (Inhalt) Drei Überschriften, die zum ganzen Abschnitt passen. Quelle: [/markieren-und-gliedern/sinnabschnitte/#regel](../../../markieren-und-gliedern/sinnabschnitte/#regel)
+  - P3 (Inhalt) Die Kernaussage nennt das Wichtigste, nicht jede Einzelheit. Quelle: [/kernaussagen/kernaussage-waehlen/#regel](../../../kernaussagen/kernaussage-waehlen/#regel)
+  - P4 (Inhalt) Du hast eigene Worte benutzt. Quelle: [/kernaussagen/eigene-worte/#regel](../../../kernaussagen/eigene-worte/#regel)
+- Musterantwort: Leseziel: „Ich will wissen, wie Amseln leben.“ Überschriften: „Aussehen“, „Nahrung“, „Nachwuchs“. Kernaussage: Amseln sehen je nach Geschlecht verschieden aus und fressen vieles. Ihre Jungen ziehen beide Eltern groß.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ew-offen](../?via=tutor#ew-offen)

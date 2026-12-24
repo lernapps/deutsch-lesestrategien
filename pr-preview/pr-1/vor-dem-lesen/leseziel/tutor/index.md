@@ -89,7 +89,7 @@ Du kannst dich jetzt vorbereiten. Als Nächstes wählst du, wie genau du liest.
 
 ### Aufgabe lz-einstieg
 
-- Aufgabe: Du willst nachher ein Plakat über Kraken machen. Was bringt dir vor dem Lesen am meisten?
+- Aufgabe: Du willst nachher ein Plakat über Kraken machen. Was sagt dir vor dem Lesen am besten, worauf du achten musst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Mir überlegen, was auf das Plakat soll – So weißt du, worauf du beim Lesen achten musst.

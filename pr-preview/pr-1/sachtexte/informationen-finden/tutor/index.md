@@ -49,7 +49,7 @@ Lies den Sachtext. Du musst noch nichts behalten.
 
 Du darfst im Text markieren, musst aber nicht.
 
-Interaktiv: Das Eichhörnchen: Kletterer mit Vorratslager WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee.
+Interaktiv: DAS EICHHÖRNCHEN: KLETTERER MIT VORRATSLAGER Rotbraunes Fell, buschiger Schwanz: Das Eichhörnchen kennt fast jedes Kind. Doch was tut es, wenn es kalt wird? WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. \[Bild\] Ein Eichhörnchen vergräbt eine Haselnuss im Laub. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. WUSSTEST DU? Aus vergessenen Verstecken können im Frühling junge Bäume wachsen.
 
 - Aufgabe `if-einstieg` (unten)
 
@@ -74,6 +74,10 @@ Interaktiv: Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
 - Aufgabe `if-belege` (unten)
 
 - Aufgabe `if-reihe` (unten)
+
+- Aufgabe `if-kasten` (unten)
+
+- Aufgabe `if-zwei` (unten)
 
 - Aufgabe `if-winter` (unten)
 
@@ -134,8 +138,8 @@ Du findest dich in Sachtexten zurecht. Als Nächstes liest du Zahlen aus Tabelle
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?if-belege=n&via=tutor#if-belege`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wo baut das Eichhörnchen sein Nest? Markiere die Stelle. Das Eichhörnchen: Kletterer mit Vorratslager WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. → Lösung: - Z. 3: „Hoch oben im Baum baut es sein Nest, den Kobel.“
-  - Nr. 2: Wie finden die Tiere ihre Verstecke wieder? Markiere die Stelle. Das Eichhörnchen: Kletterer mit Vorratslager WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. → Lösung: - Z. 7: „mit dem Geruchssinn“
+  - Nr. 1: Wo baut das Eichhörnchen sein Nest? Markiere die Stelle. DAS EICHHÖRNCHEN: KLETTERER MIT VORRATSLAGER Rotbraunes Fell, buschiger Schwanz: Das Eichhörnchen kennt fast jedes Kind. Doch was tut es, wenn es kalt wird? WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. \[Bild\] Ein Eichhörnchen vergräbt eine Haselnuss im Laub. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. WUSSTEST DU? Aus vergessenen Verstecken können im Frühling junge Bäume wachsen. → Lösung: - Z. 4: „Hoch oben im Baum baut es sein Nest, den Kobel.“
+  - Nr. 2: Wie finden die Tiere ihre Verstecke wieder? Markiere die Stelle. DAS EICHHÖRNCHEN: KLETTERER MIT VORRATSLAGER Rotbraunes Fell, buschiger Schwanz: Das Eichhörnchen kennt fast jedes Kind. Doch was tut es, wenn es kalt wird? WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. \[Bild\] Ein Eichhörnchen vergräbt eine Haselnuss im Laub. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. WUSSTEST DU? Aus vergessenen Verstecken können im Frühling junge Bäume wachsen. → Lösung: - Z. 9: „mit dem Geruchssinn“
 
 ### Aufgabe if-reihe
 
@@ -144,6 +148,32 @@ Du findest dich in Sachtexten zurecht. Als Nächstes liest du Zahlen aus Tabelle
 - Lösung: 1. Die Frage klären, 2. Die Zwischenüberschriften ansehen, 3. „Durch den Winter“ genau lesen, 4. Die Antwort mit dem Satz vergleichen
 - Erklärung: Vom Wegweiser zum Satz.
 - Link: [../?via=tutor#if-reihe](../?via=tutor#if-reihe)
+
+### Aufgabe if-kasten
+
+- Aufgabe: Wo im Text erfährst du, was aus einem vergessenen Nussversteck werden kann?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ in der Einleitung – Sie führt ins Thema ein und stellt eine Frage.
+  - ✓ im Kasten „Wusstest du?“ – Dort steht das Zusatzwissen.
+  - ✗ in der Bildunterschrift – Sie sagt, was das Bild zeigt.
+  - ✗ unter „Wo es wohnt“ – Dort geht es um den Kobel.
+- Lösung: im Kasten „Wusstest du?“
+- Erklärung: Zusatzwissen steht oft in einem Kasten.
+- Link: [../?via=tutor#if-kasten](../?via=tutor#if-kasten)
+
+### Aufgabe if-zwei
+
+- Aufgabe: Ein Kind sagt: „Das Eichhörnchen vergräbt Nüsse im Laub, und diese Vorräte findet es auch unter Schnee.“ Woher stammen die beiden Angaben?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ beide aus der Einleitung – Die Einleitung nennt weder Nüsse noch Schnee.
+  - ✓ aus Bildunterschrift und „Durch den Winter“ – Das Vergraben im Laub steht beim Bild, der Schnee im Absatz.
+  - ✗ beide aus „Was es frisst“ – Dort steht nur, was es frisst.
+  - ✗ aus Kasten und Überschrift – Im Kasten geht es um junge Bäume.
+- Lösung: aus Bildunterschrift und „Durch den Winter“
+- Erklärung: Manche Antwort setzt du aus zwei Bauteilen zusammen.
+- Link: [../?via=tutor#if-zwei](../?via=tutor#if-zwei)
 
 ### Aufgabe if-winter
 

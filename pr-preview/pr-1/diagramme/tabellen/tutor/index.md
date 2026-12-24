@@ -78,7 +78,15 @@ Interaktiv: Der Lese-Werkzeugkasten, eigene Werkzeuge: Bauplan und Diagramm-Lese
 
 - Aufgabe `tb-aussage` (unten)
 
-- Aufgabe `tb-grund` (unten)
+Besuche im Tierpark Kleinwiesental (ausgedacht):
+- Gehege | Mai | Juni
+- Ziegen | 40 | 70
+- Eulen | 55 | 45
+- Otter | 60 | 90
+
+- Aufgabe `tb-zwei` (unten)
+
+- Aufgabe `tb-spalte` (unten)
 
 Du liest Tabellen. Als Nächstes zeichnen Säulen und Balken die Zahlen.
 
@@ -224,7 +232,7 @@ Du liest Tabellen. Als Nächstes zeichnen Säulen und Balken die Zahlen.
   - Nr. 7: Stimmt das? Bei „Kohlrabi“ sind es mehr als bei „Rote Bete“. **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 12 Zwerge - Erbsen: 20 Zwerge - Rote Bete: 24 Zwerge - Möhren: 18 Zwerge → Lösung: Stimmt nicht
   - Nr. 8: Um wie viel ist der Wert bei „Erbsen“ größer als bei „Möhren“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 10 Zwerge - Erbsen: 24 Zwerge - Rote Bete: 20 Zwerge - Möhren: 2 Zwerge → Lösung: 22
   - Nr. 9: Stimmt das? Die Zwerge essen ihr Lieblingsgemüse jeden Tag. **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 10 Zwerge - Erbsen: 20 Zwerge - Rote Bete: 8 Zwerge - Möhren: 6 Zwerge → Lösung: Dazu sagt das Diagramm nichts
-  - Nr. 10: Stimmt das? Katzen sind beliebter als Hunde, weil sie ruhiger sind. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 14 Tiere - Katzen: 20 Tiere - Fische: 6 Tiere - Hamster: 22 Tiere → Lösung: Dazu sagt das Diagramm nichts
+  - Nr. 10: Stimmt das? Katzen sind ruhiger als Hunde. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 14 Tiere - Katzen: 20 Tiere - Fische: 6 Tiere - Hamster: 22 Tiere → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 11: Um wie viel ist der Wert bei „Hunde“ größer als bei „Hamster“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 22 Tiere - Katzen: 6 Tiere - Fische: 18 Tiere - Hamster: 4 Tiere → Lösung: 18
   - Nr. 12: Stimmt das? Bei „Krimis“ sind es mehr als bei „Comics“. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 12 Bücher - Sachbücher: 18 Bücher - Comics: 16 Bücher - Märchen: 22 Bücher → Lösung: Stimmt nicht
   - Nr. 13: Stimmt das? Bei „Fische“ sind es mehr als bei „Hamster“. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 14 Tiere - Katzen: 24 Tiere - Fische: 4 Tiere - Hamster: 8 Tiere → Lösung: Stimmt nicht
@@ -235,7 +243,7 @@ Du liest Tabellen. Als Nächstes zeichnen Säulen und Balken die Zahlen.
   - Nr. 18: Stimmt das? Bei „Comics“ sind es mehr als bei „Märchen“. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 18 Bücher - Sachbücher: 8 Bücher - Comics: 14 Bücher - Märchen: 6 Bücher → Lösung: Stimmt
   - Nr. 19: Stimmt das? Bei „Möhren“ sind es mehr als bei „Kohlrabi“. **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 4 Zwerge - Erbsen: 14 Zwerge - Rote Bete: 2 Zwerge - Möhren: 12 Zwerge → Lösung: Stimmt
   - Nr. 20: Um wie viel ist der Wert bei „Zoo“ größer als bei „Burg“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Zoo: 16 Stimmen - Museum: 24 Stimmen - Burg: 2 Stimmen - See: 18 Stimmen → Lösung: 14
-  - Nr. 21: Stimmt das? Katzen sind beliebter als Hunde, weil sie ruhiger sind. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 4 Tiere - Katzen: 18 Tiere - Fische: 2 Tiere - Hamster: 20 Tiere → Lösung: Dazu sagt das Diagramm nichts
+  - Nr. 21: Stimmt das? Katzen sind ruhiger als Hunde. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 4 Tiere - Katzen: 18 Tiere - Fische: 2 Tiere - Hamster: 20 Tiere → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 22: Stimmt das? Bei „See“ sind es mehr als bei „Burg“. **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Zoo: 4 Stimmen - Museum: 20 Stimmen - Burg: 12 Stimmen - See: 2 Stimmen → Lösung: Stimmt nicht
   - Nr. 23: Um wie viel ist der Wert bei „Möhren“ größer als bei „Erbsen“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 16 Zwerge - Erbsen: 22 Zwerge - Rote Bete: 18 Zwerge - Möhren: 24 Zwerge → Lösung: 2
   - Nr. 24: Stimmt das? Bei „Comics“ sind es mehr als bei „Märchen“. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 12 Bücher - Sachbücher: 16 Bücher - Comics: 14 Bücher - Märchen: 22 Bücher → Lösung: Stimmt nicht
@@ -263,10 +271,10 @@ Du liest Tabellen. Als Nächstes zeichnen Säulen und Balken die Zahlen.
   - Nr. 46: Stimmt das? Die Zwerge essen ihr Lieblingsgemüse jeden Tag. **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 14 Zwerge - Erbsen: 12 Zwerge - Rote Bete: 4 Zwerge - Möhren: 20 Zwerge → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 47: Um wie viel ist der Wert bei „Burg“ größer als bei „See“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Zoo: 24 Stimmen - Museum: 16 Stimmen - Burg: 14 Stimmen - See: 6 Stimmen → Lösung: 8
   - Nr. 48: Stimmt das? Bei „Wasser“ sind es mehr als bei „Apfelsaft“. **Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)** - Apfelsaft: 4 Becher - Orangensaft: 12 Becher - Kirschsaft: 16 Becher - Wasser: 18 Becher → Lösung: Stimmt
-  - Nr. 49: Stimmt das? Die meisten Kinder lesen am liebsten Comics. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 14 Bücher - Sachbücher: 24 Bücher - Comics: 6 Bücher - Märchen: 22 Bücher → Lösung: Dazu sagt das Diagramm nichts
+  - Nr. 49: Stimmt das? Comics liest man schneller als Krimis. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 14 Bücher - Sachbücher: 24 Bücher - Comics: 6 Bücher - Märchen: 22 Bücher → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 50: Um wie viel ist der Wert bei „Hamster“ größer als bei „Katzen“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 12 Tiere - Katzen: 6 Tiere - Fische: 22 Tiere - Hamster: 18 Tiere → Lösung: 12
   - Nr. 51: Stimmt das? Bei „Möhren“ sind es mehr als bei „Erbsen“. **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 16 Zwerge - Erbsen: 12 Zwerge - Rote Bete: 20 Zwerge - Möhren: 14 Zwerge → Lösung: Stimmt
-  - Nr. 52: Stimmt das? Die meisten Kinder lesen am liebsten Comics. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 14 Bücher - Sachbücher: 12 Bücher - Comics: 8 Bücher - Märchen: 6 Bücher → Lösung: Dazu sagt das Diagramm nichts
+  - Nr. 52: Stimmt das? Comics liest man schneller als Krimis. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 14 Bücher - Sachbücher: 12 Bücher - Comics: 8 Bücher - Märchen: 6 Bücher → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 53: Um wie viel ist der Wert bei „Kohlrabi“ größer als bei „Erbsen“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 14 Zwerge - Erbsen: 12 Zwerge - Rote Bete: 4 Zwerge - Möhren: 8 Zwerge → Lösung: 2
   - Nr. 54: Stimmt das? Die Sachbücher sind länger als die Krimis. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 18 Bücher - Sachbücher: 14 Bücher - Comics: 2 Bücher - Märchen: 4 Bücher → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 55: Stimmt das? Bei „Fische“ sind es mehr als bei „Hamster“. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 10 Tiere - Katzen: 14 Tiere - Fische: 12 Tiere - Hamster: 18 Tiere → Lösung: Stimmt nicht
@@ -274,7 +282,7 @@ Du liest Tabellen. Als Nächstes zeichnen Säulen und Balken die Zahlen.
   - Nr. 57: Stimmt das? Am See kostet der Eintritt weniger als im Zoo. **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Zoo: 2 Stimmen - Museum: 16 Stimmen - Burg: 12 Stimmen - See: 20 Stimmen → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 58: Stimmt das? Bei „Katzen“ sind es mehr als bei „Fische“. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 20 Tiere - Katzen: 10 Tiere - Fische: 6 Tiere - Hamster: 4 Tiere → Lösung: Stimmt
   - Nr. 59: Um wie viel ist der Wert bei „Krimis“ größer als bei „Comics“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 22 Bücher - Sachbücher: 24 Bücher - Comics: 8 Bücher - Märchen: 2 Bücher → Lösung: 14
-  - Nr. 60: Stimmt das? Die meisten Kinder lesen am liebsten Comics. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 22 Bücher - Sachbücher: 4 Bücher - Comics: 2 Bücher - Märchen: 8 Bücher → Lösung: Dazu sagt das Diagramm nichts
+  - Nr. 60: Stimmt das? Comics liest man schneller als Krimis. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 22 Bücher - Sachbücher: 4 Bücher - Comics: 2 Bücher - Märchen: 8 Bücher → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 61: Stimmt das? Bei „Hamster“ sind es mehr als bei „Hunde“. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 24 Tiere - Katzen: 14 Tiere - Fische: 8 Tiere - Hamster: 12 Tiere → Lösung: Stimmt nicht
   - Nr. 62: Um wie viel ist der Wert bei „See“ größer als bei „Burg“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Zoo: 16 Stimmen - Museum: 18 Stimmen - Burg: 8 Stimmen - See: 22 Stimmen → Lösung: 14
   - Nr. 63: Stimmt das? Bei „Sachbücher“ sind es mehr als bei „Märchen“. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 16 Bücher - Sachbücher: 6 Bücher - Comics: 10 Bücher - Märchen: 20 Bücher → Lösung: Stimmt nicht
@@ -283,15 +291,26 @@ Du liest Tabellen. Als Nächstes zeichnen Säulen und Balken die Zahlen.
   - Nr. 66: Stimmt das? Die Zwerge essen ihr Lieblingsgemüse jeden Tag. **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 8 Zwerge - Erbsen: 10 Zwerge - Rote Bete: 18 Zwerge - Möhren: 4 Zwerge → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 67: Stimmt das? Bei „Kirschsaft“ sind es mehr als bei „Orangensaft“. **Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)** - Apfelsaft: 24 Becher - Orangensaft: 20 Becher - Kirschsaft: 4 Becher - Wasser: 2 Becher → Lösung: Stimmt nicht
 
-### Aufgabe tb-grund
+### Aufgabe tb-zwei
 
-- Aufgabe: Was kann eine Tabelle mit Buchzahlen nicht sagen?
+- Aufgabe: Um wie viele Besuche ist das Gehege der Otter im Juni öfter besucht worden als im Mai?
+- Antwortformat: eine Zahl eintippen
+- Lösung: 30
+- Erklärung: Zeile Otter, Spalten Mai und Juni: 90 minus 60 ist 30.
+- Typische Fehler und was die App sagt:
+  - 90: Das ist die Zahl im Juni. Gefragt ist der Unterschied zum Mai.
+  - 150: Du hast zusammengezählt. Gefragt ist der Unterschied.
+- Link: [../?via=tutor#tb-zwei](../?via=tutor#tb-zwei)
+
+### Aufgabe tb-spalte
+
+- Aufgabe: Welches Gehege wurde in der Tabelle oben nur im Mai öfter besucht als im Juni?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ wie viele Bücher im Juni gelesen wurden – Das steht in der Zeile Juni.
-  - ✗ in welchem Monat am wenigsten gelesen wurde – Das liest du aus den Zahlen.
-  - ✓ warum im Juni mehr gelesen wurde – Der Grund steht nicht in Zahlen.
-  - ✗ wie groß der Unterschied zwischen Mai und Juli ist – Das rechnest du aus zwei Zahlen.
-- Lösung: warum im Juni mehr gelesen wurde
-- Erklärung: Zahlen zeigen, was ist, nicht warum.
-- Link: [../?via=tutor#tb-grund](../?via=tutor#tb-grund)
+  - ✗ die Ziegen – Im Juni waren es mehr als im Mai.
+  - ✓ die Eulen – Im Mai 55, im Juni 45.
+  - ✗ die Otter – Im Juni waren es mehr als im Mai.
+  - ✗ keines – Vergleiche in jeder Zeile beide Spalten.
+- Lösung: die Eulen
+- Erklärung: Zeile wählen, dann zwei Spalten vergleichen.
+- Link: [../?via=tutor#tb-spalte](../?via=tutor#tb-spalte)
