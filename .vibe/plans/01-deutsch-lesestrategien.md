@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -79,9 +79,10 @@ Kinder lernen, einen Text in drei Schritten zu lesen (vorher Ziel und Technik, d
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter zum Plan. Der Spiegel ist aktuell, mit Nachtrag 5. Vorgaben: Überfliegen und genaues Lesen nur, wenn die Aufgabe die Technik verlangt (ohne Zeitmessung, Rückmeldung nennt die Technik); Markierungsaufgabe verrät die Stelle nicht, Musterlösung erst in der Rückmeldung, mit Spielraum; Diagramme als SVG aus Daten, Zahlen auch als Tabelle, Übungen fragen auch nach dem, was das Diagramm nicht zeigt.
 
 ### Answers
 
@@ -119,17 +120,17 @@ Kinder lernen, einen Text in drei Schritten zu lesen (vorher Ziel und Technik, d
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -138,6 +139,51 @@ Kinder lernen, einen Text in drei Schritten zu lesen (vorher Ziel und Technik, d
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+
+Einheiten-App `subject: deutsch`, 6 Kapitel, 16 Seiten (15 Lernseiten, 1 Wiederholung). Modell: der Lese-Werkzeugkasten (Fächer „Vor dem Lesen“, „Beim Lesen“, „Nach dem Lesen“; dazu zwei eigene Werkzeuge „Bauplan“ und „Diagramm-Leser“). Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
+
+Kapitel und Seiten (Baustein):
+1. `vor-dem-lesen`: `leseziel` (lesen-vorbereiten) · `lesetechniken` (lesetechniken) · `techniken-anwenden` (lesetechniken)
+2. `markieren-und-gliedern`: `schluesselwoerter` · `sinnabschnitte` · `ganzer-text` (alle markieren-und-gliedern)
+3. `fragen-und-woerter`: `das-brauchst-du` (recap deutsch/im-woerterbuch-nachschlagen) · `fragen-an-den-text` · `unbekannte-woerter` (unbekannte-woerter-klaeren)
+4. `kernaussagen`: `kernaussage-waehlen` · `eigene-worte` (kernaussagen-wiedergeben)
+5. `sachtexte`: `bauteile` · `informationen-finden` (sachtext-aufbau)
+6. `diagramme`: `tabellen` · `saeulen-und-balken` · `kreisdiagramme` (diagramme-lesen)
+
+Muster (je Seite mindestens vier Übungen, mindestens zwei Arten, mindestens eine eingebaute Frage):
+- Werkzeug wählen: `Werkzeugkasten` (Leseauftrag → Werkzeug aus dem Kasten), Daten `src/data/leseauftraege.yaml`, je Seite eine am Anfang der Übung.
+- Zuordnen: `Zuordnen` (Karten einzeln einem Fach zuweisen, gezogen aus dem Vorrat): Leseauftrag → überfliegen/suchen/genau; Frage → steht im Text/mehrere Stellen/nicht drin; Bauteil → Name. Ablenker aus demselben Text oder derselben Textart.
+- Markieren von Schlüsselwörtern und Gliedern: `TextMarker` (Wort antippen; Pflichtwörter + erlaubte Wörter + wenige weitere; Schnitte zwischen Sätzen; je Abschnitt eine von drei Überschriften). Vorher nichts markiert, Musterlösung erst nach „Prüfen“.
+- Stelle im Text zeigen (Satz mit der Angabe, Satz, der ein Wort erklärt, Kernsatz): `MarkingExercise` (K-16, `markingExercise`); Lesen ganzer Texte: `TextReader` (K-16). Der Auftrag nennt nur das Merkmal.
+- Techniken anwenden: `single-choice` mit Text als Material; Frage, die Überfliegen löst, neben einer, die genaues Lesen braucht; ohne Zeitmessung; die Rückmeldung nennt die passende Technik.
+- Kernaussage: `single-choice` (zu speziell, zu allgemein, passend; alle aus demselben Abschnitt, etwa gleich lang), `ordering` (drei Sätze der Zusammenfassung), `open-task`.
+- Sachtext: `Zuordnen` (Bauteile), `generated` mit `compare: order` (vertauschte Bauteile ordnen), feste Fragen „wo steht das?“.
+- Diagramme: `DiagrammLeser` (SVG aus Daten: Tabelle, Säulen, Balken, Kreis; Zahlen zusätzlich als Tabelle für Vorleseprogramme; Fragen Wert, größter, kleinster, Unterschied, Anteil, „stimmt / stimmt nicht / dazu sagt es nichts“), `DiagrammAnzeige` zum Erklären; Bauplan `src/data/diagramm-themen.yaml` (ausgedachte Daten, so gekennzeichnet).
+- Anzeige: `WerkzeugkastenAnzeige` (wächst je Kapitel).
+- Die Position der richtigen Option wechselt; ein Test prüft die Verteilung (Nachtrag 5).
+
+Engagement je Seite (Einstieg · Wechsel · Lohn · Geschichte: keine, kein Rahmen):
+- leseziel: zu Überschrift raten, was kommt · Frage, Zuordnen, eigener Satz · „Du hast jetzt ein Leseziel.“
+- lesetechniken: Auftrag mit drei Techniken probieren · Werkzeug, Zuordnen, Fälle · erstes Fach voll
+- techniken-anwenden: 20-Sekunden-Frage · Lesen, Fragen, Grenzfall · offene Aufgabe: eigener Leseauftrag
+- schluesselwoerter: drei Markierungen vergleichen · wählen, markieren · „Du markierst wenig und richtig.“
+- sinnabschnitte: wo wechselt das Thema? · schneiden, Überschriften · Text ist gegliedert
+- ganzer-text: ganzen Text lesen · markieren, gliedern, schreiben · Rückblick auf Fach 2
+- das-brauchst-du: zwei Selbsttests
+- fragen-an-den-text: Was fragst du dich? · sortieren, W-Frage, eigene Frage
+- unbekannte-woerter: Fremdwort raten · Zusammenhang, Bausteine, Wörterbuch · Verständnisfrage gelöst
+- kernaussage-waehlen: welcher Satz sagt am meisten? · wählen, zeigen
+- eigene-worte: abgeschrieben oder eigen? · ordnen, schreiben · Rückblick: drittes Fach voll
+- bauteile: Seite ansehen · benennen, ordnen
+- informationen-finden: wo steht das? · Fragen mit Bauteilen · offene Aufgabe: Seite beschreiben
+- tabellen: Titel raten · Tabelle lesen
+- saeulen-und-balken: Säule ablesen · ablesen, vergleichen
+- kreisdiagramme: halb oder viertel? · Anteile, „dazu sagt es nichts“, offene Aufgabe (ganzer Lese-Kreis)
+
+K-16 offener Punkt 1 (Vorschlag): `markingExercise` bleibt für Stellen (Zitate). Schlüsselwörter und Gliedern macht die eigene Komponente `TextMarker`: `markingExercise` kennt keine Liste „erlaubter“ Wörter (nur eine Anzahl `extra`), verlangt eindeutige Zitate (ein Wort kommt oft zweimal vor) und setzt keine Grenzen. Keine Änderung an der Plattform.
+
+Wiederholung aus anderen Apps: nur `das-brauchst-du` in Kapitel 3.
+Weiteres Kapitel ergänzen: Seite nach Muster `markieren-und-gliedern/schluesselwoerter.yaml`, Text mit Lösung in `src/data/`, Fakten vorher prüfen.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -160,12 +206,21 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite markieren-und-gliedern/schluesselwoerter mit TextMarker, WerkzeugkastenAnzeige und Werkzeugkasten; zeigt Markieren von Schlüsselwörtern
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1 vor-dem-lesen (leseziel, lesetechniken, techniken-anwenden) mit Zuordnen und K-16-Hüllen
+- [ ] Kapitel 2 Rest: sinnabschnitte, ganzer-text
+- [ ] Kapitel 3 fragen-und-woerter mit Wiederholungsseite
+- [ ] Kapitel 4 kernaussagen
+- [ ] Kapitel 5 sachtexte
+- [ ] Kapitel 6 diagramme mit DiagrammLeser und DiagrammAnzeige
+- [ ] Fakten aller Übungstexte und Worterklärungen an Quellen prüfen
+- [ ] Prüfer: Kind Klasse 5-6 und Fach Deutsch; danach Fable-Prüfer; Funde beheben
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
