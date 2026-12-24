@@ -110,14 +110,14 @@ Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.
   - Nr. 6: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Schere
   - Nr. 7: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Vorwissen
   - Nr. 8: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Fragezeichen
-  - Nr. 9: Welches Werkzeug hilft dir hier? Morgen willst du auf einen Blick sehen, wovon ein Absatz handelt, ohne ihn noch einmal ganz zu lesen. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
+  - Nr. 9: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
   - Nr. 10: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
   - Nr. 11: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Erwartung
   - Nr. 12: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Wörterbuch
   - Nr. 13: Welches Werkzeug hilft dir hier? Bei einem Satz stutzt du und willst wissen, warum das so ist. Du hältst das fest. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Fragezeichen
   - Nr. 14: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Lesetechnik
   - Nr. 15: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Lesetechnik
-  - Nr. 16: Welches Werkzeug hilft dir hier? Du willst nachher die Bananenpizza nachbacken. Du fragst dich, was du dafür aus dem Rezept holen musst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
+  - Nr. 16: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
   - Nr. 17: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Vorwissen
   - Nr. 18: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
 
@@ -220,8 +220,8 @@ Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.
 
 ### Aufgabe kw-paare
 
-- Aufgabe: Was passt zu welcher Kernaussage?
+- Aufgabe: Jeder kurze Text hat eine Kernaussage. Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Ein Tier frisst Würmer, Insekten und Beeren.“ – Amseln fressen Verschiedenes.; „Ein Tier atmet ohne Lunge durch die Haut.“ – Der Regenwurm braucht eine feuchte Haut.; „Ein Tier staut Wasser vor seiner Burg.“ – Der Biber sichert den Eingang seiner Wohnung.
-- Erklärung: Die Kernaussage fasst zusammen, was der Satz im Ganzen bedeutet.
+- Lösung: „Amseln fressen Würmer. Sie picken Insekten. Im Herbst holen sie sich Beeren.“ – Amseln fressen ganz Verschiedenes.; „Amseln bauen ein Nest. Sie legen Eier. Beide Eltern füttern die Küken.“ – Amseln ziehen ihre Jungen gemeinsam groß.; „Amselmännchen sind schwarz. Ihr Schnabel ist gelb. Die Weibchen sind braun.“ – Männchen und Weibchen sehen verschieden aus.
+- Erklärung: Die Kernaussage fasst alle Sätze eines Textes zusammen.
 - Link: [../?via=tutor#kw-paare](../?via=tutor#kw-paare)

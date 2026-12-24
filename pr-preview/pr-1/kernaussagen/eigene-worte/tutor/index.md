@@ -56,6 +56,12 @@ Lies: „Der Regenwurm gräbt Gänge durch den Boden.“
 1. Lies den Text. 2. Decke ihn zu. 3. Sage laut, was drinstand. 4. Schau nach: Stimmt es, ist es
 kurz und hast du eigene Worte benutzt?
 
+**Beispiel: Beispiel und Gegenbeispiel**
+
+Text: „Regenwürmer graben Gänge, durch die Luft in den Boden kommt.“ Eigene Worte: „Durch die
+Wurmgänge wird die Erde belüftet.“ Gegenbeispiel: „Regenwürmer graben Gänge, durch die Luft
+kommt.“ Das ist fast abgeschrieben.
+
 **Merke: Typischer Fehler**
 
 Wörter aus dem Text aneinanderzureihen. Wer abschreibt, hat noch nicht geprüft, ob er es versteht.
@@ -79,15 +85,15 @@ Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtex
 
 ### Aufgabe ew-einstieg
 
-- Aufgabe: Welcher Satz sagt dasselbe mit anderen Worten?
+- Aufgabe: Im Satz steht: „Im Herbst verstecken Eichhörnchen viele Nüsse.“ Welcher Satz sagt dasselbe mit anderen Worten, ohne etwas zu ändern?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Regenwurm gräbt Gänge durch den Boden. – Das ist abgeschrieben.
-  - ✓ Regenwürmer bohren sich Wege durch die Erde. – Neue Wörter, gleicher Sinn.
-  - ✗ Regenwürmer graben nie im Boden. – Das verfälscht den Sinn.
-  - ✗ Gänge im Boden sind gefährlich. – Davon steht nichts im Satz.
-- Lösung: Regenwürmer bohren sich Wege durch die Erde.
-- Erklärung: Eigene Worte heißen: neu gesagt, aber wahr.
+  - ✗ Im Herbst verstecken Eichhörnchen viele Nüsse. – Das ist abgeschrieben.
+  - ✓ Eichhörnchen legen sich vor dem Winter Nussverstecke an. – Neue Wörter, gleicher Sinn.
+  - ✗ Eichhörnchen verstecken im Herbst alle Nüsse. – „Alle“ ist mehr als „viele“.
+  - ✗ Eichhörnchen fressen im Herbst viele Nüsse auf. – Verstecken ist etwas anderes als auffressen.
+- Lösung: Eichhörnchen legen sich vor dem Winter Nussverstecke an.
+- Erklärung: Eigene Worte heißen: neu gesagt, aber nichts verändert.
 - Link: [../?via=tutor#ew-einstieg](../?via=tutor#ew-einstieg)
 
 ### Aufgabe ew-werkzeug
@@ -107,14 +113,14 @@ Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtex
   - Nr. 6: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Schere
   - Nr. 7: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Vorwissen
   - Nr. 8: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Fragezeichen
-  - Nr. 9: Welches Werkzeug hilft dir hier? Morgen willst du auf einen Blick sehen, wovon ein Absatz handelt, ohne ihn noch einmal ganz zu lesen. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
+  - Nr. 9: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
   - Nr. 10: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
   - Nr. 11: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Erwartung
   - Nr. 12: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Wörterbuch
   - Nr. 13: Welches Werkzeug hilft dir hier? Bei einem Satz stutzt du und willst wissen, warum das so ist. Du hältst das fest. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Fragezeichen
   - Nr. 14: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Lesetechnik
   - Nr. 15: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Lesetechnik
-  - Nr. 16: Welches Werkzeug hilft dir hier? Du willst nachher die Bananenpizza nachbacken. Du fragst dich, was du dafür aus dem Rezept holen musst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
+  - Nr. 16: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
   - Nr. 17: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Vorwissen
   - Nr. 18: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
 
@@ -167,8 +173,7 @@ Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtex
   - Nr. 38: Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jeder Satz soll das wiedergeben. Wie gut gelingt das? In eigenen Worten · Abgeschrieben · Verfälscht - Eichhörnchen verstecken im Herbst sehr viele Nüsse. - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. - Eichhörnchen verstecken im Herbst viele Nüsse. → Lösung: - Eichhörnchen verstecken im Herbst sehr viele Nüsse. → Abgeschrieben - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Verfälscht - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. → In eigenen Worten - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Abgeschrieben - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. → In eigenen Worten - Eichhörnchen verstecken im Herbst viele Nüsse. → Abgeschrieben
   - Nr. 39: Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jeder Satz soll das wiedergeben. Wie gut gelingt das? In eigenen Worten · Abgeschrieben · Verfälscht - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. - Eichhörnchen verstecken im Herbst viele Nüsse. - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. - Eichhörnchen verstecken im Herbst sehr viele Nüsse. - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. → Lösung: - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Abgeschrieben - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. → In eigenen Worten - Eichhörnchen verstecken im Herbst viele Nüsse. → Abgeschrieben - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Verfälscht - Eichhörnchen verstecken im Herbst sehr viele Nüsse. → Abgeschrieben - Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf. → In eigenen Worten
   - Nr. 40: Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jeder Satz soll das wiedergeben. Wie gut gelingt das? In eigenen Worten · Abgeschrieben · Verfälscht - Eichhörnchen verstecken im Herbst sehr viele Nüsse. - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. - Eichhörnchen verstecken im Herbst viele Nüsse. - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. - Sie merken sich jede Nuss und vergessen keine. - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Lösung: - Eichhörnchen verstecken im Herbst sehr viele Nüsse. → Abgeschrieben - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. → In eigenen Worten - Eichhörnchen verstecken im Herbst viele Nüsse. → Abgeschrieben - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Verfälscht - Sie merken sich jede Nuss und vergessen keine. → Verfälscht - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Abgeschrieben
-  - Nr. 41: Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jeder Satz soll das wiedergeben. Wie gut gelingt das? In eigenen Worten · Abgeschrieben · Verfälscht - Eichhörnchen verstecken im Herbst viele Nüsse. - Eichhörnchen verstecken im Herbst sehr viele Nüsse. - Sie merken sich jede Nuss und vergessen keine. - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Lösung: - Eichhörnchen verstecken im Herbst viele Nüsse. → Abgeschrieben - Eichhörnchen verstecken im Herbst sehr viele Nüsse. → Abgeschrieben - Sie merken sich jede Nuss und vergessen keine. → Verfälscht - Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder. → Abgeschrieben - Für den Winter legen sie Nussverstecke an und erschnuppern sie später. → In eigenen Worten - Eichhörnchen halten Winterschlaf und brauchen keine Vorräte. → Verfälscht
-- Hier stehen die Nummern 1 bis 41 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ew-reihe
 

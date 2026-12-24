@@ -48,11 +48,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Stell dir eine Buchseite über Igel vor: oben groß „Der Igel“, darunter kleinere Titel, ein Foto und
 ein farbiger Kasten.
 
+**Merke: Der Igel**
+
+**Nahrung**
+
+Igel fressen vor allem Käfer, Würmer und andere kleine Tiere.
+
+**Zu Hause**
+
+Am Tag schläft der Igel in einem Nest aus Laub.
+
+*Ein Igel sucht im Gras nach Käfern.*
+
+**Merke: Wusstest du?**
+
+Igel können schwimmen.
+
 - Aufgabe `bt-einstieg` (unten)
 
 ### Die Bauteile
 
-- **Bauteile**: Die Teile eines Sachtextes, die sein Aufbau ausmachen.
+- **Bauteile**: Die Teile eines Sachtextes, aus denen er zusammengesetzt ist, zum Beispiel Überschrift, Absatz und Kasten.
 
 **Beispiel: Beispiel**
 
@@ -100,7 +116,7 @@ Du kennst die Bauteile. Als Nächstes findest du damit Informationen.
   - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
 - Link zu Nummer n: `../?bt-werkzeug=n&via=tutor#bt-werkzeug`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? In einem Sachbuch suchst du, unter welcher Überschrift etwas über die Nahrung steht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Bauplan
+  - Nr. 1: Welches Werkzeug hilft dir hier? Eine Sachbuchseite hat viele Teile. Du willst verstehen, wie sie aufgebaut ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Bauplan
   - Nr. 2: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Fragezeichen
   - Nr. 3: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Leseziel
   - Nr. 4: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Erwartung
@@ -112,10 +128,10 @@ Du kennst die Bauteile. Als Nächstes findest du damit Informationen.
   - Nr. 10: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Der Satz hilft dir nicht weiter. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Wörterbuch
   - Nr. 11: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Lesetechnik
   - Nr. 12: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Erwartung
-  - Nr. 13: Welches Werkzeug hilft dir hier? Du willst nachher die Bananenpizza nachbacken. Du fragst dich, was du dafür aus dem Rezept holen musst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Leseziel
+  - Nr. 13: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Leseziel
   - Nr. 14: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Wörterbuch
   - Nr. 15: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Lesetechnik
-  - Nr. 16: Welches Werkzeug hilft dir hier? Morgen willst du auf einen Blick sehen, wovon ein Absatz handelt, ohne ihn noch einmal ganz zu lesen. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Marker
+  - Nr. 16: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Marker
   - Nr. 17: Welches Werkzeug hilft dir hier? Jemand fragt dich, worum es in deinem Text ging. Du hast eine halbe Minute. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Kernaussage
   - Nr. 18: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Vorwissen
   - Nr. 19: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Vorwissen
@@ -208,13 +224,13 @@ Du kennst die Bauteile. Als Nächstes findest du damit Informationen.
 
 ### Aufgabe bt-bild
 
-- Aufgabe: Unter einem Foto steht „Junge Amsel im Nest“. Was ist das?
+- Aufgabe: Auf der Seite oben: Wo steht, ob Igel schwimmen können?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ eine Zwischenüberschrift – Die steht vor einem Abschnitt, nicht unter dem Bild.
-  - ✓ eine Bildunterschrift – Sie erklärt das Bild darüber.
-  - ✗ der Anfang des Haupttextes – Sie gehört zum Bild.
-  - ✗ ein Kasten mit Zusatzwissen – Ein Kasten ist ein abgesetztes Feld mit mehr Text.
-- Lösung: eine Bildunterschrift
-- Erklärung: Die Bildunterschrift gehört zum Bild.
+  - ✗ unter der Zwischenüberschrift „Nahrung“ – Dort geht es nur ums Fressen.
+  - ✓ im Kasten „Wusstest du?“ – Der Kasten bietet Zusatzwissen.
+  - ✗ unter der Zwischenüberschrift „Zu Hause“ – Dort geht es um das Nest.
+  - ✗ in der Bildunterschrift – Sie sagt, was auf dem Bild zu sehen ist.
+- Lösung: im Kasten „Wusstest du?“
+- Erklärung: Zwischenüberschriften, Bildunterschrift und Kasten haben jeweils ihre Aufgabe.
 - Link: [../?via=tutor#bt-bild](../?via=tutor#bt-bild)

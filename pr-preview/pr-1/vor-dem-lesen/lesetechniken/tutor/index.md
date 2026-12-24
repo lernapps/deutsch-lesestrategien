@@ -83,14 +83,14 @@ Du kennst jetzt drei Techniken. Als Nächstes setzt du sie an einem Text ein.
 
 ### Aufgabe lt-einstieg
 
-- Aufgabe: Du willst nur wissen, wann der Bus zur Schule fährt. Was tust du?
+- Aufgabe: Am Bahnhof hängt ein langer Fahrplan. Du willst wissen, wann der Bus zur Schule fährt. Was tust du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Den ganzen Fahrplan von oben bis unten Zeile für Zeile lesen – Du brauchst nur eine Angabe. Das dauert unnötig lang.
-  - ✓ Mit den Augen die Haltestelle und die Uhrzeit suchen – Du weißt, wonach du suchst, und springst direkt dorthin.
-  - ✗ Nur die Überschrift lesen und losgehen – Die Uhrzeit steht nicht in der Überschrift.
-  - ✗ Alle Uhrzeiten auswendig lernen und dann rechnen – Du brauchst nur die eine.
-- Lösung: Mit den Augen die Haltestelle und die Uhrzeit suchen
+  - ✗ Den ganzen Fahrplan von oben bis unten genau lesen – Du brauchst nur eine Angabe. Das dauert unnötig lang.
+  - ✓ Mit den Augen nach Haltestelle und Uhrzeit suchen – Du weißt, wonach du suchst, und springst direkt dorthin.
+  - ✗ Die Überschriften ansehen, um einen Überblick zu bekommen – Ein Überblick nennt dir noch keine Uhrzeit.
+  - ✗ Zuerst die erste Spalte ganz auswendig lernen – Du brauchst nur eine Zeile.
+- Lösung: Mit den Augen nach Haltestelle und Uhrzeit suchen
 - Erklärung: Nicht jeder Text will ganz gelesen werden. Dein Ziel entscheidet.
 - Link: [../?via=tutor#lt-einstieg](../?via=tutor#lt-einstieg)
 
@@ -108,7 +108,7 @@ Du kennst jetzt drei Techniken. Als Nächstes setzt du sie an einem Text ein.
   - Nr. 3: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Lesetechnik
   - Nr. 4: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Lesetechnik
   - Nr. 5: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Leseziel
-  - Nr. 6: Welches Werkzeug hilft dir hier? Du willst nachher die Bananenpizza nachbacken. Du fragst dich, was du dafür aus dem Rezept holen musst. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Leseziel
+  - Nr. 6: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Leseziel
   - Nr. 7: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Erwartung
   - Nr. 8: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Vorwissen
 

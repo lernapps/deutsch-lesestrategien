@@ -89,14 +89,14 @@ Du kannst dich jetzt vorbereiten. Als Nächstes wählst du, wie genau du liest.
 
 ### Aufgabe lz-einstieg
 
-- Aufgabe: Was bringt dir vor dem Lesen am meisten?
+- Aufgabe: Du willst nachher ein Plakat über Kraken machen. Was bringt dir vor dem Lesen am meisten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sich fragen, wozu man den Text lesen will – Ein Ziel hilft dir zu merken, was im Text wichtig ist.
-  - ✗ Sofort beim ersten Wort anfangen und weitersehen – So merkst du erst spät, ob der Text dir hilft.
-  - ✗ Alle langen Wörter im Text zuerst nachschlagen – Du weißt noch gar nicht, welche Wörter du brauchst.
-  - ✗ Die Zeilen zählen, um zu wissen, wie lang er ist – Die Länge sagt nichts darüber, was du suchst.
-- Lösung: Sich fragen, wozu man den Text lesen will
+  - ✓ Mir überlegen, was auf das Plakat soll – So weißt du, worauf du beim Lesen achten musst.
+  - ✗ Mir überlegen, was ich über Kraken schon weiß – Das ist nützlich, sagt dir aber noch nicht, was du für das Plakat brauchst.
+  - ✗ Mir überlegen, wie lang der Text wohl ist – Die Länge sagt nichts darüber, was du suchst.
+  - ✗ Mir überlegen, wie der Text ausgehen könnte – Eine Vermutung hilft, ersetzt aber dein Ziel nicht.
+- Lösung: Mir überlegen, was auf das Plakat soll
 - Erklärung: Wer vorher weiß, wozu er liest, merkt sich das Passende.
 - Link: [../?via=tutor#lz-einstieg](../?via=tutor#lz-einstieg)
 
@@ -114,7 +114,7 @@ Du kannst dich jetzt vorbereiten. Als Nächstes wählst du, wie genau du liest.
   - Nr. 3: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Lesetechnik
   - Nr. 4: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Lesetechnik
   - Nr. 5: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Leseziel
-  - Nr. 6: Welches Werkzeug hilft dir hier? Du willst nachher die Bananenpizza nachbacken. Du fragst dich, was du dafür aus dem Rezept holen musst. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Leseziel
+  - Nr. 6: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Leseziel
   - Nr. 7: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Erwartung
   - Nr. 8: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Vorwissen
 
