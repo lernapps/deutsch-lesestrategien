@@ -1,0 +1,165 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Unbekannte Wörter klären"
+description: "Satz, Wortbausteine oder Wörterbuch: So findest du die Bedeutung."
+competencies: [unbekannte-woerter-klaeren]
+scope: |
+  Die Kinder klären unbekannte Wörter auf drei Wegen: aus dem Satz drum herum, aus den Wortbausteinen und mit
+  dem Wörterbuch. Wortbausteine können täuschen, dann hilft nur das Nachschlagen.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Ein Wort, das du nicht kennst"
+    blocks:
+      - type: text
+        text: |
+          Lies: „Die Raupe spinnt sich in einen Kokon ein und kommt Wochen später als Falter wieder heraus.“
+      - type: single-choice
+        id: uw-einstieg
+        text: "Was ist ein Kokon? Was sagt dir der Satz?"
+        options:
+          - text: "Ein Futter, das die Raupe frisst"
+            correct: false
+            info: "Sie spinnt sich hinein, sie frisst ihn nicht."
+          - text: "Eine Hülle, in der sich das Tier verwandelt"
+            correct: true
+            info: "„spinnt sich ein“ und „wieder heraus“ zeigen eine Hülle."
+          - text: "Ein Ast, auf dem die Raupe schläft"
+            correct: false
+            info: "In einen Ast kann man sich nicht einspinnen."
+          - text: "Ein anderer Name für den fertigen, bunten Falter"
+            correct: false
+            info: "Der Falter kommt erst aus dem Kokon heraus."
+        explanation: "Der Satz drum herum liefert oft Hinweise."
+  - type: section
+    id: regel
+    title: "Drei Wege zur Bedeutung"
+    blocks:
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: |
+              **Satz:** „Er trug eine Joppe, eine kurze Jacke.“ **Wortbausteine:** „nachtaktiv“ ist „Nacht“ und
+              „aktiv“: nachts wach. **Wörterbuch:** „Gezeiten“ sind Ebbe und Flut.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Den Bausteinen blind zu trauen. „Löwenzahn“ ist kein Zahn eines Löwen. Prüfe: Passt die Bedeutung
+              in den Satz?
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 3
+          neu: neu
+          hilft: Hilft dir,
+          diese: "woerterbuch"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Fragezeichen, Wörterbuch.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: uw-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 3
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: woerterbuch
+          rejected:
+            - seed: 1
+              answer: nicht-woerterbuch
+      - type: vue-component
+        id: uw-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: woerter
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                d2: buch
+                d1: buch
+                g6: buch
+                b2: bausteine
+                c1: zusammen
+                c2: zusammen
+          rejected:
+            - seed: 1
+              answer:
+                d2: bausteine
+                d1: buch
+                g6: buch
+                b2: bausteine
+                c1: zusammen
+                c2: zusammen
+      - type: matching
+        id: uw-bausteine
+        text: "Welche Bedeutung passt zu den Wortbausteinen?"
+        pairs:
+          - left: "dämmerungsaktiv"
+            right: "in der Dämmerung wach und auf Futtersuche"
+          - left: "Nagezahn"
+            right: "Zahn zum Abnagen"
+          - left: "Vorratslager"
+            right: "Ort, an dem etwas für später liegt"
+          - left: "Saugnapf"
+            right: "Scheibe, die sich festsaugt"
+        explanation: "Die Teile eines Wortes verraten oft, was es meint."
+      - type: single-choice
+        id: uw-buch
+        text: "„Im Meer schwebt Plankton.“ Du kennst „Plankton“ nicht und hast alle drei Wege geprüft. Was tust du?"
+        options:
+          - text: "Du rätst, dass es eine Art Fisch ist."
+            correct: false
+            info: "Raten ist riskant: Plankton sind winzige Lebewesen, die im Wasser treiben."
+          - text: "Du schlägst das Wort im Wörterbuch nach."
+            correct: true
+            info: "Weder Satz noch Bausteine sagen genug: Jetzt hilft das Wörterbuch."
+          - text: "Du überliest es und hoffst, dass es unwichtig ist."
+            correct: false
+            info: "Vielleicht ist es gerade wichtig."
+          - text: "Du liest den Satz nur noch langsamer."
+            correct: false
+            info: "Im Satz steht nicht genug."
+        explanation: "Wenn Satz und Bausteine nicht reichen, schlag nach."
+      - type: open-task
+        id: uw-offen
+        task: |
+          Ein Text erzählt: „Fledermäuse sind nachtaktiv.“ Erkläre „nachtaktiv“ mit eigenen Worten, sage, wie du
+          darauf kommst, und stelle eine Frage an den Text.
+        points:
+          - text: "Die Erklärung passt: wach oder unterwegs in der Nacht."
+            source: /fragen-und-woerter/unbekannte-woerter/#regel
+          - text: "Du nennst den Weg (Bausteine oder Satz)."
+            source: /fragen-und-woerter/unbekannte-woerter/#regel
+          - text: "Deine Frage beginnt mit einem W-Wort."
+            source: /fragen-und-woerter/fragen-an-den-text/#regel
+          - text: "Ganze Sätze."
+            kind: form
+        solution: |
+          „Nachtaktiv“ heißt, dass ein Tier in der Nacht wach ist. Ich komme darauf durch die Bausteine „Nacht“
+          und „aktiv“. Meine Frage: Wann schlafen Fledermäuse?
+      - type: text
+        text: |
+          Das Fach „Beim Lesen“ ist voll. Im nächsten Kapitel sagst du, was drinsteht.

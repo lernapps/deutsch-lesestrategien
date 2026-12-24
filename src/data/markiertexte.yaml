@@ -20,3 +20,96 @@
     - "Die ~Tänzerin~ ~wackelt~ dabei ~heftig~ mit dem ~Hinterleib~."
     - "Die *Richtung*, in die sie beim ~Wackeln~ läuft, verrät den anderen den ~Weg~ zum Futter."
     - "Je ~länger~ das *Wackeln* ~dauert~, desto *weiter* ist der ~Weg~."
+# Zum Gliedern und für den ganzen Text. Fakten: NABU (Amsel, Biber, Eichhörnchen, Regenwurm), Greenpeace, Spektrum (Krake).
+- id: amsel
+  titel: Die Amsel
+  saetze:
+    - "Das Amselmännchen ist schwarz und hat einen gelben Schnabel."
+    - "Das Weibchen ist braun und fällt weniger auf."
+    - "Amseln fressen Regenwürmer, Insekten und Schnecken."
+    - "Im Herbst picken sie auch gern Beeren."
+    - "Im Frühling baut das Weibchen ein Nest und legt meist vier oder fünf Eier."
+    - "Nach etwa zwei Wochen schlüpfen die Jungen."
+    - "Beide Eltern füttern die Küken, auch noch nach dem Ausfliegen."
+  grenzen:
+    - { nach: 2 }
+    - { nach: 4 }
+  abschnitte:
+    - titel: So sieht sie aus
+      falsch:
+        - { text: Der gelbe Schnabel, hinweis: "Nennt die Überschrift den ganzen Abschnitt oder nur eine Einzelheit?" }
+        - { text: Vögel im Winter, hinweis: "Kommt das in diesem Abschnitt überhaupt vor?" }
+    - titel: Was sie frisst
+      falsch:
+        - { text: Beeren im Herbst, hinweis: "Gilt das für den ganzen Abschnitt oder nur für einen Satz?" }
+        - { text: Wo sie wohnt, hinweis: "Von welchem Thema handeln beide Sätze?" }
+    - titel: Nachwuchs
+      falsch:
+        - { text: Das Nest, hinweis: "Nennt die Überschrift alles: Nest, Eier und Küken?" }
+        - { text: Eier zählen, hinweis: "Was passiert in den Sätzen noch alles?" }
+- id: biber
+  titel: Der Biber
+  saetze:
+    - "Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell."
+    - "Seine großen Nagezähne sind orange und wachsen immer weiter."
+    - "Er frisst nur Pflanzen."
+    - "Im Winter nagt er vor allem die Rinde von Bäumen."
+    - "Er wohnt in einer Burg aus Ästen und Schlamm."
+    - "Der Eingang liegt unter Wasser."
+    - "Mit Dämmen staut er das Wasser, damit der Eingang unter Wasser bleibt."
+  grenzen:
+    - { nach: 2 }
+    - { nach: 4 }
+  abschnitte:
+    - titel: Körper und Zähne
+      falsch:
+        - { text: Orange Zähne, hinweis: "Ist im Abschnitt noch mehr beschrieben als die Zähne?" }
+        - { text: Bäume fällen, hinweis: "Geht es hier schon darum, was er tut?" }
+    - titel: Nahrung
+      falsch:
+        - { text: Rinde im Winter, hinweis: "Deckt das beide Sätze ab oder nur einen?" }
+        - { text: Der Winterschlaf, hinweis: "Kommt Schlafen in diesen Sätzen vor?" }
+    - titel: Wohnen und Bauen
+      falsch:
+        - { text: Der Eingang, hinweis: "Ist das ein Teil oder das Thema des ganzen Abschnitts?" }
+        - { text: Schwimmen lernen, hinweis: "Wovon handeln die drei Sätze?" }
+- id: krake
+  titel: Der Krake
+  saetze:
+    - "Der *Krake* hat ~acht~ *Arme* mit vielen *Saugnäpfen*."
+    - "Er hat ~keine~ ~Knochen~ und ~zwängt~ sich durch ~enge~ Spalten."
+    - "Mit seinem harten *Schnabel* ~knackt~ er die ~Schalen~ von Krebsen und Muscheln."
+    - "Außerdem hat er ~drei~ *Herzen*."
+    - "Seine *Haut* kann in ~Sekunden~ ~Farbe~ und ~Muster~ *wechseln*."
+    - "So *tarnt* er sich vor ~Feinden~ zwischen Steinen und Algen."
+  grenzen:
+    - { nach: 4, auch: [3] }
+  abschnitte:
+    - titel: Ein besonderer Körper
+      falsch:
+        - { text: Acht Arme, hinweis: "Die Sätze nennen auch Knochen, Schnabel und Herzen." }
+        - { text: Jagd auf Fische, hinweis: "Kommt das im Abschnitt vor?" }
+    - titel: Tarnung durch Farbe
+      falsch:
+        - { text: Steine und Algen, hinweis: "Das ist nur ein Ort. Worum geht es in beiden Sätzen?" }
+        - { text: Der Schnabel, hinweis: "In diesem Abschnitt geht es um etwas anderes." }
+- id: regenwurm
+  titel: Der Regenwurm
+  saetze:
+    - "Der *Regenwurm* hat ~keine~ ~Lunge~, er *atmet* durch die *Haut*."
+    - "Deshalb darf er nicht ~austrocknen~."
+    - "Er ~lebt~ im Boden und ~gräbt~ dort lange *Gänge*."
+    - "Durch die Gänge ~gelangen~ *Luft* und Wasser in die Erde."
+    - "~Außerdem~ zieht er altes *Laub* hinunter und ~frisst~ es."
+    - "Aus seinem Kot wird ~guter~ *Dünger* für ~Pflanzen~."
+  grenzen:
+    - { nach: 2 }
+  abschnitte:
+    - titel: So atmet er
+      falsch:
+        - { text: Trockene Erde, hinweis: "Das ist nur eine Gefahr. Wovon handeln beide Sätze?" }
+        - { text: Das Graben, hinweis: "In diesen Sätzen gräbt der Wurm noch nicht." }
+    - titel: Was er für den Boden tut
+      falsch:
+        - { text: Sein Kot, hinweis: "Nennt das nur den letzten Satz oder alles?" }
+        - { text: Feinde des Wurms, hinweis: "Kommt ein Feind vor?" }

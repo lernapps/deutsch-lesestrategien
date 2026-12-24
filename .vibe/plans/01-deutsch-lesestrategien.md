@@ -214,8 +214,9 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die anderen 15 Seiten folgen diesem Muster. Kleinigkeit: „neu“ nur beim Werkzeug dieser Seite (nicht bei der Schere).
 - [ ] Kapitel 1 vor-dem-lesen (leseziel, lesetechniken, techniken-anwenden) mit Zuordnen und K-16-Hüllen
 - [ ] Kapitel 2 Rest: sinnabschnitte, ganzer-text
 - [ ] Kapitel 3 fragen-und-woerter mit Wiederholungsseite

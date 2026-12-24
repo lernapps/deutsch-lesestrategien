@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Informationen finden"
+description: "Erst zur richtigen Zwischenüberschrift, dann genau lesen."
+competencies: [sachtext-aufbau]
+scope: |
+  Die Kinder finden in einem gegliederten Sachtext Informationen: Sie wählen über die Zwischenüberschrift den
+  Abschnitt und lesen dort genau.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Erst der Wegweiser"
+    blocks:
+      - type: text
+        text: |
+          Lies den Sachtext. Du musst noch nichts behalten.
+      - type: vue-component
+        id: if-lesen
+        component: TextReader
+        props:
+          id: eichhoernchen
+          name: "Das Eichhörnchen, Sachtext"
+          categories:
+            - { id: antwort, name: Antwort }
+            - { id: frage, name: Frage }
+          text: { file: eichhoernchen }
+          credit: { file: eichhoernchen, as: credit }
+        nojs: { file: eichhoernchen }
+      - type: single-choice
+        id: if-einstieg
+        text: "Du suchst, wie Eichhörnchen durch den Winter kommen. Wo liest du genau?"
+        options:
+          - text: "Unter „Wo es wohnt“"
+            correct: false
+            info: "Dort geht es um das Zuhause."
+          - text: "Unter „Durch den Winter“"
+            correct: true
+            info: "Die Zwischenüberschrift passt zu deiner Frage."
+          - text: "Unter „Was es frisst“"
+            correct: false
+            info: "Dort steht, was auf den Tisch kommt."
+          - text: "Alle Abschnitte zweimal"
+            correct: false
+            info: "Das ist mehr Arbeit als nötig."
+        explanation: "Die Zwischenüberschrift führt dich zum Abschnitt."
+  - type: section
+    id: regel
+    title: "So findest du"
+    blocks:
+      - type: example
+        title: "Vorgehen"
+        blocks:
+          - type: text
+            text: |
+              1. Frage klären. 2. Zwischenüberschriften ansehen. 3. Im passenden Abschnitt genau lesen. 4.
+              Antwort mit dem Text prüfen.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Beim ersten passenden Wort aufzuhören. Lies den Satz zu Ende: „keinen Winterschlaf, sondern
+              Winterruhe“ hat zwei Hälften.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 5
+          neu: neu
+          hilft: Hilft dir,
+          diese: "bauplan"
+        nojs: |
+          Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: if-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 5
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: bauplan
+          rejected:
+            - seed: 1
+              answer: nicht-bauplan
+      - type: vue-component
+        id: if-belege
+        component: MarkingExercise
+        props:
+          text: { file: eichhoernchen }
+          credit: { file: eichhoernchen, as: credit }
+          tasks:
+            - task: "Wo baut das Eichhörnchen sein Nest? Markiere die Stelle."
+              category: Antwort
+              share: 0.4
+              passages:
+                - "Hoch oben im Baum baut es sein Nest, den Kobel"
+            - task: "Wie finden die Tiere ihre Verstecke wieder? Markiere die Stelle."
+              category: Antwort
+              share: 0.4
+              passages:
+                - "mit dem Geruchssinn"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - from: 16
+                  to: 25
+          rejected:
+            - seed: 1
+              answer:
+                - from: 0
+                  to: 0
+      - type: ordering
+        id: if-reihe
+        text: "Du willst wissen, ob Eichhörnchen Winterschlaf halten. Ordne."
+        items:
+          - "Die Frage klären"
+          - "Die Zwischenüberschriften ansehen"
+          - "„Durch den Winter“ genau lesen"
+          - "Die Antwort mit dem Satz vergleichen"
+        explanation: "Vom Wegweiser zum Satz."
+      - type: single-choice
+        id: if-winter
+        text: "Was stimmt laut Text?"
+        options:
+          - text: "Eichhörnchen halten Winterschlaf."
+            correct: false
+            info: "Der Text sagt: keinen Winterschlaf."
+          - text: "Sie halten Winterruhe und nutzen Vorräte."
+            correct: true
+            info: "Beide Angaben stehen unter „Durch den Winter“."
+          - text: "Sie verlieren im Winter ihren Geruchssinn."
+            correct: false
+            info: "Er hilft ihnen gerade beim Finden."
+          - text: "Sie finden alle Verstecke wieder."
+            correct: false
+            info: "Im Text steht „viele“, nicht „alle“."
+        explanation: "„Viele“ ist etwas anderes als „alle“."
+      - type: open-task
+        id: if-offen
+        task: |
+          Schreibe zwei Fragen zum Eichhörnchen-Text, die man nur mit verschiedenen Zwischenüberschriften
+          beantworten kann. Nenne zu jeder die Überschrift und die Antwort.
+        points:
+          - text: "Zwei Fragen, deren Antworten im Text stehen."
+            source: /sachtexte/informationen-finden/#regel
+          - text: "Du nennst zu jeder Frage die passende Zwischenüberschrift."
+            source: /sachtexte/bauteile/#regel
+          - text: "Die Antworten stimmen mit dem Text."
+            source: /sachtexte/informationen-finden/#regel
+          - text: "Ganze Sätze."
+            kind: form
+        solution: |
+          Wo wohnt das Eichhörnchen? („Wo es wohnt“: in Wäldern, Parks und Gärten.) Was frisst es? („Was es
+          frisst“: Samen, Nüsse und Kastanien.)
+      - type: text
+        text: |
+          Du findest dich in Sachtexten zurecht. Als Nächstes liest du Zahlen aus Tabellen und Diagrammen.

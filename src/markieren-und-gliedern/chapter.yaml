@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Beim Lesen markieren und gliedern
 summary: Du hebst wenige Wörter hervor, teilst Texte in Abschnitte und gibst ihnen Überschriften.
-pages: [schluesselwoerter]
+pages: [schluesselwoerter, sinnabschnitte, ganzer-text]

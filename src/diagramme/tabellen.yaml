@@ -1,0 +1,191 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Tabellen lesen"
+description: "Zeile und Spalte führen zur Zahl."
+competencies: [diagramme-lesen]
+scope: |
+  Die Kinder lesen Zahlen aus einer Tabelle ab, vergleichen sie und erkennen, was die Tabelle nicht sagt. Alle
+  Zahlen sind ausgedacht.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Zahlen auf einen Blick"
+    blocks:
+      - type: text
+        text: |
+          In einer Tabelle steht in jeder Zeile eine Gruppe, daneben ihre Zahl.
+      - type: table
+        caption: Gelesene Bücher der Murmelklasse (ausgedacht)
+        header: [Monat, Bücher]
+        rows:
+          - [Mai, "8"]
+          - [Juni, "14"]
+          - [Juli, "6"]
+      - type: single-choice
+        id: tb-einstieg
+        text: "In welchem Monat wurden die meisten Bücher gelesen?"
+        options:
+          - text: "im Mai"
+            correct: false
+            info: "8 ist nicht die größte Zahl."
+          - text: "im Juni"
+            correct: true
+            info: "14 ist die größte Zahl."
+          - text: "im Juli"
+            correct: false
+            info: "6 ist die kleinste."
+          - text: "Das steht nicht da"
+            correct: false
+            info: "Die Zahlen stehen in der zweiten Spalte."
+        explanation: "Vergleiche alle Zahlen einer Spalte."
+  - type: section
+    id: regel
+    title: "Zeile, Spalte, Zahl"
+    blocks:
+      - type: definition
+        term: Tabelle
+        explanation: "Zahlen oder Angaben in Zeilen und Spalten."
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: |
+              Zeile „Juni“, Spalte „Bücher“: 14. Unterschied zwischen Juni und Juli: 14 minus 6 ist 8.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              In die Nachbarzeile zu rutschen. Halte den Finger auf der Zeile. Und: Die Tabelle sagt nicht,
+              **warum** im Juni mehr gelesen wurde.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 6
+          neu: neu
+          hilft: Hilft dir,
+          diese: "diagramm"
+        nojs: |
+          Der Lese-Werkzeugkasten, eigene Werkzeuge: Bauplan und Diagramm-Leser.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: tb-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 6
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: diagramm
+          rejected:
+            - seed: 1
+              answer: nicht-diagramm
+      - type: vue-component
+        id: tb-lesen
+        component: DiagrammLeser
+        props:
+          themen: { data: diagramm-themen }
+          art: tabelle
+          fragen: wert,groesster,kleinster,unterschied
+          kategorie: Gruppe
+          texte:
+            wert: "Wie viele {zaehlt} sind es bei „{a}“?"
+            groesster: Welche Gruppe hat am meisten?
+            kleinster: Welche Gruppe hat am wenigsten?
+            unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
+            anteil: "Welcher Satz passt zum Stück „{a}“?"
+            aussage: "Stimmt das? {a}"
+            stimmt: Stimmt
+            stimmtNicht: Stimmt nicht
+            nichts: Dazu sagt das Diagramm nichts
+            haelfte: genau die Hälfte
+            viertel: genau ein Viertel
+            mehrAlsHaelfte: mehr als die Hälfte
+            wenigerAlsViertel: weniger als ein Viertel
+            zahl: Deine Zahl
+            unbeantwortet: Gib zuerst eine Antwort.
+            wertFalsch: "Lies den Namen der Gruppe genau, dann geh bis zum Ende ihrer Zahl."
+            unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
+            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
+              rechter Winkel."
+            aussageFalsch:
+              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
+              Diagramm sie nicht."
+        examples:
+          accepted:
+            - seed: 1
+              answer: "4"
+          rejected:
+            - seed: 1
+              answer: "5"
+      - type: vue-component
+        id: tb-aussage
+        component: DiagrammLeser
+        props:
+          themen: { data: diagramm-themen }
+          art: tabelle
+          fragen: aussage,unterschied,aussage
+          kategorie: Gruppe
+          texte:
+            wert: "Wie viele {zaehlt} sind es bei „{a}“?"
+            groesster: Welche Gruppe hat am meisten?
+            kleinster: Welche Gruppe hat am wenigsten?
+            unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
+            anteil: "Welcher Satz passt zum Stück „{a}“?"
+            aussage: "Stimmt das? {a}"
+            stimmt: Stimmt
+            stimmtNicht: Stimmt nicht
+            nichts: Dazu sagt das Diagramm nichts
+            haelfte: genau die Hälfte
+            viertel: genau ein Viertel
+            mehrAlsHaelfte: mehr als die Hälfte
+            wenigerAlsViertel: weniger als ein Viertel
+            zahl: Deine Zahl
+            unbeantwortet: Gib zuerst eine Antwort.
+            wertFalsch: "Lies den Namen der Gruppe genau, dann geh bis zum Ende ihrer Zahl."
+            unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
+            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
+              rechter Winkel."
+            aussageFalsch:
+              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
+              Diagramm sie nicht."
+        examples:
+          accepted:
+            - seed: 1
+              answer: stimmt
+          rejected:
+            - seed: 1
+              answer: falsch
+      - type: single-choice
+        id: tb-grund
+        text: "Was kann eine Tabelle mit Buchzahlen nicht sagen?"
+        options:
+          - text: "wie viele Bücher im Juni gelesen wurden"
+            correct: false
+            info: "Das steht in der Zeile Juni."
+          - text: "in welchem Monat am wenigsten gelesen wurde"
+            correct: false
+            info: "Das liest du aus den Zahlen."
+          - text: "warum im Juni mehr gelesen wurde"
+            correct: true
+            info: "Der Grund steht nicht in Zahlen."
+          - text: "wie groß der Unterschied zwischen Mai und Juli ist"
+            correct: false
+            info: "Das rechnest du aus zwei Zahlen."
+        explanation: "Zahlen zeigen, was ist, nicht warum."
+      - type: text
+        text: |
+          Du liest Tabellen. Als Nächstes zeichnen Säulen und Balken die Zahlen.

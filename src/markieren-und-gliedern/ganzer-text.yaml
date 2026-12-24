@@ -1,0 +1,236 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Ein ganzer Text mit Marker und Schere"
+description: "Markieren, gliedern und überschreiben an einem Text."
+competencies: [markieren-und-gliedern]
+scope: |
+  Die Kinder arbeiten einen ganzen kurzen Sachtext durch: erst gliedern, dann Schlüsselwörter markieren und
+  Überschriften wählen. Daraus entsteht die Grundlage, den Inhalt kurz wiederzugeben.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Beides auf einmal"
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite nutzt du Marker und Schere an einem ganzen Text.
+      - type: single-choice
+        id: gt-einstieg
+        text: "Was machst du zuerst, wenn du Marker und Schere an einem Text nutzen willst?"
+        options:
+          - text: "Alle Wörter der ersten Zeile markieren"
+            correct: false
+            info: "Ohne Überblick weißt du nicht, was wichtig ist."
+          - text: "Den Text einmal ganz lesen und das Thema erfassen"
+            correct: true
+            info: "Erst der Überblick zeigt, was wichtig ist und wo ein neuer Gedanke beginnt."
+          - text: "Zwischen alle Sätze Schnitte setzen"
+            correct: false
+            info: "Dann hat jeder Satz einen eigenen Abschnitt."
+          - text: "Zuerst eine Überschrift erfinden, ohne den Text zu lesen"
+            correct: false
+            info: "Eine Überschrift braucht den Inhalt."
+        explanation: "Überblick, dann Gliederung, dann Markierungen."
+  - type: section
+    id: regel
+    title: "Der Weg durch den Text"
+    blocks:
+      - type: example
+        title: "Reihenfolge"
+        blocks:
+          - type: text
+            text: |
+              1. Lies den Text ganz. 2. Frag dich, wo ein neuer Gedanke beginnt. 3. Markiere je Abschnitt wenige
+              Wörter. 4. Wähle eine Überschrift, die zu allen Sätzen passt.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Beim ersten Lesen schon alles zu markieren. Dann weißt du noch nicht, was wichtig ist.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 2
+          neu: neu
+          hilft: Hilft dir,
+          diese: "marker,schere"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker und Schere.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: gt-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 2
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: schere
+          rejected:
+            - seed: 1
+              answer: nicht-schere
+      - type: vue-component
+        id: gt-krake
+        component: TextMarker
+        props:
+          texte: { data: markiertexte }
+          auswahl: krake
+          modus: alles
+          meldungen:
+            unbeantwortet: Tippe zuerst an, was gefragt ist.
+            zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
+            verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern."
+            fehlt: "Es fehlen noch wichtige Wörter ({n}). Schau besonders in Satz {satz}."
+            unnoetig: "„{wort}“ trägt hier nicht den Sinn. Sagt der Satz ohne dieses Wort noch dasselbe?"
+            anzahl: Setze genau {m} Schnitte.
+            grenze: "Der Schnitt nach Satz {satz} passt nicht. Worum geht es vor dem Strich, worum danach?"
+            titel: "Die Überschrift von Abschnitt {k} passt nicht. {hinweis}"
+          beschriftung:
+            woerter: Markiere die Schlüsselwörter.
+            gliedern: "Teile den Text mit {m} Schnitten in Sinnabschnitte und wähle zu jedem eine Überschrift."
+            alles: "Markiere die Schlüsselwörter, teile den Text mit {m} Schnitten und wähle die Überschriften."
+            schnitt: Nach Satz {satz} schneiden
+            abschnitt: Überschrift für Abschnitt {k}
+            loesungWoerter: "Schlüsselwörter:"
+            loesungSchnitte: "Schnitte nach den Sätzen:"
+            loesungTitel: "Überschriften:"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                woerter:
+                  - 0:1
+                  - 0:4
+                  - 0:7
+                  - 2:3
+                  - 3:4
+                  - 4:1
+                  - 4:8
+                  - 5:1
+                schnitte:
+                  - 4
+                titel:
+                  - Ein besonderer Körper
+                  - Tarnung durch Farbe
+          rejected:
+            - seed: 1
+              answer:
+                woerter:
+                  - 0:4
+                  - 0:7
+                  - 2:3
+                  - 3:4
+                  - 4:1
+                  - 4:8
+                  - 5:1
+                schnitte:
+                  - 4
+                titel:
+                  - Ein besonderer Körper
+                  - Tarnung durch Farbe
+      - type: single-choice
+        id: gt-ueber
+        text: "Ein Abschnitt erzählt, dass Regenwürmer keine Lunge haben, durch die Haut atmen und nicht austrocknen
+          dürfen. Welche Überschrift passt?"
+        options:
+          - text: "Wo der Regenwurm wohnt"
+            correct: false
+            info: "Der Wohnort kommt in diesen Sätzen nicht vor."
+          - text: "So atmet der Regenwurm"
+            correct: true
+            info: "Alle drei Aussagen drehen sich ums Atmen."
+          - text: "Die Lunge"
+            correct: false
+            info: "Der Wurm hat keine Lunge, und es geht um mehr."
+          - text: "Gefahren für Tiere"
+            correct: false
+            info: "Zu weit: Es geht um den Regenwurm und seine Haut."
+        explanation: "Die Überschrift nennt, was alle Sätze verbindet."
+      - type: vue-component
+        id: gt-wurm
+        component: TextMarker
+        props:
+          texte: { data: markiertexte }
+          auswahl: regenwurm
+          modus: alles
+          meldungen:
+            unbeantwortet: Tippe zuerst an, was gefragt ist.
+            zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
+            verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern."
+            fehlt: "Es fehlen noch wichtige Wörter ({n}). Schau besonders in Satz {satz}."
+            unnoetig: "„{wort}“ trägt hier nicht den Sinn. Sagt der Satz ohne dieses Wort noch dasselbe?"
+            anzahl: Setze genau {m} Schnitte.
+            grenze: "Der Schnitt nach Satz {satz} passt nicht. Worum geht es vor dem Strich, worum danach?"
+            titel: "Die Überschrift von Abschnitt {k} passt nicht. {hinweis}"
+          beschriftung:
+            woerter: Markiere die Schlüsselwörter.
+            gliedern: "Teile den Text mit {m} Schnitten in Sinnabschnitte und wähle zu jedem eine Überschrift."
+            alles: "Markiere die Schlüsselwörter, teile den Text mit {m} Schnitten und wähle die Überschriften."
+            schnitt: Nach Satz {satz} schneiden
+            abschnitt: Überschrift für Abschnitt {k}
+            loesungWoerter: "Schlüsselwörter:"
+            loesungSchnitte: "Schnitte nach den Sätzen:"
+            loesungTitel: "Überschriften:"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                woerter:
+                  - 0:1
+                  - 0:6
+                  - 0:9
+                  - 2:8
+                  - 3:4
+                  - 4:4
+                  - 5:5
+                schnitte:
+                  - 2
+                titel:
+                  - So atmet er
+                  - Was er für den Boden tut
+          rejected:
+            - seed: 1
+              answer:
+                woerter:
+                  - 0:6
+                  - 0:9
+                  - 2:8
+                  - 3:4
+                  - 4:4
+                  - 5:5
+                schnitte:
+                  - 2
+                titel:
+                  - So atmet er
+                  - Was er für den Boden tut
+      - type: open-task
+        id: gt-offen
+        task: |
+          Denk an den Text über den Regenwurm. Schreibe für jeden der zwei Sinnabschnitte eine eigene
+          Überschrift und je zwei Schlüsselwörter.
+        points:
+          - text: "Zwei Überschriften, eine zum Atmen und eine zum Nutzen für den Boden."
+            source: /markieren-und-gliedern/sinnabschnitte/#regel
+          - text: "Je Abschnitt wenige Schlüsselwörter."
+            source: /markieren-und-gliedern/schluesselwoerter/#regel
+          - text: "Die Überschriften passen zum ganzen Abschnitt."
+            source: /markieren-und-gliedern/sinnabschnitte/#regel
+        solution: |
+          Abschnitt 1: „Atmen ohne Lunge“ (Haut, atmet).
+
+          Abschnitt 2: „Helfer im Boden“ (Gänge, Dünger).
+      - type: text
+        text: |
+          Du hast das Fach „Beim Lesen“ zur Hälfte gefüllt. Als Nächstes stellst du Fragen an den Text.

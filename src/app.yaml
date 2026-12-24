@@ -7,7 +7,7 @@ intro: |
   Lesen sagst du, was drinsteht. Dafür füllst du einen Lese-Werkzeugkasten. Er hat drei Fächer. Dazu kommen zwei
   eigene Werkzeuge für Sachtexte und Diagramme.
 languages: [de]
-chapters: [markieren-und-gliedern]
+chapters: [vor-dem-lesen, markieren-und-gliedern, fragen-und-woerter, kernaussagen, sachtexte, diagramme]
 sources:
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/
@@ -19,6 +19,18 @@ sources:
     url: https://www.anl.bayern.de/projekte/tierelive/doc/004_fledermaus_ges_ba.pdf
   - title: FU Berlin, R. Menzel, Zum Bienentanz (Biologie in unserer Zeit)
     url: https://www.bcp.fu-berlin.de/biologie/arbeitsgruppen/neurobiologie/ag_menzel/news/biuz7014_202410802_Menzel_Bienentanz_BF_m_A.pdf
+  - title: NABU, Die Amsel im Porträt
+    url: https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/amsel/
+  - title: NABU, Das Eichhörnchen im Porträt
+    url: https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/das-eichhoernchen-im-portraet
+  - title: NABU, Der Regenwurm
+    url: https://www.nabu.de/natur-und-artenwissen/sonstige-tierarten/der-regenwurm
+  - title: Greenpeace, 10 Fakten über Kraken
+    url: https://www.greenpeace.org/luxembourg/de/aktualitaet/18592/10-unglaubliche-fakten-ueber-kraken/
+  - title: Max-Planck-Gesellschaft, Farbwellen beim Tintenfisch
+    url: https://www.mpg.de/8330866/farbwellen-tintenfisch
+  - title: DWDS, Digitales Wörterbuch der deutschen Sprache
+    url: https://www.dwds.de/
 scope:
   text: |
     Die App übt Lesestrategien mit kurzen Sach- und Erzähltexten: vor dem Lesen ein Leseziel, Vorwissen und

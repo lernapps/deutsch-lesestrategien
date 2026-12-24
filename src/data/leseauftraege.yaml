@@ -46,3 +46,43 @@
   auftrag: Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile.
   werkzeug: schere
   hinweis: Was musst du tun, bevor du Teile benennen kannst?
+- id: frage-verstehen
+  auftrag: Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast.
+  werkzeug: fragezeichen
+  hinweis: Was kannst du dich selbst fragen, während du liest?
+- id: frage-neugier
+  auftrag: Bei einem Satz stutzt du und willst wissen, warum das so ist. Du hältst das fest.
+  werkzeug: fragezeichen
+  hinweis: Willst du hier etwas vom Text wissen oder ein Wort nachschlagen?
+- id: woerter-gezeiten
+  auftrag: Im Text steht „Gezeiten“. Der Satz hilft dir nicht weiter.
+  werkzeug: woerterbuch
+  hinweis: Wo erfährst du, was ein Wort bedeutet, wenn der Text es nicht verrät?
+- id: woerter-bedeutung
+  auftrag: Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast.
+  werkzeug: woerterbuch
+  hinweis: Liegt das Problem am Inhalt des Satzes oder an einem einzelnen Wort?
+- id: kern-erzaehlen
+  auftrag: Jemand fragt dich, worum es in deinem Text ging. Du hast eine halbe Minute.
+  werkzeug: kernaussage
+  hinweis: Willst du alles wiederholen oder das Wichtigste sagen?
+- id: kern-merken
+  auftrag: Am Ende des Kapitels willst du in zwei Sätzen aufschreiben, was du gelernt hast, ohne abzuschreiben.
+  werkzeug: kernaussage
+  hinweis: Suchst du eine Zahl, oder fasst du das Ganze zusammen?
+- id: bauplan-suchen
+  auftrag: In einem Sachbuch suchst du, unter welcher Überschrift etwas über die Nahrung steht.
+  werkzeug: bauplan
+  hinweis: Welche Teile eines Sachtextes zeigen dir, wo etwas steht?
+- id: bauplan-bild
+  auftrag: Neben einem Foto steht ein kurzer Satz. Du willst wissen, was solche Teile dir verraten.
+  werkzeug: bauplan
+  hinweis: Geht es um den Inhalt oder um den Aufbau der Seite?
+- id: diagramm-saeule
+  auftrag: In einem Bild mit Säulen willst du herausfinden, welche Gruppe die meisten Stimmen hat.
+  werkzeug: diagramm
+  hinweis: Liest du hier Sätze oder Zahlen aus einer Zeichnung?
+- id: diagramm-tabelle
+  auftrag: Eine Tabelle zeigt, wie viele Bücher jede Klasse gelesen hat. Du suchst den Unterschied zweier Zahlen.
+  werkzeug: diagramm
+  hinweis: Wo stehen die Angaben, und wie vergleichst du sie?

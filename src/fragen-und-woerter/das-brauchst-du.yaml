@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Das brauchst du hier"
+description: "Kurz wiederholt: ein Wort im Wörterbuch nachschlagen."
+recap: deutsch/im-woerterbuch-nachschlagen
+scope: |
+  Wiederholung: Ein Wörterbuch ist nach dem Alphabet geordnet. Die Kinder schlagen die Grundform eines Wortes
+  nach, etwa den Infinitiv bei Verben und die Einzahl bei Nomen.
+blocks:
+  - type: section
+    id: wiederholen
+    title: "Kannst du das schon?"
+    blocks:
+      - type: text
+        text: |
+          Ich kann die Schreibung eines Wortes im Wörterbuch und mit einer digitalen Rechtschreibhilfe
+          nachschlagen.
+
+          So geht es: Ein Wörterbuch ist nach dem **Alphabet** geordnet. Bei gleichen ersten Buchstaben
+          entscheidet der nächste. Du suchst die **Grundform**: bei „sie nagte“ suchst du „nagen“, bei „die
+          Häuser“ suchst du „Haus“.
+      - type: self-test
+        question: Unter welchem Wort schlägst du „Dämme“ nach?
+        options:
+          - { text: Damm, correct: true, info: "Die Einzahl ist die Grundform." }
+          - { text: Dämme, correct: false, info: "Die Mehrzahl steht meist nur beim Eintrag der Einzahl." }
+          - { text: dämmen, correct: false, info: "Das ist ein Verb mit anderer Bedeutung." }

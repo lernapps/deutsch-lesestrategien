@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fragen stellen und Wörter klären
+summary: Du prüfst dein Verstehen mit Fragen und klärst unbekannte Wörter.
+pages: [das-brauchst-du, fragen-an-den-text, unbekannte-woerter]

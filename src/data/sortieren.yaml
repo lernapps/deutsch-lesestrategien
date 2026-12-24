@@ -1,0 +1,269 @@
+- id: vorbereiten
+  auftrag: Vor dem Lesen eines Textes über Kraken. Was ist was?
+  faecher:
+    - { id: ziel, name: Leseziel }
+    - { id: wissen, name: Vorwissen }
+    - { id: erwartung, name: Erwartung }
+  karten:
+    - {
+        id: z1,
+        fach: ziel,
+        text: "Ich will herausfinden, wie Kraken ihre Farbe ändern.",
+        hinweis: "Sagt der Satz, wozu du liest?",
+      }
+    - {
+        id: z2,
+        fach: ziel,
+        text: "Ich brauche drei Fakten für mein Plakat.",
+        hinweis: "Sagt der Satz, wofür du den Text brauchst?",
+      }
+    - { id: w1, fach: wissen, text: "Kraken leben im Meer.", hinweis: "Weißt du das schon, bevor du liest?" }
+    - { id: w2, fach: wissen, text: "Ein Krake hat acht Arme.", hinweis: "Ist das etwas, das du schon kennst?" }
+    - {
+        id: e1,
+        fach: erwartung,
+        text: "Sicher erklärt der Text, was in der Haut passiert.",
+        hinweis: "Geht es um das, was im Text noch kommt?",
+      }
+    - {
+        id: e2,
+        fach: erwartung,
+        text: "Vielleicht steht auch drin, ob Kraken Farben sehen.",
+        hinweis: "Ist es eine Vermutung über den Text?",
+      }
+    - id: g1
+      fach: ziel
+      text: "Ich will prüfen, ob meine Vermutung über die Farben stimmt."
+      hinweis: "Achte auf „Ich will“: Sagt der Satz, wozu du liest?"
+      grenzfall: "Hier steckt eine Vermutung drin, aber der Satz sagt, wozu du liest. Er ist ein Leseziel."
+    - id: g2
+      fach: erwartung
+      text: "Wahrscheinlich geht es um Tarnung, weil das oben im Titel anklingt."
+      hinweis: "Weißt du das oder vermutest du es?"
+      grenzfall: "„Wahrscheinlich“ zeigt: Du weißt es noch nicht. Du erwartest es."
+- id: technik
+  auftrag: Welche Lesetechnik passt?
+  faecher:
+    - { id: ueber, name: Überfliegen }
+    - { id: suchen, name: Gezielt suchen }
+    - { id: genau, name: Genau lesen }
+  karten:
+    - {
+        id: t1,
+        fach: ueber,
+        text: "Passt dieses Buch zu meinem Thema?",
+        hinweis: "Brauchst du Einzelheiten oder nur das Thema?",
+      }
+    - {
+        id: t2,
+        fach: ueber,
+        text: "Wovon handelt dieser lange Artikel ungefähr?",
+        hinweis: "Was reicht dir hier: alles oder ein Überblick?",
+      }
+    - { id: t3, fach: suchen, text: "Wann fährt der nächste Bus?", hinweis: "Suchst du eine einzelne Angabe?" }
+    - {
+        id: t4,
+        fach: suchen,
+        text: "Auf welcher Seite steht „Biber“ im Register?",
+        hinweis: "Weißt du schon, wonach du Ausschau hältst?",
+      }
+    - {
+        id: t5,
+        fach: genau,
+        text: "Du baust nach einer Anleitung ein Vogelhaus.",
+        hinweis: "Was passiert, wenn du einen Schritt überliest?",
+      }
+    - {
+        id: t6,
+        fach: genau,
+        text: "Du liest die Regeln für ein neues Spiel, um es zu erklären.",
+        hinweis: "Musst du jede Regel verstehen?",
+      }
+    - id: g3
+      fach: suchen
+      text: "Ein langer Kochtext: Du willst nur wissen, wie viele Eier hinein müssen."
+      hinweis: "Liest du alles, oder suchst du eine Angabe?"
+      grenzfall: "Ein Rezept liest man oft genau. Hier willst du aber nur eine Angabe, also suchst du gezielt."
+    - id: g4
+      fach: genau
+      text: "Eine kurze Nachricht: „Treffpunkt nicht an der Schule, sondern am Bahnhof.“"
+      hinweis: "Was passiert, wenn du ein kleines Wort übersiehst?"
+      grenzfall: "Kurze Texte verführen zum Überfliegen. Ein „nicht“ zu übersehen, wäre aber ein Fehler."
+- id: fragen
+  auftrag: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage?
+  faecher:
+    - { id: eine, name: An einer Stelle }
+    - { id: mehrere, name: An mehreren Stellen }
+    - { id: nicht, name: Nicht im Text }
+  karten:
+    - {
+        id: f1,
+        fach: eine,
+        text: "Wo liegt der Eingang zur Biberburg?",
+        hinweis: "Wie viele Sätze brauchst du für die Antwort?",
+      }
+    - {
+        id: f2,
+        fach: eine,
+        text: "Was frisst der Biber im Winter besonders gern?",
+        hinweis: "Steht die Antwort in einem einzigen Satz?",
+      }
+    - {
+        id: f3,
+        fach: mehrere,
+        text: "Womit ist der Biber für das Leben am Wasser ausgestattet?",
+        hinweis: "Sammelst du die Antwort aus mehreren Sätzen?",
+      }
+    - {
+        id: f4,
+        fach: mehrere,
+        text: "Warum braucht der Biber Dämme und wie baut er sie?",
+        hinweis: "Reicht ein Satz, oder brauchst du zwei?",
+      }
+    - { id: f5, fach: nicht, text: "Wie alt wird ein Biber?", hinweis: "Suche im Text nach einer Zahl zum Alter." }
+    - { id: f6, fach: nicht, text: "Wie schwer ist ein Biber?", hinweis: "Kommt im Text ein Gewicht vor?" }
+    - id: g5
+      fach: nicht
+      text: "Warum sind die Nagezähne des Bibers orange?"
+      hinweis: "Der Text nennt die Farbe. Nennt er auch den Grund?"
+      grenzfall: "Die Farbe steht da, der Grund nicht. Ein Wort im Text ist noch keine Antwort."
+- id: woerter
+  auftrag: Womit findest du heraus, was das Wort bedeutet?
+  faecher:
+    - { id: zusammen, name: Satz drum herum }
+    - { id: bausteine, name: Wortbausteine }
+    - { id: buch, name: Wörterbuch }
+  karten:
+    - { id: b1, fach: bausteine, text: "Laubnest", hinweis: "Zerlege das Wort: Kennst du seine Teile?" }
+    - { id: b2, fach: bausteine, text: "Winterschlaf", hinweis: "Sagen dir die Teile des Wortes schon etwas?" }
+    - {
+        id: c1,
+        fach: zusammen,
+        text: "Sie trug eine Joppe, eine dicke kurze Jacke, gegen die Kälte.",
+        hinweis: "Erklärt der Satz selbst das Wort?",
+      }
+    - {
+        id: c2,
+        fach: zusammen,
+        text: "Das Eichhörnchen kletterte in seinen Kobel, sein Nest hoch oben im Baum.",
+        hinweis: "Steht die Bedeutung von „Kobel“ gleich daneben?",
+      }
+    - {
+        id: d1,
+        fach: buch,
+        text: "Die Gezeiten sind hier stark.",
+        hinweis: "Verrät dir der Satz oder das Wort, was gemeint ist?",
+      }
+    - {
+        id: d2,
+        fach: buch,
+        text: "Das Tier ist ein Mauersegler.",
+        hinweis: "Sagt dir der Satz, was für ein Tier das ist?",
+      }
+    - id: g6
+      fach: buch
+      text: "Löwenzahn"
+      hinweis: "Führen die Teile des Wortes hier wirklich zum Ziel?"
+      grenzfall: "Aus „Löwe“ und „Zahn“ wird keine Pflanze. Hier täuschen die Wortbausteine. Schlag nach."
+- id: kern
+  auftrag: |
+    Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie
+    machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage?
+  faecher:
+    - { id: passt, name: Passt }
+    - { id: eng, name: Zu eng }
+    - { id: weit, name: Zu weit }
+  karten:
+    - {
+        id: k1,
+        fach: passt,
+        text: "Regenwürmer lockern und düngen den Boden.",
+        hinweis: "Sagt der Satz das Wichtigste aus beiden Sätzen?",
+      }
+    - {
+        id: k2,
+        fach: eng,
+        text: "Regenwürmer graben Gänge.",
+        hinweis: "Fehlt etwas Wichtiges, das auch im Text steht?",
+      }
+    - { id: k3, fach: eng, text: "Regenwürmer fressen altes Laub.", hinweis: "Ist das alles, was der Text berichtet?" }
+    - { id: k4, fach: weit, text: "Im Boden leben viele nützliche Tiere.", hinweis: "Geht es im Text um viele Tiere?" }
+    - { id: k5, fach: weit, text: "Tiere sind für die Natur wichtig.", hinweis: "Spricht der Text so allgemein?" }
+    - id: g7
+      fach: weit
+      text: "Regenwürmer sind wichtig."
+      hinweis: "Sagt der Satz, wofür oder warum?"
+      grenzfall: "Der erste Satz des Textes ist noch keine Kernaussage, wenn er nicht sagt, warum Würmer wichtig sind."
+- id: eigene
+  auftrag: |
+    Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn
+    wieder.“ Jeder Satz soll das wiedergeben. Wie gut gelingt das?
+  faecher:
+    - { id: eigen, name: In eigenen Worten }
+    - { id: ab, name: Abgeschrieben }
+    - { id: falsch, name: Verfälscht }
+  karten:
+    - {
+        id: a1,
+        fach: ab,
+        text: "Eichhörnchen verstecken im Herbst viele Nüsse.",
+        hinweis: "Vergleiche Wort für Wort mit dem Text.",
+      }
+    - {
+        id: a2,
+        fach: ab,
+        text: "Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.",
+        hinweis: "Hast du diesen Satz schon gelesen?",
+      }
+    - {
+        id: o1,
+        fach: eigen,
+        text: "Für den Winter legen sie Nussverstecke an und erschnuppern sie später.",
+        hinweis: "Sind die Wörter neu und stimmt der Sinn?",
+      }
+    - {
+        id: o2,
+        fach: eigen,
+        text: "Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf.",
+        hinweis: "Sind die Wörter neu und stimmt der Sinn?",
+      }
+    - {
+        id: v1,
+        fach: falsch,
+        text: "Eichhörnchen halten Winterschlaf und brauchen keine Vorräte.",
+        hinweis: "Steht das so im Text?",
+      }
+    - {
+        id: v2,
+        fach: falsch,
+        text: "Sie merken sich jede Nuss und vergessen keine.",
+        hinweis: "Behauptet der Text das?",
+      }
+    - id: g8
+      fach: ab
+      text: "Eichhörnchen verstecken im Herbst sehr viele Nüsse."
+      hinweis: "Was ist anders als im Text? Reicht das?"
+      grenzfall: "Ein einzelnes Wort mehr macht noch keine eigenen Worte. Der Satz ist fast abgeschrieben."
+- id: bauteile
+  auftrag: Ein Sachtext hat Bauteile. Wozu dient jeder?
+  faecher:
+    - { id: suche, name: Zum Finden }
+    - { id: bild, name: Zum Bild }
+    - { id: zusatz, name: Zusatz am Rand }
+  karten:
+    - { id: s1, fach: suche, text: "Überschrift", hinweis: "Hilft dieses Teil beim Auffinden eines Themas?" }
+    - {
+        id: s2,
+        fach: suche,
+        text: "Zwischenüberschrift",
+        hinweis: "Hilft dieses Teil beim Auffinden eines Abschnitts?",
+      }
+    - { id: s3, fach: suche, text: "Inhaltsverzeichnis", hinweis: "Wofür blätterst du es auf?" }
+    - { id: p1, fach: bild, text: "Bildunterschrift", hinweis: "Worunter steht es?" }
+    - { id: p2, fach: bild, text: "Foto mit Pfeilen und Namen", hinweis: "Zeigt es etwas oder erklärt es den Text?" }
+    - { id: q1, fach: zusatz, text: "Kasten „Wusstest du?“", hinweis: "Gehört das zum Haupttext?" }
+    - id: g9
+      fach: zusatz
+      text: "Ein Kasten mit einer Liste: „So kannst du Igeln helfen.“"
+      hinweis: "Steht er im Haupttext oder daneben?"
+      grenzfall: "Auch ein nützlicher Kasten ist ein Zusatz: Der Haupttext funktioniert ohne ihn."

@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Die Kernaussage finden"
+description: "Das Wichtigste in einem Satz: nicht zu eng und nicht zu weit."
+competencies: [kernaussagen-wiedergeben]
+scope: |
+  Die Kinder unterscheiden die Kernaussage eines kurzen Textes von zu engen (nur eine Einzelheit) und zu weiten
+  (zu allgemeinen) Sätzen.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Was bleibt?"
+    blocks:
+      - type: text
+        text: |
+          Lies: „Fledermäuse jagen nachts Insekten. Sie orientieren sich mit Rufen, deren Echo ihnen zeigt, wo
+          die Beute ist.“
+      - type: single-choice
+        id: kw-einstieg
+        text: "Welcher Satz sagt das Wichtigste?"
+        options:
+          - text: "Fledermäuse sind Tiere."
+            correct: false
+            info: "Zu weit: Das stimmt, sagt aber nichts Besonderes."
+          - text: "Fledermäuse stoßen beim Fliegen laute Rufe aus."
+            correct: false
+            info: "Zu eng: Wozu die Rufe dienen, fehlt."
+          - text: "Fledermäuse finden nachts mit Echos ihre Beute."
+            correct: true
+            info: "Jagd und Echo, beides steckt drin."
+          - text: "Insekten fliegen in der Nacht."
+            correct: false
+            info: "Es geht um die Fledermäuse."
+        explanation: "Die Kernaussage passt zum ganzen Text."
+  - type: section
+    id: regel
+    title: "Die Probe"
+    blocks:
+      - type: definition
+        term: Kernaussage
+        explanation: "Das Wichtigste eines Textes in einem Satz."
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: |
+              Zu eng: „Fledermäuse rufen.“ Zu weit: „Tiere jagen.“ Passend: „Fledermäuse finden mit Echos ihre
+              Beute.“
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Den ersten Satz abzuschreiben. Er ist nicht immer das Wichtigste. Prüfe: Deckt mein Satz den
+              ganzen Text?
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 4
+          neu: neu
+          hilft: Hilft dir,
+          diese: "kernaussage"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: kw-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 4
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: kernaussage
+          rejected:
+            - seed: 1
+              answer: nicht-kernaussage
+      - type: vue-component
+        id: kw-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: kern
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                k3: eng
+                g7: weit
+                k5: weit
+                k1: passt
+                k4: weit
+                k2: eng
+          rejected:
+            - seed: 1
+              answer:
+                k3: weit
+                g7: weit
+                k5: weit
+                k1: passt
+                k4: weit
+                k2: eng
+      - type: single-choice
+        id: kw-biber
+        text: "Zum Text über den Biber: „Er frisst nur Pflanzen, wohnt in einer Burg mit Eingang unter Wasser und staut
+          Wasser mit Dämmen.“ Welche Kernaussage passt?"
+        options:
+          - text: "Biber haben orange Zähne."
+            correct: false
+            info: "Zu eng und in dieser Zusammenfassung gar nicht genannt."
+          - text: "Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut."
+            correct: true
+            info: "Nahrung, Wohnung und Wasser stecken drin."
+          - text: "Manche Tiere bauen."
+            correct: false
+            info: "Zu weit: Das gilt für viele Tiere."
+          - text: "Der Biber baut Dämme aus Ästen, die das Wasser im Bach aufstauen."
+            correct: false
+            info: "Zu eng: Nahrung und Burg fehlen."
+        explanation: "Prüfe an jedem Teil des Textes."
+      - type: single-choice
+        id: kw-probe
+        text: "Woran erkennst du, dass deine Kernaussage zu eng ist?"
+        options:
+          - text: "Sie ist sehr kurz."
+            correct: false
+            info: "Kurz kann gerade richtig sein."
+          - text: "Ein großer Teil des Textes passt nicht dazu."
+            correct: true
+            info: "Dann nennt sie nur eine Einzelheit."
+          - text: "Sie nennt kein Tier."
+            correct: false
+            info: "Das hängt vom Text ab."
+          - text: "Sie beginnt nicht mit der Überschrift des Textes."
+            correct: false
+            info: "Der Anfang spielt keine Rolle."
+        explanation: "Die Kernaussage muss den ganzen Text tragen."
+      - type: text
+        text: |
+          Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.

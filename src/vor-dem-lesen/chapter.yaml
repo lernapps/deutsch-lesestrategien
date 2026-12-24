@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vor dem Lesen
+summary: Du klärst Ziel, Vorwissen und Erwartung und wählst die passende Lesetechnik.
+pages: [leseziel, lesetechniken, techniken-anwenden]

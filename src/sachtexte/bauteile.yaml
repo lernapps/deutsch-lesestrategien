@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Die Bauteile eines Sachtextes"
+description: "Überschrift, Zwischenüberschrift, Bildunterschrift und Kasten helfen dir beim Finden."
+competencies: [sachtext-aufbau]
+scope: |
+  Die Kinder lernen die Bauteile eines Sachtextes kennen: Überschrift, Zwischenüberschrift, Absatz,
+  Bildunterschrift und Kasten. Sie nutzen sie, um sich im Text zurechtzufinden.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Wie findest du dich zurecht?"
+    blocks:
+      - type: text
+        text: |
+          Stell dir eine Buchseite über Igel vor: oben groß „Der Igel“, darunter kleinere Titel, ein Foto und
+          ein farbiger Kasten.
+      - type: single-choice
+        id: bt-einstieg
+        text: "Du suchst, was Igel fressen. Wo schaust du zuerst?"
+        options:
+          - text: "In die Zwischenüberschriften"
+            correct: true
+            info: "Sie zeigen, in welchem Abschnitt das Thema steht."
+          - text: "In das Foto"
+            correct: false
+            info: "Ein Foto zeigt etwas, sagt aber nicht alles."
+          - text: "In den ersten Satz des Textes"
+            correct: false
+            info: "Er führt meist nur ein."
+          - text: "In die Seitenzahl"
+            correct: false
+            info: "Die hilft beim Blättern, nicht auf der Seite selbst."
+        explanation: "Zwischenüberschriften sind Wegweiser."
+  - type: section
+    id: regel
+    title: "Die Bauteile"
+    blocks:
+      - type: definition
+        term: Bauteile
+        explanation: "Die Teile eines Sachtextes, die sein Aufbau ausmachen."
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: |
+              **Überschrift:** „Der Igel“. **Zwischenüberschrift:** „Nahrung“. **Bildunterschrift:** „Ein Igel
+              sucht Käfer.“ **Kasten:** „Wusstest du? Igel können schwimmen.“
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Den Kasten für den Haupttext zu halten. Er steht daneben und ergänzt. Der Text funktioniert auch
+              ohne ihn.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 5
+          neu: neu
+          hilft: Hilft dir,
+          diese: "bauplan"
+        nojs: |
+          Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: bt-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 5
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: bauplan
+          rejected:
+            - seed: 1
+              answer: nicht-bauplan
+      - type: vue-component
+        id: bt-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: bauteile
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                s2: suche
+                q1: zusatz
+                g9: zusatz
+                p2: bild
+                s3: suche
+                p1: bild
+          rejected:
+            - seed: 1
+              answer:
+                s2: zusatz
+                q1: zusatz
+                g9: zusatz
+                p2: bild
+                s3: suche
+                p1: bild
+      - type: matching
+        id: bt-zweck
+        text: "Was verrät dir welches Bauteil?"
+        pairs:
+          - left: "Überschrift"
+            right: "das Thema des ganzen Textes"
+          - left: "Zwischenüberschrift"
+            right: "das Thema eines Abschnitts"
+          - left: "Bildunterschrift"
+            right: "was auf dem Bild zu sehen ist"
+          - left: "Kasten"
+            right: "eine Zusatzinformation"
+        explanation: "Jedes Bauteil hat eine Aufgabe."
+      - type: single-choice
+        id: bt-bild
+        text: "Unter einem Foto steht „Junge Amsel im Nest“. Was ist das?"
+        options:
+          - text: "eine Zwischenüberschrift"
+            correct: false
+            info: "Die steht vor einem Abschnitt, nicht unter dem Bild."
+          - text: "eine Bildunterschrift"
+            correct: true
+            info: "Sie erklärt das Bild darüber."
+          - text: "der Anfang des Haupttextes"
+            correct: false
+            info: "Sie gehört zum Bild."
+          - text: "ein Kasten mit Zusatzwissen"
+            correct: false
+            info: "Ein Kasten ist ein abgesetztes Feld mit mehr Text."
+        explanation: "Die Bildunterschrift gehört zum Bild."
+      - type: text
+        text: |
+          Du kennst die Bauteile. Als Nächstes findest du damit Informationen.

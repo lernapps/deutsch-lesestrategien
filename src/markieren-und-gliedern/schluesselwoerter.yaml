@@ -72,9 +72,10 @@ blocks:
           stand: 2
           neu: neu
           hilft: Hilft dir,
+          diese: marker
         nojs: |
           Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der
-          Marker (wenige Wörter hervorheben) und die Schere (Text in Abschnitte teilen).
+          Marker (wenige Wörter hervorheben), außerdem die Schere (Text in Abschnitte teilen).
   - type: section
     id: uebung
     title: Übung

@@ -24,9 +24,13 @@ const props = defineProps<{
   /** Bis zu diesem Kapitel sind die Werkzeuge gesammelt. */
   stand: number;
   neu: string;
+  /** Kennungen der Werkzeuge, die diese Seite neu übt, durch Komma getrennt. @verbatim */
+  diese?: string;
   /** Vor dem Zweck eines Werkzeugs, z. B. „Hilft dir,“. */
   hilft: string;
 }>();
+
+const neue = computed(() => new Set((props.diese ?? "").split(",").map((s) => s.trim())));
 
 const kasten = computed(() =>
   props.faecher
@@ -40,9 +44,9 @@ const kasten = computed(() =>
     <div v-for="f in kasten" :key="f.id" class="wk-fach">
       <p class="wk-fachname">{{ f.name }}</p>
       <ul class="wk-liste">
-        <li v-for="w in f.werkzeuge" :key="w.id" :class="{ 'wk-neu': w.ab === stand }">
+        <li v-for="w in f.werkzeuge" :key="w.id" :class="{ 'wk-neu': neue.has(w.id) }">
           <span aria-hidden="true">{{ w.zeichen }}</span> <strong>{{ w.name }}</strong>
-          <span v-if="w.ab === stand" class="wk-marke">{{ neu }}</span>
+          <span v-if="neue.has(w.id)" class="wk-marke">{{ neu }}</span>
           <br />{{ hilft }} {{ w.wozu }}.
         </li>
       </ul>
