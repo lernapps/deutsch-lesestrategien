@@ -57,4 +57,9 @@ Lernlandkarte, Bauauftrag #1487, Regeln #488, Konzept K-16 (`docs/konzepte/` in 
 
 ## Rules learned from mistakes
 
-None yet.
+- „nicht“ und „kein“ sind in markiertexte.yaml immer Pflichtwörter (`*…*`), weil die Seite es so lehrt. Sinntragende Verben („Was passiert?“) mindestens als `~erlaubt~`. Höchstzahl der Markierungen: Pflichtwörter + 4.
+- Ein Beispiel im Regelteil nimmt nie ein anderes Thema oder Satz einer Übungskarte vorweg, und eine Frage fragt nichts ab, was direkt davor gesagt wurde.
+- Zuordnungen nicht über gleiche Wörter lösbar machen (Preis – Euro).
+- Kernaussagen nur aus dem, was im Text steht; nichts hinzudeuten.
+- Lesetexte in src/texts: eine Zeile je Absatz (sonst bricht es bei 360 px doppelt um), Zwischenüberschriften in Großbuchstaben (TextReader kennt keine Schriftauszeichnung).
+- YAML mit `: ` in einem Wert immer in Anführungszeichen.
