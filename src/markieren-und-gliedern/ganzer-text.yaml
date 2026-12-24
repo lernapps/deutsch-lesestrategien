@@ -89,7 +89,7 @@ blocks:
           auswahl: krake
           modus: alles
           meldungen:
-            unbeantwortet: "Markiere, schneide und wähle zu jedem Abschnitt eine Überschrift, was der Auftrag verlangt."
+            unbeantwortet: "Markiere die Schlüsselwörter, setze die Schnitte und wähle die Überschriften."
             zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
             verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern."
             fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}."
@@ -172,7 +172,7 @@ blocks:
           auswahl: regenwurm
           modus: alles
           meldungen:
-            unbeantwortet: "Markiere, schneide und wähle zu jedem Abschnitt eine Überschrift, was der Auftrag verlangt."
+            unbeantwortet: "Markiere die Schlüsselwörter, setze die Schnitte und wähle die Überschriften."
             zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
             verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern."
             fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}."

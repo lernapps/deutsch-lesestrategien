@@ -200,7 +200,12 @@
         text: "Regenwürmer graben Gänge.",
         hinweis: "Fehlt etwas Wichtiges, das auch im Text steht?",
       }
-    - { id: k3, fach: eng, text: "Regenwürmer fressen altes Laub.", hinweis: "Ist das alles, was der Text berichtet?" }
+    - {
+        id: k3,
+        fach: eng,
+        text: "Regenwürmer verarbeiten altes Laub.",
+        hinweis: "Ist das alles, was der Text berichtet?",
+      }
     - { id: k4, fach: weit, text: "Im Boden leben viele nützliche Tiere.", hinweis: "Geht es im Text um viele Tiere?" }
     - { id: k5, fach: weit, text: "Tiere sind für die Natur wichtig.", hinweis: "Spricht der Text so allgemein?" }
     - id: g7
@@ -293,9 +298,9 @@
       }
     - { id: p1, fach: bild, text: "Bildunterschrift", hinweis: "Worunter steht es?" }
     - { id: p2, fach: bild, text: "Ein Foto von einem Igel", hinweis: "Zeigt es etwas oder erklärt es den Text?" }
-    - { id: q1, fach: zusatz, text: "Kasten „Wusstest du?“", hinweis: "Gehört das zum Haupttext?" }
+    - { id: q1, fach: zusatz, text: "Kasten ‚Wusstest du?‘", hinweis: "Gehört das zum Haupttext?" }
     - id: g9
       fach: zusatz
-      text: "Ein Kasten mit einer Liste: „So kannst du Igeln helfen.“"
+      text: "Ein Kasten mit einer Liste: ‚So kannst du Igeln helfen.‘"
       hinweis: "Steht er im Haupttext oder daneben?"
       grenzfall: "Auch ein nützlicher Kasten ist ein Zusatz: Der Haupttext funktioniert ohne ihn."

@@ -143,7 +143,7 @@ blocks:
             aussage: "Stimmt das? {a}"
             stimmt: Stimmt
             stimmtNicht: Stimmt nicht
-            nichts: Dazu sagt das Diagramm nichts
+            nichts: Dazu sagt die Tabelle nichts
             haelfte: genau die Hälfte
             viertel: genau ein Viertel
             mehrAlsHaelfte: mehr als die Hälfte
@@ -172,7 +172,7 @@ blocks:
           - [Otter, "60", "90"]
       - type: number
         id: tb-zwei
-        text: "Um wie viele Besuche ist das Gehege der Otter im Juni öfter besucht worden als im Mai?"
+        text: "Wie viele Besuche hatte das Gehege der Otter im Juni mehr als im Mai?"
         answer: 30
         tolerance: 0
         mistakes:
@@ -183,7 +183,7 @@ blocks:
         explanation: "Zeile Otter, Spalten Mai und Juni: 90 minus 60 ist 30."
       - type: single-choice
         id: tb-spalte
-        text: "Welches Gehege wurde in der Tabelle oben nur im Mai öfter besucht als im Juni?"
+        text: "Welches Gehege hatte laut Tabelle im Mai mehr Besuche als im Juni?"
         options:
           - text: "die Ziegen"
             correct: false

@@ -85,7 +85,7 @@ const KREISE = [
   [50, 25, 25],
   [70, 20, 10],
   [25, 25, 50],
-  [40, 35, 25],
+  [45, 30, 25],
   [65, 20, 15],
 ];
 
@@ -195,7 +195,14 @@ export function generate(seed: number, props: Props): Task {
 }
 
 /** Eine eingetippte Zahl, mit Komma oder Punkt und Leerzeichen am Rand. */
-export const gelesen = (s: string) => Number(s.trim().replace(",", "."));
+/** Eine Zahl mit angehängter Einheit („8 Stimmen“) zählt wie die Zahl. */
+export const gelesen = (s: string) =>
+  Number(
+    s
+      .trim()
+      .replace(",", ".")
+      .replace(/(?<=\d)\s*\p{L}+\.?$/u, ""),
+  );
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined || answer.trim() === "") return false;

@@ -127,7 +127,7 @@
     - { nach: 3 }
     - { nach: 5 }
   abschnitte:
-    - titel: Was im Garten wächst
+    - titel: Unser Garten und was dort wächst
       falsch:
         - { text: "Sonnenblumen", hinweis: "Nennt das alles, was in den Sätzen wächst?" }
         - { text: "Unsere Schule", hinweis: "Geht es um die ganze Schule?" }

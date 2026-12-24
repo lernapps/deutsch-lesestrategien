@@ -77,7 +77,7 @@ blocks:
           - type: text
             text: |
               **Überschrift:** „Der Igel“. **Zwischenüberschrift:** „Nahrung“. **Bildunterschrift:** „Ein Igel
-              sucht Käfer.“ **Kasten:** „Wusstest du? Igel können schwimmen.“
+              sucht im Gras nach Käfern.“ **Kasten:** „Wusstest du? Igel können schwimmen.“
       - type: note
         title: "Typischer Fehler"
         blocks:
@@ -171,7 +171,7 @@ blocks:
           - "Einleitung: „Sie fliegt, aber sie ist kein Vogel.“"
           - "Zwischenüberschrift: „Jagen bei Nacht“"
           - "Absatz: „Mit Rufen findet sie Insekten.“"
-          - "Kasten: „Wusstest du? Sie schläft kopfüber.“"
+          - "Kasten ganz unten: „Wusstest du? Sie schläft kopfüber.“"
         explanation: "Erst Thema, dann Einstieg, dann Abschnitte, Zusatz am Ende."
       - type: single-choice
         id: bt-bild

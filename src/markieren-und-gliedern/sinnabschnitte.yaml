@@ -116,7 +116,7 @@ blocks:
           auswahl: amsel,biber,schulgarten
           modus: gliedern
           meldungen:
-            unbeantwortet: "Markiere, schneide und wähle zu jedem Abschnitt eine Überschrift, was der Auftrag verlangt."
+            unbeantwortet: "Setze die Schnitte und wähle zu jedem Abschnitt eine Überschrift."
             zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
             verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern."
             fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}."

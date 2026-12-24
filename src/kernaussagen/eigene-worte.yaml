@@ -162,7 +162,7 @@ blocks:
       - type: open-task
         id: ew-offen
         task: |
-          Lies den ganzen Text und geh mit deinem Werkzeugkasten durch: „Das Amselmännchen ist schwarz und hat
+          Lies den Text und bearbeite ihn mit deinem Werkzeugkasten durch: „Das Amselmännchen ist schwarz und hat
           einen gelben Schnabel. Das Weibchen ist braun. / Amseln fressen Regenwürmer und Insekten. Im Herbst
           picken sie Beeren. / Im Frühling baut das Weibchen ein Nest. Beide Eltern füttern die Küken.“
           Schreibe: dein Leseziel, je Abschnitt eine Überschrift und die Kernaussage in zwei Sätzen.

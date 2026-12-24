@@ -110,9 +110,9 @@ blocks:
               share: 0.4
               passages:
                 - "Hoch oben im Baum baut es sein Nest, den Kobel"
-            - task: "Wie finden die Tiere ihre Verstecke wieder? Markiere die Stelle."
+            - task: Markiere nur die Wörter, die sagen, womit die Tiere ihre Verstecke wiederfinden.
               category: Antwort
-              share: 0.4
+              share: 0.3
               passages:
                 - "mit dem Geruchssinn"
         examples:

@@ -35,7 +35,7 @@
   spalte: Getränk
   titel: Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)
   zaehlt: Becher
-  kategorien: [Apfelsaft, Orangensaft, Kirschsaft, Wasser]
+  kategorien: [Apfel, Orange, Kirsche, Wasser]
   nichts:
-    - "Der Kirschsaft hat am besten geschmeckt."
+    - "Der Saft aus Kirschen hat am besten geschmeckt."
     - "Am Nachmittag war es am Stand heißer als am Vormittag."

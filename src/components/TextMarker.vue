@@ -68,7 +68,10 @@ const abschnitte = computed(() => (teile.value.gliedern && vollstaendig.value ? 
 function melde(): void {
   const woerterDa = !teile.value.woerter || markiert.value.length > 0;
   const gliedernDa =
-    !teile.value.gliedern || (vollstaendig.value && abschnitte.value.every((_, n) => titel.value[n] !== undefined));
+    !teile.value.gliedern ||
+    // Auch mit falscher Zahl von Schnitten antworten, damit die Rückmeldung sie nennen kann.
+    (schnitte.value.length > 0 &&
+      (!vollstaendig.value || abschnitte.value.every((_, n) => titel.value[n] !== undefined)));
   if (!woerterDa || !gliedernDa) return emit("answer", undefined);
   emit("answer", {
     woerter: [...markiert.value],

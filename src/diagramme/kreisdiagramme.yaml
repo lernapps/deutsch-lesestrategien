@@ -96,7 +96,7 @@ blocks:
           fragen: anteil,groesster,anteil
           texte:
             wert: "Wie viele {zaehlt} sind es bei „{a}“?"
-            groesster: Wo ist die Zahl am größten?
+            groesster: Welches Stück ist am größten?
             kleinster: Wo ist die Zahl am kleinsten?
             unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
             anteil: "Welcher Satz passt zum Stück „{a}“?"
@@ -112,7 +112,7 @@ blocks:
             unbeantwortet: Gib zuerst eine Antwort.
             wertFalsch: "Such „{a}“ noch einmal."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
-            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
+            extremFalsch: "Vergleiche alle Stücke."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
             aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
@@ -132,7 +132,7 @@ blocks:
           fragen: aussage,anteil,aussage
           texte:
             wert: "Wie viele {zaehlt} sind es bei „{a}“?"
-            groesster: Wo ist die Zahl am größten?
+            groesster: Welches Stück ist am größten?
             kleinster: Wo ist die Zahl am kleinsten?
             unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
             anteil: "Welcher Satz passt zum Stück „{a}“?"
@@ -148,7 +148,7 @@ blocks:
             unbeantwortet: Gib zuerst eine Antwort.
             wertFalsch: "Such „{a}“ noch einmal."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
-            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
+            extremFalsch: "Vergleiche alle Stücke."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
             aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"

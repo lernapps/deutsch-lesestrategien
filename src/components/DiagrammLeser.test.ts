@@ -73,6 +73,7 @@ test("Daten: vier Kategorien je Thema, jede Überschrift ist als ausgedacht geke
 test("die eingetippte Zahl wird mit Komma, Punkt und Leerzeichen gelesen", () => {
   expect(gelesen(" 12 ")).toBe(12);
   expect(gelesen("12,0")).toBe(12);
+  expect(gelesen("8 Stimmen")).toBe(8);
   expect(Number.isNaN(gelesen("zwölf"))).toBe(true);
 });
 
