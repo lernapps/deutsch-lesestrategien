@@ -1,0 +1,181 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Fragen an den Text stellen"
+description: "Fragen helfen dir zu prüfen, ob du verstanden hast."
+competencies: [fragen-an-den-text]
+scope: |
+  Die Kinder stellen Fragen an einen kurzen Text und erkennen, ob die Antwort an einer Stelle, an mehreren
+  Stellen oder gar nicht im Text steht. Diese Fragen heißen auch W-Fragen: wer, was, wann, wo, warum, wie.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Verstanden oder nur gelesen?"
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite fragst du den Text. Lies zuerst.
+      - type: text
+        text: |
+          Du darfst im Text markieren, musst aber nicht.
+      - type: vue-component
+        id: fr-lesen
+        component: TextReader
+        props:
+          id: biber
+          name: "Der Biber, Sachtext"
+          categories:
+            - { id: antwort, name: Antwort }
+            - { id: frage, name: Frage }
+          text: { file: biber }
+          credit: { file: biber, as: credit }
+        nojs: { file: biber }
+      - type: single-choice
+        id: fr-einstieg
+        text: "Was zeigt dir am besten, dass du den Absatz verstanden hast?"
+        options:
+          - text: "Du kannst jeden Satz des Absatzes auswendig aufsagen."
+            correct: false
+            info: "Auswendig wissen heißt noch nicht verstehen."
+          - text: "Du kannst eine Frage zum Inhalt stellen und beantworten."
+            correct: true
+            info: "Wer fragen und antworten kann, hat den Gedanken erfasst."
+          - text: "Du hast ihn schnell zu Ende gelesen."
+            correct: false
+            info: "Tempo sagt nichts über das Verstehen."
+          - text: "Du kennst die Anzahl der Sätze."
+            correct: false
+            info: "Das sagt nichts über den Inhalt."
+        explanation: "Eigene Fragen sind eine Probe aufs Verstehen."
+  - type: section
+    id: regel
+    title: "Drei Arten von Antworten"
+    blocks:
+      - type: definition
+        term: W-Frage
+        explanation: "Eine Frage, die mit Wer, Was, Wann, Wo, Warum, Wie, Womit oder Woraus beginnt."
+      - type: example
+        title: "Beispiel: der Biber-Text"
+        blocks:
+          - type: text
+            text: |
+              An **einer** Stelle: „Wo wohnt er?“ (ein Satz nennt es). An **mehreren** Stellen: „Wie sieht er
+              aus?“ (Schwanz und Fell in einem Satz, Zähne im nächsten). **Nicht** im Text: „Wann kommen die
+              Jungen zur Welt?“
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Eine Antwort zu raten, weil ein Wort passt. Prüfe: Steht die Antwort wirklich da?
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 5
+          neu: neu
+          hilft: Hilft dir,
+          diese: "fragezeichen"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Fragezeichen.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: fr-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 5
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: fragezeichen
+          rejected:
+            - seed: 1
+              answer: nicht-fragezeichen
+      - type: vue-component
+        id: fr-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: fragen
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                f6: nicht
+                f5: nicht
+                g5: nicht
+                f3: mehrere
+                f2: eine
+                f4: mehrere
+          rejected:
+            - seed: 1
+              answer:
+                f6: mehrere
+                f5: nicht
+                g5: nicht
+                f3: mehrere
+                f2: eine
+                f4: mehrere
+      - type: vue-component
+        id: fr-belege
+        component: MarkingExercise
+        props:
+          text: { file: biber }
+          credit: { file: biber, as: credit }
+          tasks:
+            - task: "Frage: Wo liegt der Eingang? Markiere die Stelle mit der Antwort."
+              category: Antwort
+              share: 0.4
+              passages:
+                - "Der Eingang liegt unter Wasser"
+            - task: "Frage: Womit staut der Biber das Wasser? Markiere die Stelle mit der Antwort."
+              category: Antwort
+              share: 0.4
+              passages:
+                - mit Dämmen
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - from: 45
+                  to: 49
+          rejected:
+            - seed: 1
+              answer:
+                - from: 0
+                  to: 0
+      - type: single-choice
+        id: fr-wfrage
+        text: "Antwort im Text: „damit der Eingang unter Wasser bleibt“. Welche Frage passt dazu?"
+        options:
+          - text: "Wo liegt der Eingang der Burg?"
+            correct: false
+            info: "Das fragt nach einem Ort, die Antwort nennt einen Grund."
+          - text: "Warum staut der Biber das Wasser?"
+            correct: true
+            info: "„damit …“ gibt einen Grund an: Er antwortet auf Warum."
+          - text: "Wie viele Eingänge hat die Burg?"
+            correct: false
+            info: "Eine Anzahl kommt nicht vor."
+          - text: "Woraus besteht die Burg?"
+            correct: false
+            info: "Darauf antwortet „aus Ästen und Schlamm“."
+        explanation: "Das Fragewort verrät, welche Art Antwort du suchst."
+      - type: text
+        text: |
+          Du kannst jetzt fragen. Als Nächstes klärst du Wörter, die du nicht kennst.

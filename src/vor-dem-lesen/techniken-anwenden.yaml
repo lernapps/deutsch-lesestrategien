@@ -1,0 +1,148 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Lesetechniken anwenden"
+description: "Erst überfliegen, dann suchen oder genau lesen: an einem Text üben."
+competencies: [lesetechniken]
+scope: |
+  Die Kinder wenden die drei Lesetechniken an einem kurzen ausgedachten Text an. Erst überfliegen (Worum geht
+  es?), dann gezielt suchen oder genau lesen. Die Frage entscheidet die Technik.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Ein Text, zwei Fragen"
+    blocks:
+      - type: text
+        text: |
+          Lies unten den Text. Die erste Frage kannst du durch Überfliegen beantworten, die zweite nur, wenn du
+          genau liest.
+      - type: text
+        text: |
+          Du darfst im Text markieren, musst aber nicht.
+      - type: vue-component
+        id: ta-lesen
+        component: TextReader
+        props:
+          id: buecherei
+          name: Die Bücherei im alten Turm, ausgedachter Sachtext
+          categories:
+            - { id: ort, name: Ort }
+            - { id: zeit, name: Zeit }
+          text: { file: buecherei }
+          credit: { file: buecherei, as: credit }
+        nojs: { file: buecherei }
+      - type: single-choice
+        id: ta-worum
+        text: "Überfliege den Text. Worum geht es vor allem?"
+        options:
+          - text: "Um eine Bücherei und wie man dort ausleiht"
+            correct: true
+            info: "Das zeigen die Absätze: Ort, Öffnungszeit, Ausleihe, Vorlesen."
+          - text: "Um eine Vorleserin und ihr Lieblingsbuch"
+            correct: false
+            info: "Sie kommt nur im letzten Absatz vor."
+          - text: "Um den Bau eines alten Turms in Kleinwiesental"
+            correct: false
+            info: "Der Turm ist nur der Ort der Bücherei."
+          - text: "Um verspätete Bücher und ihre Strafen"
+            correct: false
+            info: "Das steht in zwei Sätzen, nicht im ganzen Text."
+        explanation: "Überfliegen zeigt dir, worum es im Ganzen geht."
+      - type: single-choice
+        id: ta-genau
+        text: "Mila leiht am Dienstag zwei Bücher und ein Hörbuch. Was muss sie zuerst zurückbringen?"
+        options:
+          - text: "Die Bücher, weil Kinder nur fünf mitnehmen dürfen"
+            correct: false
+            info: "Die Zahl fünf sagt, wie viele, nicht wie lange."
+          - text: "Das Hörbuch, weil es nur eine Woche bleiben darf"
+            correct: true
+            info: "Bücher drei Wochen, Hörbücher eine: Hier zählt jedes Wort."
+          - text: "Alles zusammen nach drei Wochen"
+            correct: false
+            info: "Lies den Satz über Hörbücher noch einmal."
+          - text: "Nichts, denn die Leihfrist steht nicht im Text"
+            correct: false
+            info: "Sie steht im dritten Absatz."
+        explanation: "Bei Regeln liest du genau."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: ta-belege
+        component: MarkingExercise
+        props:
+          text: { file: buecherei }
+          credit: { file: buecherei, as: credit }
+          tasks:
+            - task: Suche gezielt. Markiere die Stelle, an der steht, wann die Bücherei am Samstag geöffnet ist.
+              category: Öffnungszeit
+              share: 0.4
+              passages:
+                - am Samstag von 10 bis 13 Uhr
+            - task: Suche gezielt. Markiere die Stelle, an der steht, wann vorgelesen wird.
+              category: Vorlesezeit
+              share: 0.4
+              passages:
+                - Jeden Freitag um 16 Uhr
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - from: 37
+                  to: 43
+          rejected:
+            - seed: 1
+              answer:
+                - from: 0
+                  to: 0
+      - type: ordering
+        id: ta-reihe
+        text: "Du willst wissen, ob du das Hörbuch heute noch zurückgeben musst. Ordne deine Schritte."
+        items:
+          - "Leseziel klären: Wie lange darf ich es behalten?"
+          - "Den Text überfliegen und den Absatz zur Ausleihe finden"
+          - "Diesen Absatz genau lesen"
+          - "Mit dem Ausleihtag vergleichen"
+        explanation: "Erst wissen, was du suchst, dann den Ort finden, dann genau lesen."
+      - type: vue-component
+        id: ta-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 2
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: technik
+          rejected:
+            - seed: 1
+              answer: nicht-technik
+      - type: open-task
+        id: ta-offen
+        task: |
+          Du willst nach einer Anleitung ein Vogelhaus bauen. Schreibe dein Leseziel, dein Vorwissen und eine
+          Erwartung. Nenne dann, welche Lesetechniken du nacheinander brauchst, und warum.
+        points:
+          - text: "Leseziel, Vorwissen und Erwartung passen zum Vogelhaus."
+            source: /vor-dem-lesen/leseziel/#regel
+          - text: "Du nennst mindestens zwei Lesetechniken in sinnvoller Reihenfolge."
+            source: /vor-dem-lesen/lesetechniken/#regel
+          - text: "Du begründest jede Technik (weil …)."
+            source: /vor-dem-lesen/lesetechniken/#regel
+          - text: "Ganze Sätze."
+            kind: form
+        solution: |
+          Leseziel: „Ich will das Haus selbst bauen.“ Vorwissen: „Ich habe schon einmal genagelt.“ Erwartung:
+          „Vermutlich gibt es eine Materialliste.“
+
+          Zuerst überfliege ich, weil ich wissen will, was die Anleitung enthält. Dann suche ich die
+          Materialliste gezielt. Schließlich lese ich die Schritte genau, weil sonst etwas falsch zusammenkommt.
+      - type: text
+        text: |
+          Damit ist das Fach „Vor dem Lesen“ voll. Im nächsten Kapitel arbeitest du beim Lesen mit dem Text.

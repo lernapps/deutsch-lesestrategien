@@ -1,0 +1,200 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Kreisdiagramme"
+description: "Der ganze Kreis ist alles, die Stücke sind Anteile."
+competencies: [diagramme-lesen]
+scope: |
+  Die Kinder lesen aus Kreisdiagrammen Anteile: die Hälfte, ein Viertel, mehr als die Hälfte, weniger als ein
+  Viertel. Alle Zahlen sind ausgedacht.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Ein Kuchen aus Stücken"
+    blocks:
+      - type: text
+        text: |
+          Ein Kreis zeigt das Ganze. Jedes Stück ist ein Anteil davon.
+      - type: single-choice
+        id: kd-einstieg
+        text: "Ein Kreis hat drei Stücke: Eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß.
+          Welchen Anteil hat jedes der beiden kleinen Stücke?"
+        options:
+          - text: "die Hälfte"
+            correct: false
+            info: "Dann wäre der Kreis schon mit zwei Stücken voll."
+          - text: "ein Viertel"
+            correct: true
+            info: "Die andere Hälfte teilen sich zwei Stücke: je ein Viertel."
+          - text: "ein Drittel"
+            correct: false
+            info: "Drittel gäbe es nur, wenn alle drei gleich groß wären."
+          - text: "das Ganze"
+            correct: false
+            info: "Das Ganze ist der ganze Kreis, nicht ein Stück davon."
+        explanation: "Alle Stücke zusammen ergeben den ganzen Kreis."
+  - type: section
+    id: regel
+    title: "Halb und Viertel erkennen"
+    blocks:
+      - type: definition
+        term: Kreisdiagramm
+        explanation: "Ein Kreis, dessen Stücke Anteile an einem Ganzen zeigen."
+      - type: example
+        title: "So erkennst du"
+        blocks:
+          - type: text
+            text: |
+              Halber Kreis: die Hälfte. Rechter Winkel am Mittelpunkt: ein Viertel. Größer als halb: mehr als
+              die Hälfte. Manchmal stehen Anteile in **Prozent**, das heißt „von hundert“: 50 Prozent sind die
+              Hälfte, 25 Prozent ein Viertel.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Die Stücke mit der Anzahl zu verwechseln. Ein Kreis zeigt Anteile, nicht, wie viele Kinder es
+              sind.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 9
+          neu: neu
+          hilft: Hilft dir,
+          diese: "diagramm"
+        nojs: |
+          Der Lese-Werkzeugkasten, eigene Werkzeuge: Bauplan und Diagramm-Leser.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: kd-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 9
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: diagramm
+          rejected:
+            - seed: 1
+              answer: nicht-diagramm
+      - type: vue-component
+        id: kd-anteil
+        component: DiagrammLeser
+        props:
+          themen: { data: diagramm-themen }
+          art: kreis
+          fragen: anteil,groesster,anteil
+          texte:
+            wert: "Wie viele {zaehlt} sind es bei „{a}“?"
+            groesster: Welches Stück ist am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
+            unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
+            anteil: "Welcher Satz passt zum Stück „{a}“?"
+            aussage: "Stimmt das? {a}"
+            stimmt: Stimmt
+            stimmtNicht: Stimmt nicht
+            nichts: Dazu sagt das Diagramm nichts
+            haelfte: genau die Hälfte
+            viertel: genau ein Viertel
+            mehrAlsHaelfte: mehr als die Hälfte
+            wenigerAlsViertel: weniger als ein Viertel
+            zahl: Deine Zahl
+            unbeantwortet: Gib zuerst eine Antwort.
+            wertFalsch: "Such „{a}“ noch einmal."
+            unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
+            extremFalsch: "Vergleiche alle Stücke."
+            anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
+              rechter Winkel."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
+        examples:
+          accepted:
+            - seed: 1
+              answer: haelfte
+          rejected:
+            - seed: 1
+              answer: viertel
+      - type: vue-component
+        id: kd-aussage
+        component: DiagrammLeser
+        props:
+          themen: { data: diagramm-themen }
+          art: kreis
+          fragen: aussage,anteil,aussage
+          texte:
+            wert: "Wie viele {zaehlt} sind es bei „{a}“?"
+            groesster: Welches Stück ist am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
+            unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
+            anteil: "Welcher Satz passt zum Stück „{a}“?"
+            aussage: "Stimmt das? {a}"
+            stimmt: Stimmt
+            stimmtNicht: Stimmt nicht
+            nichts: Dazu sagt das Diagramm nichts
+            haelfte: genau die Hälfte
+            viertel: genau ein Viertel
+            mehrAlsHaelfte: mehr als die Hälfte
+            wenigerAlsViertel: weniger als ein Viertel
+            zahl: Deine Zahl
+            unbeantwortet: Gib zuerst eine Antwort.
+            wertFalsch: "Such „{a}“ noch einmal."
+            unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
+            extremFalsch: "Vergleiche alle Stücke."
+            anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
+              rechter Winkel."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
+        examples:
+          accepted:
+            - seed: 1
+              answer: nichts
+          rejected:
+            - seed: 1
+              answer: stimmt
+      - type: single-choice
+        id: kd-grenze
+        text: "Ein Kreis zeigt: die Hälfte der Kinder mag Hunde. Weißt du, wie viele Kinder das sind?"
+        options:
+          - text: "Ja, es sind immer 50."
+            correct: false
+            info: "Die Hälfte ist ein Anteil, keine feste Zahl."
+          - text: "Nein, dafür brauchst du die Zahl aller Kinder."
+            correct: true
+            info: "Die Hälfte von 20 ist etwas anderes als die Hälfte von 100."
+          - text: "Ja, es sind zwei Kinder."
+            correct: false
+            info: "Das kann niemand aus einem Anteil ablesen."
+          - text: "Nein, weil ein Kreis keine Kinder zeigen kann."
+            correct: false
+            info: "Er zeigt Anteile von Kindern."
+        explanation: "Anteile sagen nichts über die Anzahl."
+      - type: open-task
+        id: kd-offen
+        task: |
+          Erfinde eine kleine Umfrage mit drei Antworten (Zahlen ausdenken). Schreibe eine Tabelle, nenne zwei
+          Dinge, die man daraus lesen kann, und eines, das man nicht daraus lesen kann.
+        points:
+          - text: "Drei Antworten mit Zahlen, die als ausgedacht gekennzeichnet sind."
+            source: /diagramme/tabellen/#regel
+          - text: "Zwei Aussagen, die man an den Zahlen prüfen kann."
+            source: /diagramme/saeulen-und-balken/#regel
+          - text: "Eine Frage, die die Zahlen nicht beantworten, etwa nach dem Grund."
+            source: /diagramme/tabellen/#regel
+        solution: |
+          Umfrage (ausgedacht): Lieblingsfach Sport 10, Kunst 6, Mathe 4.
+
+          Man liest: Sport mögen die meisten; Kunst hat 2 Stimmen mehr als Mathe.
+
+          Man liest nicht, warum sie Sport mögen.
+      - type: text
+        text: |
+          Damit ist dein Lese-Werkzeugkasten voll: Vor, beim und nach dem Lesen, dazu Bauplan und
+          Diagramm-Leser.

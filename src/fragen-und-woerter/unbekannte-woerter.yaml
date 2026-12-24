@@ -1,0 +1,228 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Unbekannte Wörter klären"
+description: "Satz, Wortbausteine oder Wörterbuch: So findest du die Bedeutung."
+competencies: [unbekannte-woerter-klaeren]
+scope: |
+  Die Kinder klären unbekannte Wörter auf drei Wegen: aus dem Satz drum herum, aus den Wortbausteinen und mit
+  dem Wörterbuch. Wortbausteine können täuschen, dann hilft nur das Nachschlagen.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Ein Wort, das du nicht kennst"
+    blocks:
+      - type: text
+        text: |
+          Lies: „Die Raupe spinnt sich in einen Kokon ein und kommt Wochen später als Falter wieder heraus.“
+      - type: single-choice
+        id: uw-einstieg
+        text: "Was ist ein Kokon? Was sagt dir der Satz?"
+        options:
+          - text: "Ein Futter, das die Raupe frisst"
+            correct: false
+            info: "Sie spinnt sich hinein, sie frisst ihn nicht."
+          - text: "Eine Hülle, in der sich das Tier verwandelt"
+            correct: true
+            info: "„spinnt sich ein“ und „wieder heraus“ zeigen eine Hülle."
+          - text: "Ein Ast, auf dem die Raupe schläft"
+            correct: false
+            info: "In einen Ast kann man sich nicht einspinnen."
+          - text: "Ein anderer Name für den fertigen, bunten Falter"
+            correct: false
+            info: "Der Falter kommt erst aus dem Kokon heraus."
+        explanation: "Der Satz drum herum liefert oft Hinweise."
+  - type: section
+    id: regel
+    title: "Drei Wege zur Bedeutung"
+    blocks:
+      - type: note
+        title: "In dieser Reihenfolge"
+        blocks:
+          - type: text
+            text: |
+              **Erstens:** Lies den Satz und den nächsten: Erklärt er das Wort? **Zweitens:** Zerlege das Wort
+              und prüfe, ob die Bedeutung in den Satz passt. **Drittens:** Hilft beides nicht, schlag im
+              Wörterbuch nach.
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: |
+              **Satz:** „Er schnürte seinen Tornister, den Ranzen für den Rücken.“ **Wortbausteine:**
+              „nachtaktiv“ ist „Nacht“ und „aktiv“: nachts wach. **Wörterbuch:** „Biotop“ bedeutet Lebensraum.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Den Bausteinen blind zu trauen. „Löwenzahn“ ist kein Zahn eines Löwen. Prüfe: Passt die Bedeutung
+              in den Satz?
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 6
+          neu: neu
+          hilft: Hilft dir,
+          diese: "woerterbuch"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Fragezeichen, Wörterbuch.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: uw-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 6
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: woerterbuch
+          rejected:
+            - seed: 1
+              answer: nicht-woerterbuch
+      - type: vue-component
+        id: uw-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: woerter
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                d2: buch
+                d1: buch
+                g6: buch
+                b2: bausteine
+                c1: zusammen
+                c2: zusammen
+          rejected:
+            - seed: 1
+              answer:
+                d2: bausteine
+                d1: buch
+                g6: buch
+                b2: bausteine
+                c1: zusammen
+                c2: zusammen
+      - type: matching
+        id: uw-bausteine
+        text: "Welche Umschreibung passt zum Wort?"
+        pairs:
+          - left: "dämmerungsaktiv"
+            right: "unterwegs, wenn es gerade hell oder dunkel wird"
+          - left: "Nagezahn"
+            right: "damit kann ein Tier Holz anknabbern"
+          - left: "Vorratslager"
+            right: "hier liegt, was man erst später braucht"
+          - left: "Saugnapf"
+            right: "eine runde Stelle, die am Glas kleben bleibt"
+        explanation: "Die Teile eines Wortes verraten oft, was es meint."
+      - type: single-choice
+        id: uw-buch
+        text: "„Im Meer schwebt Plankton.“ Du kennst „Plankton“ nicht. Was hilft dir hier wirklich weiter?"
+        options:
+          - text: "im Satz nach einer Erklärung suchen"
+            correct: false
+            info: "Der Satz sagt nur, dass es schwebt."
+          - text: "das Wort in bekannte Teile zerlegen"
+            correct: false
+            info: "„Plankton“ lässt sich nicht in bekannte deutsche Teile teilen."
+          - text: "das Wort im Wörterbuch nachschlagen"
+            correct: true
+            info: "Weder Satz noch Bausteine reichen."
+          - text: "das Wort überlesen und weitermachen"
+            correct: false
+            info: "Vielleicht ist es gerade wichtig."
+        explanation: "Wenn Satz und Bausteine nicht reichen, schlag nach."
+      - type: text
+        text: |
+          Lies: „Am Strand bauten wir eine Burg. Dann kamen die **Gezeiten**: Das Wasser stieg langsam, und am
+          Nachmittag stand die Burg unter Wasser.“
+      - type: single-choice
+        id: uw-gezeiten
+        text: "Was bedeutet „Gezeiten“ hier? Suche den Hinweis im Text."
+        options:
+          - text: "das regelmäßige Steigen und Fallen des Meeres"
+            correct: true
+            info: "„Das Wasser stieg“ erklärt das Wort."
+          - text: "die Uhrzeiten, zu denen der Strand öffnet"
+            correct: false
+            info: "Der Text spricht vom Wasser, nicht von Öffnungszeiten."
+          - text: "die Wolken, die den Regen bringen"
+            correct: false
+            info: "Von Regen steht nichts da."
+          - text: "die Pausen beim Bauen der Burg"
+            correct: false
+            info: "Die Pausen kommen nicht vor."
+        explanation: "Der Satz danach verrät oft die Bedeutung."
+      - type: single-choice
+        id: uw-frage
+        text: "Zum Strandtext: Warum stand die Burg am Nachmittag unter Wasser?"
+        options:
+          - text: "Weil es stark geregnet hat"
+            correct: false
+            info: "Regen kommt im Text nicht vor."
+          - text: "Weil das Meer mit der Flut gestiegen ist"
+            correct: true
+            info: "Die Gezeiten lassen das Wasser steigen."
+          - text: "Weil die Kinder Wasser hineingeschüttet haben"
+            correct: false
+            info: "Davon steht nichts da."
+          - text: "Weil der Sand nach unten gesunken ist"
+            correct: false
+            info: "Der Text sagt, dass das Wasser stieg."
+        explanation: "Erst wenn du das Wort kennst, verstehst du den Grund."
+      - type: single-choice
+        id: uw-taeuscht
+        text: "„Der Ohrwurm, den ich seit dem Frühstück habe, geht mir nicht aus dem Kopf.“ Was ist hier gemeint?"
+        options:
+          - text: "ein kleines Tier, das im Ohr wohnt"
+            correct: false
+            info: "Die Bausteine täuschen: Im Satz geht es um das, was im Kopf bleibt."
+          - text: "ein Lied, das man ständig im Kopf hört"
+            correct: true
+            info: "„Geht mir nicht aus dem Kopf“ zeigt, dass es eine Melodie ist."
+          - text: "ein Regenwurm aus dem Garten"
+            correct: false
+            info: "Vom Garten steht nichts im Satz."
+          - text: "ein Schmerz im Ohr beim Essen"
+            correct: false
+            info: "Der Satz spricht nicht von Schmerzen."
+        explanation: "Wortbausteine prüfst du immer am Satz."
+      - type: open-task
+        id: uw-offen
+        task: |
+          Ein Text erzählt: „Der Igel baut sich ein winterfestes Nest.“ Erkläre „winterfest“ mit eigenen Worten, sage, wie du
+          darauf kommst, und stelle eine Frage an den Text.
+        points:
+          - text: "Die Erklärung passt: so gebaut, dass es den Winter aushält."
+            source: /fragen-und-woerter/unbekannte-woerter/#regel
+          - text: "Du nennst den Weg (Bausteine oder Satz)."
+            source: /fragen-und-woerter/unbekannte-woerter/#regel
+          - text: "Deine Frage beginnt mit einem W-Wort."
+            source: /fragen-und-woerter/fragen-an-den-text/#regel
+          - text: "Ganze Sätze."
+            kind: form
+        solution: |
+          „Winterfest“ heißt: so gebaut, dass es den Winter aushält. Ich komme darauf durch die Bausteine
+          „Winter“ und „fest“. Meine Frage: Woraus baut der Igel sein Nest?
+      - type: text
+        text: |
+          Das Fach „Beim Lesen“ ist voll. Im nächsten Kapitel sagst du, was drinsteht.

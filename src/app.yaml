@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: deutsch
+title: Lesestrategien
+intro: |
+  Gut lesen geht in drei Schritten: Vor dem Lesen klärst du dein Ziel, beim Lesen arbeitest du mit dem Text, nach dem
+  Lesen sagst du, was drinsteht. Dafür füllst du einen Lese-Werkzeugkasten. Er hat drei Fächer. Dazu kommen zwei
+  eigene Werkzeuge für Sachtexte und Diagramme.
+languages: [de]
+chapters: [vor-dem-lesen, markieren-und-gliedern, fragen-und-woerter, kernaussagen, sachtexte, diagramme]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+  - title: NABU, Der Igel im Porträt
+    url: https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/der-igel-im-portraet
+  - title: NABU, Winterschlaf (Körpertemperatur, Herzschlag)
+    url: https://www.nabu.de/tiere-und-pflanzen/saeugetiere/02722.html
+  - title: Bayerische Akademie für Naturschutz (ANL), Fledermäuse
+    url: https://www.anl.bayern.de/projekte/tierelive/doc/004_fledermaus_ges_ba.pdf
+  - title: FU Berlin, R. Menzel, Zum Bienentanz (Biologie in unserer Zeit)
+    url: https://www.bcp.fu-berlin.de/biologie/arbeitsgruppen/neurobiologie/ag_menzel/news/biuz7014_202410802_Menzel_Bienentanz_BF_m_A.pdf
+  - title: NABU, Die Amsel im Porträt
+    url: https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/amsel/
+  - title: NABU, Das Eichhörnchen im Porträt
+    url: https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/das-eichhoernchen-im-portraet
+  - title: NABU, Der Regenwurm
+    url: https://www.nabu.de/natur-und-artenwissen/sonstige-tierarten/der-regenwurm
+  - title: Greenpeace, 10 Fakten über Kraken
+    url: https://www.greenpeace.org/luxembourg/de/aktualitaet/18592/10-unglaubliche-fakten-ueber-kraken/
+  - title: Max-Planck-Gesellschaft, Farbwellen beim Tintenfisch
+    url: https://www.mpg.de/8330866/farbwellen-tintenfisch
+  - title: NABU, Biber
+    url: https://www.nabu.de/tiere-und-pflanzen/artenschutz/biber.html
+  - title: Planet Wissen, Eichhörnchen
+    url: https://www.planet-wissen.de/natur/tierwelt/tiere_im_wald/pwieeichhoernchen100.html
+  - title: NABU, Grasfrosch
+    url: https://www.nabu.de/tiere-und-pflanzen/amphibien-und-reptilien/amphibien/artenportraets/23803.html
+  - title: DWDS, Digitales Wörterbuch der deutschen Sprache
+    url: https://www.dwds.de/
+scope:
+  text: |
+    Die App übt Lesestrategien mit kurzen Sach- und Erzähltexten: vor dem Lesen ein Leseziel, Vorwissen und
+    Erwartungen klären und die passende Lesetechnik wählen; beim Lesen Schlüsselwörter markieren, Sinnabschnitte
+    bilden, Fragen stellen und unbekannte Wörter klären; nach dem Lesen die Kernaussage sagen; außerdem den Aufbau von
+    Sachtexten sowie Tabellen und Diagramme lesen.
+  out:
+    - Erzählungen deuten und Figuren charakterisieren
+    - Infografiken, Hypertexte und Texte vergleichen
+    - längere Sachtexte zusammenfassen und exzerpieren
+    - Rechtschreibung und Grammatik

@@ -1,0 +1,209 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Informationen finden"
+description: "Erst zur richtigen Zwischenüberschrift, dann genau lesen."
+competencies: [sachtext-aufbau]
+scope: |
+  Die Kinder finden in einem gegliederten Sachtext Informationen: Sie wählen über die Zwischenüberschrift den
+  Abschnitt und lesen dort genau.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Erst der Wegweiser"
+    blocks:
+      - type: text
+        text: |
+          Lies den Sachtext. Du musst noch nichts behalten.
+      - type: text
+        text: |
+          Du darfst im Text markieren, musst aber nicht.
+      - type: vue-component
+        id: if-lesen
+        component: TextReader
+        props:
+          id: eichhoernchen
+          name: "Das Eichhörnchen, Sachtext"
+          categories:
+            - { id: antwort, name: Antwort }
+            - { id: frage, name: Frage }
+          text: { file: eichhoernchen }
+          credit: { file: eichhoernchen, as: credit }
+        nojs: { file: eichhoernchen }
+      - type: single-choice
+        id: if-einstieg
+        text: "Du fragst dich, woher die Tiere im Januar ihre Nüsse haben. Unter welcher Zwischenüberschrift liest du
+          genau?"
+        options:
+          - text: "„Wo es wohnt“"
+            correct: false
+            info: "Dort geht es um das Zuhause, nicht um das Essen im Januar."
+          - text: "„Durch den Winter“"
+            correct: true
+            info: "Januar ist Winter: Dort steht, wie die Tiere sich versorgen."
+          - text: "„Was es frisst“"
+            correct: false
+            info: "Nahe dran: Dort steht, was auf den Tisch kommt, nicht woher im Winter."
+          - text: "„Das Eichhörnchen“"
+            correct: false
+            info: "Das ist die Überschrift des ganzen Textes."
+        explanation: "Manchmal nennt die Überschrift das Wort aus deiner Frage nicht."
+  - type: section
+    id: regel
+    title: "So findest du"
+    blocks:
+      - type: example
+        title: "Vorgehen"
+        blocks:
+          - type: text
+            text: |
+              1. Frage klären. 2. Zwischenüberschriften ansehen. 3. Im passenden Abschnitt genau lesen. 4.
+              Antwort mit dem Text prüfen.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Beim ersten passenden Wort aufzuhören. Lies den Satz zu Ende: „keinen Winterschlaf, sondern
+              Winterruhe“ hat zwei Hälften.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 8
+          neu: neu
+          hilft: Hilft dir,
+          diese: "bauplan"
+        nojs: |
+          Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: if-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 8
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: bauplan
+          rejected:
+            - seed: 1
+              answer: nicht-bauplan
+      - type: vue-component
+        id: if-belege
+        component: MarkingExercise
+        props:
+          text: { file: eichhoernchen }
+          credit: { file: eichhoernchen, as: credit }
+          tasks:
+            - task: "Wo baut das Eichhörnchen sein Nest? Markiere die Stelle."
+              category: Antwort
+              share: 0.4
+              passages:
+                - "Hoch oben im Baum baut es sein Nest, den Kobel"
+            - task: Markiere nur die Wörter, die sagen, womit die Tiere ihre Verstecke wiederfinden.
+              category: Antwort
+              share: 0.3
+              passages:
+                - "mit dem Geruchssinn"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - from: 34
+                  to: 43
+          rejected:
+            - seed: 1
+              answer:
+                - from: 0
+                  to: 0
+      - type: ordering
+        id: if-reihe
+        text: "Du willst wissen, ob Eichhörnchen Winterschlaf halten. Ordne."
+        items:
+          - "Die Frage klären"
+          - "Die Zwischenüberschriften ansehen"
+          - "„Durch den Winter“ genau lesen"
+          - "Die Antwort mit dem Satz vergleichen"
+        explanation: "Vom Wegweiser zum Satz."
+      - type: single-choice
+        id: if-kasten
+        text: "Wo im Text erfährst du, was aus einem vergessenen Nussversteck werden kann?"
+        options:
+          - text: "in der Einleitung"
+            correct: false
+            info: "Sie führt ins Thema ein und stellt eine Frage."
+          - text: "im Kasten „Wusstest du?“"
+            correct: true
+            info: "Dort steht das Zusatzwissen."
+          - text: "in der Bildunterschrift"
+            correct: false
+            info: "Sie sagt, was das Bild zeigt."
+          - text: "unter „Wo es wohnt“"
+            correct: false
+            info: "Dort geht es um den Kobel."
+        explanation: "Zusatzwissen steht oft in einem Kasten."
+      - type: single-choice
+        id: if-zwei
+        text: "Ein Kind sagt: „Das Eichhörnchen vergräbt Nüsse im Laub, und diese Vorräte findet es auch unter Schnee.“
+          Woher stammen die beiden Angaben?"
+        options:
+          - text: "beide aus der Einleitung"
+            correct: false
+            info: "Die Einleitung nennt weder Nüsse noch Schnee."
+          - text: "aus Bildunterschrift und „Durch den Winter“"
+            correct: true
+            info: "Das Vergraben im Laub steht beim Bild, der Schnee im Absatz."
+          - text: "beide aus „Was es frisst“"
+            correct: false
+            info: "Dort steht nur, was es frisst."
+          - text: "aus Kasten und Überschrift"
+            correct: false
+            info: "Im Kasten geht es um junge Bäume."
+        explanation: "Manche Antwort setzt du aus zwei Bauteilen zusammen."
+      - type: single-choice
+        id: if-winter
+        text: "Was stimmt laut Text?"
+        options:
+          - text: "Eichhörnchen halten Winterschlaf."
+            correct: false
+            info: "Der Text sagt: keinen Winterschlaf."
+          - text: "Sie halten Winterruhe und nutzen Vorräte."
+            correct: true
+            info: "Beide Angaben stehen unter „Durch den Winter“."
+          - text: "Sie verlieren im Winter ihren Geruchssinn."
+            correct: false
+            info: "Er hilft ihnen gerade beim Finden."
+          - text: "Sie finden alle Verstecke wieder."
+            correct: false
+            info: "Im Text steht „viele“, nicht „alle“."
+        explanation: "„Viele“ ist etwas anderes als „alle“."
+      - type: open-task
+        id: if-offen
+        task: |
+          Schreibe zwei Fragen zum Eichhörnchen-Text, die man nur mit verschiedenen Zwischenüberschriften
+          beantworten kann. Nenne zu jeder die Überschrift und die Antwort.
+        points:
+          - text: "Zwei Fragen, deren Antworten im Text stehen."
+            source: /sachtexte/informationen-finden/#regel
+          - text: "Du nennst zu jeder Frage die passende Zwischenüberschrift."
+            source: /sachtexte/bauteile/#regel
+          - text: "Die Antworten stimmen mit dem Text."
+            source: /sachtexte/informationen-finden/#regel
+          - text: "Ganze Sätze."
+            kind: form
+        solution: |
+          Wo wohnt das Eichhörnchen? („Wo es wohnt“: in Wäldern, Parks und Gärten.) Was frisst es? („Was es
+          frisst“: Samen, Nüsse und Kastanien.)
+      - type: text
+        text: |
+          Du findest dich in Sachtexten zurecht. Als Nächstes liest du Zahlen aus Tabellen und Diagrammen.

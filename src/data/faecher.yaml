@@ -1,0 +1,4 @@
+- { id: vor, name: Vor dem Lesen }
+- { id: beim, name: Beim Lesen }
+- { id: nach, name: Nach dem Lesen }
+- { id: eigene, name: Eigene Werkzeuge }

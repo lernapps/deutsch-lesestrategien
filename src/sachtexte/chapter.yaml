@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sachtexte lesen
+summary: Du nutzt die Bauteile eines Sachtextes, um Informationen zu finden.
+pages: [bauteile, informationen-finden]
+selfAssessment:
+  pages:
+    - exercises:
+        - /sachtexte/bauteile/#bt-sortieren
+        - /sachtexte/bauteile/#bt-sortieren
+    - exercises:
+        - /sachtexte/bauteile/#bt-zweck
+        - /sachtexte/bauteile/#bt-ordnen

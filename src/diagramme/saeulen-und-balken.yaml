@@ -1,0 +1,218 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Säulen- und Balkendiagramme"
+description: "Je höher die Säule oder länger der Balken, desto größer die Zahl."
+competencies: [diagramme-lesen]
+scope: |
+  Die Kinder lesen Werte aus Säulen- und Balkendiagrammen an der Achse ab und vergleichen sie. Alle Zahlen sind
+  ausgedacht.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Höher heißt mehr"
+    blocks:
+      - type: text
+        text: |
+          Ein Diagramm zeigt Zahlen als Zeichnung. Eine **Säule** steht, ein **Balken** liegt.
+      - type: single-choice
+        id: sb-einstieg
+        text: "Tom sieht: Die Säule „Katze“ reicht bis 12, die Säule „Hund“ bis 6. Er sagt: „Doppelt so viele Kinder
+          mögen Katzen wie Hunde, also sind Katzen beliebter als alle anderen Tiere.“ Was stimmt?"
+        options:
+          - text: "Beides stimmt, die Zahlen zeigen es."
+            correct: false
+            info: "Andere Tiere kommen in den beiden Säulen nicht vor."
+          - text: "Nur der erste Teil stimmt."
+            correct: true
+            info: "12 ist doppelt so viel wie 6. Über andere Tiere sagen diese Säulen nichts."
+          - text: "Nur der zweite Teil stimmt."
+            correct: false
+            info: "12 ist tatsächlich doppelt so viel wie 6."
+          - text: "Beides ist falsch."
+            correct: false
+            info: "Den ersten Teil kannst du an den Zahlen prüfen."
+        explanation: "Prüfe jede Behauptung an dem, was das Diagramm zeigt."
+  - type: section
+    id: regel
+    title: "Achse und Höhe"
+    blocks:
+      - type: definition
+        term: Achse
+        explanation: "Die Linie mit den Zahlen, an der du die Werte abliest."
+      - type: example
+        title: "So liest du"
+        blocks:
+          - type: text
+            text: |
+              Gehe vom Ende der Säule (oder des Balkens) zur Achse. Steht dort 14, sind es 14. Die Überschrift
+              sagt, was gezählt wird.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Die Überschrift und die Achse zu überlesen. Dann weißt du nicht, was die Zahlen zählen.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 9
+          neu: neu
+          hilft: Hilft dir,
+          diese: "diagramm"
+        nojs: |
+          Der Lese-Werkzeugkasten, eigene Werkzeuge: Bauplan und Diagramm-Leser.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: sb-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 9
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: diagramm
+          rejected:
+            - seed: 1
+              answer: nicht-diagramm
+      - type: vue-component
+        id: sb-saeulen
+        component: DiagrammLeser
+        props:
+          themen: { data: diagramm-themen }
+          art: saeulen
+          fragen: wert,groesster,unterschied,aussage
+          texte:
+            wert: "Wie viele {zaehlt} sind es bei „{a}“?"
+            groesster: Wo ist die Zahl am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
+            unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
+            anteil: "Welcher Satz passt zum Stück „{a}“?"
+            aussage: "Stimmt das? {a}"
+            stimmt: Stimmt
+            stimmtNicht: Stimmt nicht
+            nichts: Dazu sagt das Diagramm nichts
+            haelfte: genau die Hälfte
+            viertel: genau ein Viertel
+            mehrAlsHaelfte: mehr als die Hälfte
+            wenigerAlsViertel: weniger als ein Viertel
+            zahl: Deine Zahl
+            unbeantwortet: Gib zuerst eine Antwort.
+            wertFalsch: "Such „{a}“ und fahr vom Ende der Säule oder des Balkens zur Achse. Dort steht nicht {eingabe}."
+            unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
+            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
+            anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
+              rechter Winkel."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
+        examples:
+          accepted:
+            - seed: 1
+              answer: "4"
+          rejected:
+            - seed: 1
+              answer: "5"
+      - type: vue-component
+        id: sb-balken
+        component: DiagrammLeser
+        props:
+          themen: { data: diagramm-themen }
+          art: balken
+          fragen: kleinster,wert,unterschied
+          texte:
+            wert: "Wie viele {zaehlt} sind es bei „{a}“?"
+            groesster: Wo ist die Zahl am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
+            unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
+            anteil: "Welcher Satz passt zum Stück „{a}“?"
+            aussage: "Stimmt das? {a}"
+            stimmt: Stimmt
+            stimmtNicht: Stimmt nicht
+            nichts: Dazu sagt das Diagramm nichts
+            haelfte: genau die Hälfte
+            viertel: genau ein Viertel
+            mehrAlsHaelfte: mehr als die Hälfte
+            wenigerAlsViertel: weniger als ein Viertel
+            zahl: Deine Zahl
+            unbeantwortet: Gib zuerst eine Antwort.
+            wertFalsch: "Such „{a}“ und fahr vom Ende der Säule oder des Balkens zur Achse. Dort steht nicht {eingabe}."
+            unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
+            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
+            anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
+              rechter Winkel."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
+        examples:
+          accepted:
+            - seed: 1
+              answer: Burg
+          rejected:
+            - seed: 1
+              answer: Zoo
+      - type: vue-component
+        id: sb-beides
+        component: DiagrammLeser
+        props:
+          themen: { data: diagramm-themen }
+          art: beides
+          fragen: aussage,unterschied,aussage
+          texte:
+            wert: "Wie viele {zaehlt} sind es bei „{a}“?"
+            groesster: Welche Gruppe hat am meisten?
+            kleinster: Welche Gruppe hat am wenigsten?
+            unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
+            anteil: "Welcher Satz passt zum Stück „{a}“?"
+            aussage: "Stimmt das? {a}"
+            stimmt: Stimmt
+            stimmtNicht: Stimmt nicht
+            nichts: Dazu sagen die Zahlen nichts
+            haelfte: genau die Hälfte
+            viertel: genau ein Viertel
+            mehrAlsHaelfte: mehr als die Hälfte
+            wenigerAlsViertel: weniger als ein Viertel
+            zahl: Deine Zahl
+            unbeantwortet: Gib zuerst eine Antwort.
+            wertFalsch: "Such „{a}“ und fahr vom Ende der Säule oder des Balkens zur Achse. Dort steht nicht {eingabe}."
+            unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
+            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
+              rechter Winkel."
+            aussageFalsch:
+              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
+              Diagramm sie nicht."
+        examples:
+          accepted:
+            - seed: 1
+              answer: stimmt
+          rejected:
+            - seed: 1
+              answer: falsch
+      - type: single-choice
+        id: sb-zweck
+        text: "Du willst auf einen Blick vergleichen, wie viele Kinder Hunde, Katzen oder Fische haben. Was eignet sich
+          am besten?"
+        options:
+          - text: "ein Säulendiagramm mit einer Säule je Tier"
+            correct: true
+            info: "Die Höhen nebeneinander zeigen sofort, wo mehr ist."
+          - text: "eine lange Liste mit allen Kindernamen"
+            correct: false
+            info: "Dann müsstest du selbst zählen."
+          - text: "ein einziger Satz ohne Zahlen"
+            correct: false
+            info: "Vergleichen braucht Zahlen oder Höhen."
+          - text: "eine Geschichte über ein einzelnes Haustier"
+            correct: false
+            info: "Eine Geschichte zeigt nicht, wie viele es sind."
+        explanation: "Vergleichen ist die Stärke von Säulen."
+      - type: text
+        text: |
+          Du liest Säulen und Balken. Als Nächstes kommt der Kreis.

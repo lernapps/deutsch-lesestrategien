@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Kernaussage sagen
+summary: Du sagst das Wichtigste kurz und mit eigenen Worten.
+pages: [kernaussage-waehlen, eigene-worte]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kernaussagen/kernaussage-waehlen/#kw-sortieren
+        - /kernaussagen/kernaussage-waehlen/#kw-sortieren
+    - exercises:
+        - /kernaussagen/eigene-worte/#ew-sortieren
+        - /kernaussagen/eigene-worte/#ew-sortieren

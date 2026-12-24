@@ -1,0 +1,187 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "In eigenen Worten wiedergeben"
+description: "Text zudecken, sagen, prüfen."
+competencies: [kernaussagen-wiedergeben]
+scope: |
+  Die Kinder geben die Kernaussage eines Textes mit eigenen Worten wieder. Sie decken den Text zu, sagen ihn
+  kurz und prüfen: stimmt, kurz und eigene Worte.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Nicht abschreiben"
+    blocks:
+      - type: text
+        text: |
+          Lies: „Im Herbst verstecken Eichhörnchen viele Nüsse.“
+      - type: single-choice
+        id: ew-einstieg
+        text: "Im Satz steht: „Im Herbst verstecken Eichhörnchen viele Nüsse.“ Welcher Satz sagt dasselbe mit anderen
+          Worten, ohne etwas zu ändern?"
+        options:
+          - text: "Im Herbst verstecken Eichhörnchen viele Nüsse."
+            correct: false
+            info: "Das ist abgeschrieben."
+          - text: "Eichhörnchen bringen im Herbst eine Menge Nüsse in Verstecke."
+            correct: true
+            info: "Neue Wörter, gleicher Sinn."
+          - text: "Eichhörnchen verstecken im Herbst alle Nüsse."
+            correct: false
+            info: "„Alle“ ist mehr als „viele“."
+          - text: "Eichhörnchen fressen im Herbst viele Nüsse auf."
+            correct: false
+            info: "Verstecken ist etwas anderes als auffressen."
+        explanation: "Eigene Worte heißen: neu gesagt, aber nichts verändert."
+  - type: section
+    id: regel
+    title: "Zudecken und erzählen"
+    blocks:
+      - type: example
+        title: "So geht es"
+        blocks:
+          - type: text
+            text: |
+              1. Lies den Text. 2. Decke ihn zu. 3. Sage laut, was drinstand. 4. Schau nach: Stimmt es, ist es
+              kurz und hast du eigene Worte benutzt?
+      - type: example
+        title: "Beispiel und Gegenbeispiel"
+        blocks:
+          - type: text
+            text: |
+              Text: „Regenwürmer graben Gänge, durch die Luft in den Boden kommt.“ Eigene Worte: „Durch die
+              Wurmgänge wird die Erde belüftet.“ Gegenbeispiel: „Regenwürmer graben Gänge, durch die Luft
+              kommt.“ Das ist fast abgeschrieben.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Wörter aus dem Text aneinanderzureihen. Wer abschreibt, hat noch nicht geprüft, ob er es versteht.
+              Fachwörter wie „Regenwurm“ darfst du übernehmen.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 7
+          neu: neu
+          hilft: Hilft dir,
+          diese: "kernaussage"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: ew-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 7
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: kernaussage
+          rejected:
+            - seed: 1
+              answer: nicht-kernaussage
+      - type: vue-component
+        id: ew-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: eigene
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                a2: ab
+                v1: falsch
+                g8: ab
+                o1: eigen
+                v2: falsch
+                o2: eigen
+          rejected:
+            - seed: 1
+              answer:
+                a2: falsch
+                v1: falsch
+                g8: ab
+                o1: eigen
+                v2: falsch
+                o2: eigen
+      - type: ordering
+        id: ew-reihe
+        text: "Ordne die Schritte zum Wiedergeben."
+        items:
+          - "Den Text einmal ganz lesen"
+          - "Schlüsselwörter markieren"
+          - "Den Text zudecken"
+          - "Das Wichtigste in eigenen Worten sagen"
+          - "Mit dem Text vergleichen"
+        explanation: "Erst verstehen, dann ohne Text sagen, dann prüfen."
+      - type: single-choice
+        id: ew-pruefen
+        text: "Jamal hat gesagt: „Eichhörnchen mögen Winter.“ Im Text steht, dass sie Nüsse verstecken und im Winter
+          finden. Was stimmt?"
+        options:
+          - text: "Alles richtig, es sind eigene Worte."
+            correct: false
+            info: "Eigene Worte reichen nicht, der Sinn muss stimmen."
+          - text: "Er hat etwas behauptet, das nicht im Text steht."
+            correct: true
+            info: "Über Vorlieben sagt der Text nichts."
+          - text: "Er hätte besser den ganzen Satz aus dem Text abgeschrieben."
+            correct: false
+            info: "Abschreiben ist nicht das Ziel."
+          - text: "Er muss einen längeren Satz sagen."
+            correct: false
+            info: "Länge hilft nicht, wenn der Sinn nicht stimmt."
+        explanation: "Prüfe: stimmt, kurz, eigene Worte."
+      - type: ordering
+        id: ew-zusammen
+        text: "Ein Text über den Regenwurm hat die Zwischenüberschriften „Atmen“, „Graben“ und „Düngen“. Ordne die drei
+          Sätze zur Zusammenfassung in dieser Reihenfolge."
+        items:
+          - "Der Regenwurm atmet durch seine feuchte Haut."
+          - "Er lockert die Erde, indem er Gänge anlegt."
+          - "Aus verrottetem Laub macht er Nährstoffe für Pflanzen."
+        explanation: "Die Zwischenüberschriften geben den Weg der Zusammenfassung vor."
+      - type: open-task
+        id: ew-offen
+        task: |
+          Lies den Text und bearbeite ihn mit deinem Werkzeugkasten durch: „Das Amselmännchen ist schwarz und hat
+          einen gelben Schnabel. Das Weibchen ist braun. / Amseln fressen Regenwürmer und Insekten. Im Herbst
+          picken sie Beeren. / Im Frühling baut das Weibchen ein Nest. Beide Eltern füttern die Küken.“
+          Schreibe: dein Leseziel, je Abschnitt eine Überschrift und die Kernaussage in zwei Sätzen.
+        points:
+          - text: "Dein Leseziel sagt, wofür du den Text liest."
+            source: /vor-dem-lesen/leseziel/#regel
+          - text: "Drei Überschriften, die zum ganzen Abschnitt passen."
+            source: /markieren-und-gliedern/sinnabschnitte/#regel
+          - text: "Die Kernaussage nennt das Wichtigste, nicht jede Einzelheit."
+            source: /kernaussagen/kernaussage-waehlen/#regel
+          - text: "Du hast eigene Worte benutzt."
+            source: /kernaussagen/eigene-worte/#regel
+        solution: |
+          Leseziel: „Ich will wissen, wie Amseln leben.“
+
+          Überschriften: „Aussehen“, „Nahrung“, „Nachwuchs“.
+
+          Kernaussage: Amseln sehen je nach Geschlecht verschieden aus und fressen vieles. Ihre Jungen ziehen
+          beide Eltern groß.
+      - type: text
+        text: |
+          Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtexte gebaut sind.

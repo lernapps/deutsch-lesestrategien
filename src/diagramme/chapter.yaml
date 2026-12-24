@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Tabellen und Diagramme lesen
+summary: Du liest Zahlen aus Tabellen, Säulen, Balken und Kreisen ab.
+pages: [tabellen, saeulen-und-balken, kreisdiagramme]
+selfAssessment:
+  pages:
+    - exercises:
+        - /diagramme/tabellen/#tb-lesen
+        - /diagramme/tabellen/#tb-lesen
+    - exercises:
+        - /diagramme/saeulen-und-balken/#sb-saeulen
+        - /diagramme/kreisdiagramme/#kd-anteil

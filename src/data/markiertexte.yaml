@@ -1,0 +1,141 @@
+# *Wort* = Pflichtwort, ~Wort~ = erlaubtes Wort. Fakten geprüft (NABU zu Igel und Fledermaus, Tanz der Bienen: Uni Graz, FU Berlin).
+- id: igel
+  titel: Der Igel im Winter
+  saetze:
+    - "Im ~Herbst~ ~frisst~ der *Igel* sehr viel und bildet eine ~dicke~ *Fettschicht*."
+    - "Dann ~baut~ er aus ~Laub~ ein ~dichtes~ *Nest*."
+    - "Dort hält er ~monatelang~ *Winterschlaf*."
+    - "Dabei *sinkt* seine *Körpertemperatur* stark, und sein ~Herz~ ~schlägt~ ganz ~langsam~."
+- id: fledermaus
+  titel: Jäger in der Nacht
+  saetze:
+    - "*Fledermäuse* sind *nachtaktiv*: Am ~Tag~ ~schlafen~ sie ~kopfüber~ in einem ~Versteck~."
+    - "~Nachts~ ~jagen~ sie bei uns vor allem *Insekten*."
+    - "Dabei ~stoßen~ sie sehr ~hohe~ *Rufe* aus, die *Menschen* *nicht* *hören*."
+    - "Aus dem *Echo* ~erkennen~ sie, wo ein ~Hindernis~ oder eine ~Beute~ ist."
+- id: biene
+  titel: Der Tanz der Bienen
+  saetze:
+    - "*Honigbienen* ~zeigen~ einander mit einem *Tanz*, wo es ~gutes~ *Futter* gibt."
+    - "Die ~Tänzerin~ ~wackelt~ dabei ~heftig~ mit dem ~Hinterleib~."
+    - "Die *Richtung*, in die sie beim ~Wackeln~ läuft, ~verrät~ den anderen den ~Weg~ zum Futter."
+    - "Je *länger* das ~Wackeln~ ~dauert~, desto *weiter* ist der ~Weg~."
+# Zum Gliedern und für den ganzen Text. Fakten: NABU (Amsel, Biber, Eichhörnchen, Regenwurm), Greenpeace, Spektrum (Krake).
+- id: amsel
+  titel: Die Amsel
+  saetze:
+    - "Das Amselmännchen ist schwarz und hat einen gelben Schnabel."
+    - "Das Weibchen ist braun und fällt weniger auf."
+    - "Amseln fressen Regenwürmer, Insekten und Schnecken."
+    - "Im Herbst picken sie auch gern Beeren."
+    - "Im Frühling baut das Weibchen ein Nest und legt meist vier oder fünf Eier."
+    - "Nach etwa zwei Wochen schlüpfen die Jungen."
+    - "Beide Eltern füttern die Küken, auch noch nach dem Ausfliegen."
+  grenzen:
+    - { nach: 2 }
+    - { nach: 4 }
+  abschnitte:
+    - titel: So sieht sie aus
+      falsch:
+        - { text: Der gelbe Schnabel, hinweis: "Nennt die Überschrift den ganzen Abschnitt oder nur eine Einzelheit?" }
+        - { text: Alles über Vögel, hinweis: "Kommt das in diesem Abschnitt überhaupt vor?" }
+    - titel: Was sie frisst
+      falsch:
+        - { text: Beeren im Herbst, hinweis: "Gilt das für den ganzen Abschnitt oder nur für einen Satz?" }
+        - { text: Wo sie wohnt, hinweis: "Von welchem Thema handeln beide Sätze?" }
+    - titel: Nachwuchs
+      falsch:
+        - { text: Das Nest, hinweis: "Nennt die Überschrift alles: Nest, Eier und Küken?" }
+        - { text: Der Nestbau, hinweis: "Was passiert in den Sätzen noch alles?" }
+- id: biber
+  titel: Der Biber
+  saetze:
+    - "Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell."
+    - "Seine großen Nagezähne sind orange und wachsen immer weiter."
+    - "Er frisst nur Pflanzen."
+    - "Im Winter nagt er vor allem die Rinde von Bäumen."
+    - "Oft wohnt er in einer Burg aus Ästen und Schlamm."
+    - "Der Eingang liegt unter Wasser."
+    - "Ist das Wasser zu flach, staut er es mit Dämmen, damit der Eingang unter Wasser bleibt."
+  grenzen:
+    - { nach: 2 }
+    - { nach: 4 }
+  abschnitte:
+    - titel: Körper und Zähne
+      falsch:
+        - { text: Orange Zähne, hinweis: "Ist im Abschnitt noch mehr beschrieben als die Zähne?" }
+        - { text: Bäume fällen, hinweis: "Geht es hier schon darum, was er tut?" }
+    - titel: Nahrung
+      falsch:
+        - { text: Rinde im Winter, hinweis: "Deckt das beide Sätze ab oder nur einen?" }
+        - { text: Der Winterschlaf, hinweis: "Kommt Schlafen in diesen Sätzen vor?" }
+    - titel: Wohnen und Bauen
+      falsch:
+        - { text: Der Eingang, hinweis: "Ist das ein Teil oder das Thema des ganzen Abschnitts?" }
+        - { text: Tiere am Wasser, hinweis: "Wovon handeln die drei Sätze?" }
+- id: krake
+  titel: Der Krake
+  saetze:
+    - "Der *Krake* hat ~acht~ *Arme* mit vielen *Saugnäpfen*."
+    - "Er hat *keine* *Knochen* und ~zwängt~ sich durch ~enge~ Spalten."
+    - "Mit seinem harten *Schnabel* ~knackt~ er die ~Schalen~ von ~Krebsen~ und ~Muscheln~."
+    - "Außerdem hat er ~drei~ *Herzen*."
+    - "Seine *Haut* kann in ~Sekunden~ *Farbe* und ~Muster~ *wechseln*."
+    - "So *tarnt* er sich vor ~Feinden~ zwischen Steinen und Algen."
+  grenzen:
+    - { nach: 4 }
+  abschnitte:
+    - titel: Ein besonderer Körper
+      falsch:
+        - { text: Acht Arme, hinweis: "Die Sätze nennen auch Knochen, Schnabel und Herzen." }
+        - { text: Jagd auf Fische, hinweis: "Kommt das im Abschnitt vor?" }
+    - titel: Tarnung durch Farbe
+      falsch:
+        - { text: Steine und Algen, hinweis: "Das ist nur ein Ort. Worum geht es in beiden Sätzen?" }
+        - { text: Der Schnabel, hinweis: "In diesem Abschnitt geht es um etwas anderes." }
+- id: regenwurm
+  titel: Der Regenwurm
+  saetze:
+    - "Der *Regenwurm* hat *keine* *Lunge*, er *atmet* durch die *Haut*."
+    - "Deshalb darf er *nicht* *austrocknen*."
+    - "Er ~lebt~ im ~Boden~ und ~gräbt~ dort lange *Gänge*."
+    - "Durch die Gänge ~gelangen~ *Luft* und ~Wasser~ in die ~Erde~."
+    - "~Außerdem~ zieht er altes *Laub* hinunter und ~frisst~ es."
+    - "Aus seinem ~Kot~ wird ~guter~ *Dünger* für ~Pflanzen~."
+  grenzen:
+    - { nach: 2 }
+  abschnitte:
+    - titel: So atmet er
+      falsch:
+        - { text: Trockene Erde, hinweis: "Das ist nur eine Gefahr. Wovon handeln beide Sätze?" }
+        - { text: Das Graben, hinweis: "In diesen Sätzen gräbt der Wurm noch nicht." }
+    - titel: Was er für den Boden tut
+      falsch:
+        - { text: Sein Kot, hinweis: "Nennt das nur den letzten Satz oder alles?" }
+        - { text: Tiere im Garten, hinweis: "Kommt ein Feind vor?" }
+- id: schulgarten
+  titel: Unser Schulgarten
+  saetze:
+    - "Hinter der Turnhalle liegt unser Schulgarten."
+    - "Dort wachsen Möhren, Salat und Erdbeeren."
+    - "In einer Ecke blühen Sonnenblumen."
+    - "Jeden Montag gießt die Gartengruppe die Beete."
+    - "Sie zupft auch das Unkraut heraus."
+    - "Im Sommer verkaufen wir die Ernte beim Schulfest."
+    - "Vom Geld kaufen wir neue Samen."
+  grenzen:
+    - { nach: 3 }
+    - { nach: 5 }
+  abschnitte:
+    - titel: Unser Garten und was dort wächst
+      falsch:
+        - { text: "Sonnenblumen", hinweis: "Nennt das alles, was in den Sätzen wächst?" }
+        - { text: "Unsere Schule", hinweis: "Geht es um die ganze Schule?" }
+    - titel: Die Pflege der Beete
+      falsch:
+        - { text: "Das Unkraut", hinweis: "Ist das nur ein Teil der Arbeit?" }
+        - { text: "Was Kinder montags tun", hinweis: "Kinder tun montags vieles. Worum geht es hier?" }
+    - titel: Was mit der Ernte passiert
+      falsch:
+        - { text: "Neue Samen", hinweis: "Passt das auch zum ersten Satz des Abschnitts?" }
+        - { text: "Das Schulfest", hinweis: "Geht es um das ganze Fest?" }

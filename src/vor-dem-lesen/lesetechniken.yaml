@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Überfliegen, suchen oder genau lesen"
+description: "Die Lesetechnik richtet sich nach dem Leseziel."
+competencies: [lesetechniken]
+scope: |
+  Die Kinder lernen drei Lesetechniken: Überfliegen (ein Überblick), gezielt suchen (eine bestimmte Angabe) und
+  genau lesen (jedes Wort zählt). Welche passt, hängt vom Leseziel ab, nicht vom Text.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Alles oder nur das Nötige?"
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite wählst du, wie du liest.
+      - type: single-choice
+        id: lt-einstieg
+        text: "Am Bahnhof hängt ein langer Fahrplan. Du willst wissen, wann der Bus zur Schule fährt. Was tust du?"
+        options:
+          - text: "Den ganzen Fahrplan von oben bis unten genau lesen"
+            correct: false
+            info: "Du brauchst nur eine Angabe. Das dauert unnötig lang."
+          - text: "Mit den Augen nach Haltestelle und Uhrzeit suchen"
+            correct: true
+            info: "Du weißt, wonach du suchst, und springst direkt dorthin."
+          - text: "Die Überschriften ansehen, um einen Überblick zu bekommen"
+            correct: false
+            info: "Ein Überblick nennt dir noch keine Uhrzeit."
+          - text: "Zuerst die erste Spalte ganz auswendig lernen"
+            correct: false
+            info: "Du brauchst nur eine Zeile."
+        explanation: "Nicht jeder Text will ganz gelesen werden. Dein Ziel entscheidet."
+  - type: section
+    id: regel
+    title: "Drei Lesetechniken"
+    blocks:
+      - type: definition
+        term: Überfliegen
+        explanation: "Schnell über Überschriften und erste Sätze gehen, um zu wissen, worum es geht."
+      - type: definition
+        term: Gezielt suchen
+        explanation: "Die Augen wandern, bis sie die eine Angabe finden, etwa eine Zahl oder einen Namen."
+      - type: definition
+        term: Genau lesen
+        explanation: "Jeden Satz verstehen, weil jedes Wort zählen kann."
+      - type: example
+        title: "Beispiel: ein Spiel"
+        blocks:
+          - type: text
+            text: |
+              Ob das Spiel dir gefällt, erkennst du beim **Überfliegen**. Wie viele mitspielen, **suchst** du
+              **gezielt**. Die Regeln **liest** du **genau**.
+      - type: note
+        title: "Typischer Fehler"
+        blocks:
+          - type: text
+            text: |
+              Eine Anleitung nur zu überfliegen. Dann fehlt ein Schritt. Der zweite Fehler: alles genau zu
+              lesen, obwohl du nur eine Zahl suchst.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 2
+          neu: neu
+          hilft: Hilft dir,
+          diese: "technik"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Vor dem Lesen“: Leseziel, Vorwissen, Erwartung, Lesetechnik.
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: lt-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 2
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: technik
+          rejected:
+            - seed: 1
+              answer: nicht-technik
+      - type: vue-component
+        id: lt-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: technik
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                t5: genau
+                g3: suchen
+                t2: ueber
+                g4: genau
+                t6: genau
+                t3: suchen
+          rejected:
+            - seed: 1
+              answer:
+                t5: suchen
+                g3: suchen
+                t2: ueber
+                g4: genau
+                t6: genau
+                t3: suchen
+      - type: matching
+        id: lt-paare
+        text: "Was tust du bei welchem Ziel?"
+        pairs:
+          - left: "Ich will ein Thema für mein Referat finden."
+            right: "Kapitelüberschriften und erste Sätze ansehen"
+          - left: "Ich will wissen, was der Eintritt ins Museum kostet."
+            right: "Nach Zahlen und dem Zeichen € Ausschau halten"
+          - left: "Ich will ein Regal zusammenbauen."
+            right: "Satz für Satz lesen und jeden Schritt verstehen"
+          - left: "Ich will wissen, wie oft „Amsel“ im Text steht."
+            right: "Mit den Augen nur nach diesem einen Wort springen"
+        explanation: "Jedes Ziel verlangt eine andere Art zu lesen."
+      - type: single-choice
+        id: lt-nur
+        text: "Wann ist gezieltes Suchen die falsche Technik?"
+        options:
+          - text: "Du willst in einem Register die Seite zum Wort „Amsel“ finden."
+            correct: false
+            info: "Hier weißt du genau, wonach du suchst."
+          - text: "Du willst eine Geschichte verstehen und später nacherzählen."
+            correct: true
+            info: "Dafür musst du alles lesen: Du weißt vorher nicht, was wichtig wird."
+          - text: "Du willst wissen, in welchem Jahr das Stadtfest beginnt."
+            correct: false
+            info: "Eine Jahreszahl findet man beim Suchen."
+          - text: "Du willst die Telefonnummer der Bücherei finden."
+            correct: false
+            info: "Eine Nummer sticht beim Suchen ins Auge."
+        explanation: "Suchen geht nur, wenn du vorher weißt, was du suchst."
+      - type: text
+        text: |
+          Du kennst jetzt drei Techniken. Als Nächstes setzt du sie an einem Text ein.

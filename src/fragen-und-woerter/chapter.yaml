@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fragen stellen und Wörter klären
+summary: Du prüfst dein Verstehen mit Fragen und klärst unbekannte Wörter.
+pages: [das-brauchst-du, fragen-an-den-text, unbekannte-woerter]
+selfAssessment:
+  pages:
+    - exercises:
+        - /fragen-und-woerter/unbekannte-woerter/#uw-sortieren
+        - /fragen-und-woerter/unbekannte-woerter/#uw-sortieren
+    - exercises:
+        - /fragen-und-woerter/unbekannte-woerter/#uw-bausteine
+        - /fragen-und-woerter/fragen-an-den-text/#fr-wfrage
