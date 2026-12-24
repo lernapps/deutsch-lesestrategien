@@ -1,0 +1,48 @@
+- id: ziel-referat
+  auftrag: Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst.
+  werkzeug: leseziel
+  hinweis: Klärst du hier, was du wissen willst, oder was du schon weißt?
+- id: ziel-kochen
+  auftrag: Du willst nachher die Bananenpizza nachbacken. Du fragst dich, was du dafür aus dem Rezept holen musst.
+  werkzeug: leseziel
+  hinweis: Geht es darum, wofür du liest, oder darum, was im Text stehen könnte?
+- id: wissen-wale
+  auftrag: Du liest gleich über Wale und notierst, was du über sie schon gehört hast.
+  werkzeug: vorwissen
+  hinweis: Schaust du auf das, was du schon kennst, oder auf das, was du noch vermutest?
+- id: wissen-burg
+  auftrag: Vor dem Text über Burgen sammelst du mit deiner Nachbarin, was ihr über Ritter wisst.
+  werkzeug: vorwissen
+  hinweis: Sammelt ihr Bekanntes, oder ratet ihr, was kommt?
+- id: erwartung-bild
+  auftrag: Du siehst nur die Überschrift und das Bild eines Textes und vermutest, worum es gleich geht.
+  werkzeug: erwartung
+  hinweis: Vermutest du etwas über den Text, der noch kommt?
+- id: erwartung-titel
+  auftrag: Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten.
+  werkzeug: erwartung
+  hinweis: Fragst du nach dem, was du weißt, oder nach dem, was der Text bringen wird?
+- id: technik-museum
+  auftrag: Du willst in einer langen Seite nur wissen, wann das Museum öffnet.
+  werkzeug: technik
+  hinweis: Musst du alles genau lesen, um eine einzelne Angabe zu finden?
+- id: technik-ueberblick
+  auftrag: Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt.
+  werkzeug: technik
+  hinweis: Brauchst du jedes Wort, um das Thema zu erkennen?
+- id: marker-absatz
+  auftrag: In einem Absatz sollen die Wörter auffallen, die du dir merken willst.
+  werkzeug: marker
+  hinweis: Willst du einzelne Wörter hervorheben oder den Text in Teile zerlegen?
+- id: marker-wiederfinden
+  auftrag: Morgen willst du auf einen Blick sehen, wovon ein Absatz handelt, ohne ihn noch einmal ganz zu lesen.
+  werkzeug: marker
+  hinweis: Was hilft dir, die wichtigsten Wörter sofort wiederzufinden?
+- id: schere-lang
+  auftrag: Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt.
+  werkzeug: schere
+  hinweis: Willst du einzelne Wörter hervorheben oder Stellen finden, an denen sich das Thema ändert?
+- id: schere-teile
+  auftrag: Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile.
+  werkzeug: schere
+  hinweis: Was musst du tun, bevor du Teile benennen kannst?

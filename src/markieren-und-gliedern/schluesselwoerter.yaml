@@ -1,0 +1,160 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Schlüsselwörter markieren
+description: Die wenigen Wörter hervorheben, die den Sinn eines Absatzes tragen.
+competencies: [markieren-und-gliedern]
+scope: |
+  Die Kinder lernen, in einem kurzen Sachtext Schlüsselwörter zu markieren. Ein Schlüsselwort trägt den Sinn: Ohne es
+  versteht man nicht mehr, worum es geht (Streichprobe). Wörter wie „der“, „und“, „sehr“ und „dabei“ sind keine. Wer
+  fast alles markiert, hebt nichts mehr hervor. Nur die Wörter markieren, die eine Frage nach dem Inhalt beantworten
+  (Wer? Was? Wie? Wann? Wo?).
+blocks:
+  - type: section
+    id: einstieg
+    title: Welche Markierung hilft?
+    blocks:
+      - type: text
+        text: |
+          Ich kann in einem Text die Wörter markieren, die den Sinn tragen. Fettgedruckt ist, was jemand markiert hat.
+      - type: single-choice
+        id: sw-drei-markierungen
+        text: Welche Markierung hilft dir morgen am besten, wenn du nur noch die fetten Wörter liest?
+        options:
+          - text: "**Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz herum.**"
+            correct: false
+            info: Alles ist markiert. So fällt nichts mehr auf.
+          - text: "Die **Eule** jagt **nachts** und dreht dabei ihren **Kopf** fast ganz herum."
+            correct: true
+            info: "Die fetten Wörter sagen, wer handelt, wann und womit: genug, um dich zu erinnern."
+          - text: "Die Eule jagt nachts und dreht **dabei** ihren Kopf **fast** ganz herum."
+            correct: false
+            info: "„Dabei“ und „fast“ sagen allein nichts. Von der Eule erfährst du so nichts."
+          - text: "Die Eule jagt nachts und **dreht** dabei ihren Kopf fast ganz herum."
+            correct: false
+            info: Ein einzelnes Wort ist zu wenig. Wer dreht sich, und wann?
+        explanation: Gut markiert ist wenig und inhaltsreich. Die fetten Wörter allein sollen dich an den Sinn erinnern.
+  - type: section
+    id: regel
+    title: So findest du Schlüsselwörter
+    blocks:
+      - type: definition
+        term: Schlüsselwort
+        explanation: Ein Wort, das den Sinn eines Satzes trägt. Ohne dieses Wort verstehst du nicht mehr, worum es geht.
+      - type: text
+        text: |
+          Markiere nur wenige Wörter. Bei jedem Wort hilft die **Streichprobe**: Streiche es in Gedanken. Sagt der Satz
+          noch dasselbe? Dann ist es kein Schlüsselwort.
+      - type: example
+        title: Beispiel
+        blocks:
+          - type: text
+            text: |
+              „Im Frühling **baut** die **Amsel** ein **Nest** aus **Halmen**.“ Ohne „Nest“ weißt du nicht, was die Amsel
+              baut. „Im“, „die“ und „ein“ kannst du streichen: Der Sinn bleibt.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: Alles bunt anzustreichen. Wenn fast jedes Wort markiert ist, ist keines mehr wichtig.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 2
+          neu: neu
+        nojs: |
+          Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der
+          Marker (wenige Wörter hervorheben) und die Schere (Text in Abschnitte teilen).
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: sw-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 2
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: schere
+          rejected:
+            - seed: 1
+              answer: marker
+      - type: single-choice
+        id: sw-streichprobe
+        text: "Satz: „Der Biber fällt mit seinen scharfen Zähnen sogar dicke Bäume.“ Welches Wort kannst du streichen, ohne dass der Sinn sich ändert?"
+        options:
+          - text: Zähnen
+            correct: false
+            info: Ohne „Zähnen“ weißt du nicht mehr, womit der Biber die Bäume fällt.
+          - text: Bäume
+            correct: false
+            info: Ohne „Bäume“ weißt du nicht mehr, was er fällt.
+          - text: sogar
+            correct: true
+            info: "„Sogar“ zeigt nur Erstaunen. Der Biber fällt die Bäume auch ohne das Wort."
+          - text: fällt
+            correct: false
+            info: Ohne „fällt“ fehlt, was der Biber tut.
+        explanation: "Die Streichprobe: Was du weglassen kannst, ohne dass der Sinn fehlt, markierst du nicht."
+      - type: vue-component
+        id: sw-markieren
+        component: TextMarker
+        props:
+          texte: { data: markiertexte }
+          auswahl: igel,fledermaus,biene
+          modus: woerter
+          meldungen: &meldungen
+            unbeantwortet: Tippe zuerst die Wörter an, die den Sinn tragen.
+            zuviel: Du hast viele Wörter markiert. Ein Schlüsselwort trägt den Sinn. Prüfe jedes mit der Streichprobe.
+            fehlt: "Es fehlen noch wichtige Wörter ({n}). Schau besonders in Satz {satz}: Wer tut etwas, und was passiert?"
+            unnoetig: "„{wort}“ trägt hier nicht den Sinn. Sagt der Satz ohne dieses Wort noch dasselbe?"
+            anzahl: Setze genau {m} Schnitte.
+            grenze: "Der Schnitt nach Satz {satz} passt nicht. Worum geht es vor dem Strich, worum danach?"
+            titel: "Die Überschrift von Abschnitt {k} passt nicht. {hinweis}"
+          beschriftung: &beschriftung
+            woerter: Markiere die Schlüsselwörter.
+            gliedern: "Teile den Text mit {m} Schnitten in Sinnabschnitte und wähle zu jedem eine Überschrift."
+            alles: "Markiere die Schlüsselwörter, teile den Text mit {m} Schnitten und wähle die Überschriften."
+            schnitt: Nach Satz {satz} schneiden
+            abschnitt: Überschrift für Abschnitt {k}
+            loesungWoerter: "Schlüsselwörter:"
+            loesungSchnitte: "Schnitte nach den Sätzen:"
+            loesungTitel: "Überschriften:"
+        examples:
+          accepted:
+            - seed: 1
+              answer: { woerter: ["0:4", "0:11", "1:4", "1:7", "2:4", "3:3"], schnitte: [], titel: [] }
+          rejected:
+            - seed: 1
+              answer: { woerter: ["0:0"], schnitte: [], titel: [] }
+      - type: multiple-choice
+        id: sw-welche
+        text: "Satz: „Im Winter frieren viele Teiche zu, und die Fische bleiben unten im tiefen Wasser.“ Welche Wörter tragen den Sinn?"
+        options:
+          - text: Teiche
+            correct: true
+            info: Sie sagen, worum es geht.
+          - text: und
+            correct: false
+            info: "„Und“ verbindet nur zwei Sätze."
+          - text: Fische
+            correct: true
+            info: Sie sind die Tiere, um die es geht.
+          - text: viele
+            correct: false
+            info: Ohne „viele“ bleibt der Sinn gleich.
+          - text: Wasser
+            correct: true
+            info: Dort bleiben die Fische.
+        explanation: Frag bei jedem Wort, ob du ohne es noch wüsstest, worum es geht.
+      - type: text
+        text: Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du einen Text mit der Schere in Abschnitte.

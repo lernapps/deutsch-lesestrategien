@@ -1,0 +1,74 @@
+- { id: leseziel, fach: vor, name: Leseziel, zeichen: "◎", wozu: "zu klären, was du vom Text wissen willst", ab: 1 }
+- {
+    id: vorwissen,
+    fach: vor,
+    name: Vorwissen,
+    zeichen: "✳",
+    wozu: "zu sammeln, was du schon über das Thema weißt",
+    ab: 1,
+  }
+- {
+    id: erwartung,
+    fach: vor,
+    name: Erwartung,
+    zeichen: "➔",
+    wozu: "vor dem Lesen zu vermuten, was im Text stehen wird",
+    ab: 1,
+  }
+- {
+    id: technik,
+    fach: vor,
+    name: Lesetechnik,
+    zeichen: "⌕",
+    wozu: "zum Leseziel passend zu überfliegen, zu suchen oder genau zu lesen",
+    ab: 1,
+  }
+- {
+    id: marker,
+    fach: beim,
+    name: Marker,
+    zeichen: "▮",
+    wozu: "die wenigen Wörter hervorzuheben, die den Sinn tragen",
+    ab: 2,
+  }
+- {
+    id: schere,
+    fach: beim,
+    name: Schere,
+    zeichen: "✂",
+    wozu: "den Text in Abschnitte mit je einem Gedanken zu teilen",
+    ab: 2,
+  }
+- {
+    id: fragezeichen,
+    fach: beim,
+    name: Fragezeichen,
+    zeichen: "?",
+    wozu: "Fragen an den Text zu stellen und zu prüfen, ob du ihn verstehst",
+    ab: 3,
+  }
+- {
+    id: woerterbuch,
+    fach: beim,
+    name: Wörterbuch,
+    zeichen: "▤",
+    wozu: "die Bedeutung eines unbekannten Wortes herauszufinden",
+    ab: 3,
+  }
+- {
+    id: kernaussage,
+    fach: nach,
+    name: Kernaussage,
+    zeichen: "★",
+    wozu: "das Wichtigste eines Textes in eigenen Worten zu sagen",
+    ab: 4,
+  }
+- { id: bauplan, fach: eigene, name: Bauplan, zeichen: "▦", wozu: "zu finden, wo in einem Sachtext was steht", ab: 5 }
+- {
+    id: diagramm,
+    fach: eigene,
+    name: Diagramm-Leser,
+    zeichen: "▥",
+    wozu: "Zahlen aus Tabellen und Diagrammen abzulesen",
+    ab: 6,
+  }
