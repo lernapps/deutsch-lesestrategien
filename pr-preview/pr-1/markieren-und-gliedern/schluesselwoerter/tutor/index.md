@@ -45,27 +45,33 @@ Die wenigen Wörter hervorheben, die den Sinn eines Absatzes tragen.
 
 ### Welche Markierung hilft?
 
-Ich kann in einem Text die Wörter markieren, die den Sinn tragen. Probiere es vorab: Jemand hat in diesem Satz
-Wörter markiert. „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz herum.“
+Auf dieser Seite lernst du, in einem Text die wichtigsten Wörter zu markieren. Probiere es vorab: Jemand hat in
+diesem Satz Wörter markiert. „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz herum.“
 
 - Aufgabe `sw-drei-markierungen` (unten)
 
 ### So findest du Schlüsselwörter
 
-- **Schlüsselwort**: Ein Wort, das zum Wichtigsten eines Satzes gehört. Ohne dieses Wort fehlt dir etwas Wichtiges.
+- **Schlüsselwort**: Ein Wort, das du brauchst, um später noch zu wissen, worum es in dem Satz ging.
 
-Markiere nur wenige Wörter. Bei jedem Wort hilft die **Streichprobe**: Streiche es in Gedanken. Weißt du ohne
-das Wort noch, was das Wichtige ist? Dann ist es kein Schlüsselwort. Ein „nicht“ oder „kein“ markierst du immer
-mit, denn es dreht den Sinn um.
+Ein Schlüsselwort beantwortet meist eine dieser Fragen: **Wer oder was? Was passiert?** Wörter zu **wann** oder
+**wo** markierst du dazu, wenn du sie dir merken willst. Markiere nur wenige Wörter. Bei jedem hilft die
+**Streichprobe**: Streiche es in Gedanken. Fehlt dann etwas, das du dir merken willst? Wenn nein, ist es kein
+Schlüsselwort. Ein „nicht“ oder „kein“ markierst du immer mit, denn es dreht den Sinn um.
 
 **Beispiel: Beispiel**
 
-„Im Frühling **baut** die **Amsel** ein **Nest** aus **Halmen**.“ Ohne „Nest“ weißt du nicht, was die Amsel
-baut. „Im“, „die“ und „ein“ kannst du streichen: Der Sinn bleibt.
+„Im Frühling **baut** die **Amsel** ein **Nest** aus Halmen.“ Wer? die Amsel. Was passiert? Sie baut ein
+Nest. Die drei Wörter reichen. Willst du auch wissen, woraus, markierst du „Halmen“ dazu. „Im“, „die“ und
+„ein“ kannst du streichen: Der Sinn bleibt.
 
 **Merke: Typischer Fehler**
 
 Alles bunt anzustreichen. Wenn fast jedes Wort markiert ist, ist keines mehr wichtig.
+
+Das Werkzeug dazu heißt **Marker**. Er liegt im Lese-Werkzeugkasten: Hier siehst du, was du bisher darin hast.
+„neu“ kommt auf dieser Seite dazu. Die **Schere** nutzt du auf der nächsten Seite. Das Fach „Nach dem Lesen“
+füllt sich später.
 
 Interaktiv: Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der Marker (wenige Wörter hervorheben) und die Schere (Text in Abschnitte teilen).
 
@@ -108,15 +114,15 @@ Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du e
   - Nr. 1: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
   - Nr. 2: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
   - Nr. 3: Welches Werkzeug hilft dir hier? Morgen willst du auf einen Blick sehen, wovon ein Absatz handelt, ohne ihn noch einmal ganz zu lesen. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
-  - Nr. 4: Welches Werkzeug hilft dir hier? Du liest gleich über Wale und notierst, was du über sie schon gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
+  - Nr. 4: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
   - Nr. 5: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
   - Nr. 6: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
   - Nr. 7: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
   - Nr. 8: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
   - Nr. 9: Welches Werkzeug hilft dir hier? Du willst nachher die Bananenpizza nachbacken. Du fragst dich, was du dafür aus dem Rezept holen musst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
-  - Nr. 10: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und vermutest, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
+  - Nr. 10: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
   - Nr. 11: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
-  - Nr. 12: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen sammelst du mit deiner Nachbarin, was ihr über Ritter wisst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
+  - Nr. 12: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
 
 ### Aufgabe sw-keine
 
@@ -170,6 +176,6 @@ Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du e
   - F3: Die Überschrift nennt nur eine Einzelheit.
 - Link zu Nummer n: `../?sw-markieren=n&via=tutor#sw-markieren`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Markiere die Schlüsselwörter. **Der Igel im Winter** 1. Im Herbst frisst der Igel sehr viel und bildet eine dicke Fettschicht. 2. Dann baut er aus Laub ein dichtes Nest. 3. Dort hält er monatelang Winterschlaf. 4. Dabei sinkt seine Körpertemperatur stark, und sein Herz schlägt ganz langsam. → Lösung: Schlüsselwörter: Igel, Fettschicht, Laub, Nest, Winterschlaf, sinkt, Körpertemperatur
-  - Nr. 2: Markiere die Schlüsselwörter. **Jäger in der Nacht** 1. Fledermäuse sind nachtaktiv: Am Tag schlafen sie kopfüber in einem Versteck. 2. Nachts jagen die Arten bei uns vor allem Insekten. 3. Dabei stoßen sie sehr hohe Rufe aus, die Menschen nicht hören. 4. Aus dem Echo erkennen sie, wo ein Hindernis oder eine Beute ist. → Lösung: Schlüsselwörter: Fledermäuse, nachtaktiv, Insekten, Rufe, nicht, hören, Echo
+  - Nr. 1: Markiere die Schlüsselwörter. **Der Igel im Winter** 1. Im Herbst frisst der Igel sehr viel und bildet eine dicke Fettschicht. 2. Dann baut er aus Laub ein dichtes Nest. 3. Dort hält er monatelang Winterschlaf. 4. Dabei sinkt seine Körpertemperatur stark, und sein Herz schlägt ganz langsam. → Lösung: Schlüsselwörter: Igel, Fettschicht, Nest, Winterschlaf, sinkt, Körpertemperatur
+  - Nr. 2: Markiere die Schlüsselwörter. **Jäger in der Nacht** 1. Fledermäuse sind nachtaktiv: Am Tag schlafen sie kopfüber in einem Versteck. 2. Nachts jagen sie bei uns vor allem Insekten. 3. Dabei stoßen sie sehr hohe Rufe aus, die Menschen nicht hören. 4. Aus dem Echo erkennen sie, wo ein Hindernis oder eine Beute ist. → Lösung: Schlüsselwörter: Fledermäuse, nachtaktiv, Insekten, Rufe, nicht, hören, Echo
   - Nr. 3: Markiere die Schlüsselwörter. **Der Tanz der Bienen** 1. Honigbienen zeigen einander mit einem Tanz, wo es gutes Futter gibt. 2. Die Tänzerin wackelt dabei heftig mit dem Hinterleib. 3. Die Richtung, in die sie beim Wackeln läuft, verrät den anderen den Weg zum Futter. 4. Je länger das Wackeln dauert, desto weiter ist der Weg. → Lösung: Schlüsselwörter: Honigbienen, Tanz, Futter, Richtung, Wackeln, weiter
