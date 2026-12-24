@@ -98,11 +98,10 @@ blocks:
           themen: { data: diagramm-themen }
           art: tabelle
           fragen: wert,groesster,kleinster,unterschied
-          kategorie: Gruppe
           texte:
             wert: "Wie viele {zaehlt} sind es bei „{a}“?"
-            groesster: Welche Gruppe hat am meisten?
-            kleinster: Welche Gruppe hat am wenigsten?
+            groesster: Wo ist die Zahl am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
             unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
             anteil: "Welcher Satz passt zum Stück „{a}“?"
             aussage: "Stimmt das? {a}"
@@ -115,9 +114,9 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen der Gruppe genau, dann geh bis zum Ende ihrer Zahl."
+            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
-            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
             aussageFalsch:
@@ -137,11 +136,10 @@ blocks:
           themen: { data: diagramm-themen }
           art: tabelle
           fragen: aussage,unterschied,aussage
-          kategorie: Gruppe
           texte:
             wert: "Wie viele {zaehlt} sind es bei „{a}“?"
-            groesster: Welche Gruppe hat am meisten?
-            kleinster: Welche Gruppe hat am wenigsten?
+            groesster: Wo ist die Zahl am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
             unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
             anteil: "Welcher Satz passt zum Stück „{a}“?"
             aussage: "Stimmt das? {a}"
@@ -154,9 +152,9 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen der Gruppe genau, dann geh bis zum Ende ihrer Zahl."
+            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
-            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
             aussageFalsch:

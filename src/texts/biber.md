@@ -12,6 +12,5 @@ Fell. Seine großen Nagezähne sind orange und wachsen immer weiter.
 Er frisst nur Pflanzen. Im Winter nagt er vor allem die Rinde von
 Bäumen.
 
-Er wohnt in einer Burg aus Ästen und Schlamm. Der Eingang liegt unter
-Wasser. Mit Dämmen staut er das Wasser, damit der Eingang unter Wasser
-bleibt.
+Oft wohnt er in einer Burg aus Ästen und Schlamm. Der Eingang liegt
+unter Wasser. Ist das Wasser zu flach, staut er es mit Dämmen.

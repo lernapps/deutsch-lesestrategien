@@ -29,6 +29,10 @@ sources:
     url: https://www.greenpeace.org/luxembourg/de/aktualitaet/18592/10-unglaubliche-fakten-ueber-kraken/
   - title: Max-Planck-Gesellschaft, Farbwellen beim Tintenfisch
     url: https://www.mpg.de/8330866/farbwellen-tintenfisch
+  - title: NABU, Biber
+    url: https://www.nabu.de/tiere-und-pflanzen/artenschutz/biber.html
+  - title: Planet Wissen, Eichhörnchen
+    url: https://www.planet-wissen.de/natur/tierwelt/tiere_im_wald/pwieeichhoernchen100.html
   - title: DWDS, Digitales Wörterbuch der deutschen Sprache
     url: https://www.dwds.de/
 scope:

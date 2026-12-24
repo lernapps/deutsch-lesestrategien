@@ -15,21 +15,22 @@ blocks:
           Lies: „Der Regenwurm gräbt Gänge durch den Boden.“
       - type: single-choice
         id: ew-einstieg
-        text: "Welcher Satz sagt dasselbe mit anderen Worten?"
+        text: "Im Satz steht: „Im Herbst verstecken Eichhörnchen viele Nüsse.“ Welcher Satz sagt dasselbe mit anderen
+          Worten, ohne etwas zu ändern?"
         options:
-          - text: "Der Regenwurm gräbt Gänge durch den Boden."
+          - text: "Im Herbst verstecken Eichhörnchen viele Nüsse."
             correct: false
             info: "Das ist abgeschrieben."
-          - text: "Regenwürmer bohren sich Wege durch die Erde."
+          - text: "Eichhörnchen legen sich vor dem Winter Nussverstecke an."
             correct: true
             info: "Neue Wörter, gleicher Sinn."
-          - text: "Regenwürmer graben nie im Boden."
+          - text: "Eichhörnchen verstecken im Herbst alle Nüsse."
             correct: false
-            info: "Das verfälscht den Sinn."
-          - text: "Gänge im Boden sind gefährlich."
+            info: "„Alle“ ist mehr als „viele“."
+          - text: "Eichhörnchen fressen im Herbst viele Nüsse auf."
             correct: false
-            info: "Davon steht nichts im Satz."
-        explanation: "Eigene Worte heißen: neu gesagt, aber wahr."
+            info: "Verstecken ist etwas anderes als auffressen."
+        explanation: "Eigene Worte heißen: neu gesagt, aber nichts verändert."
   - type: section
     id: regel
     title: "Zudecken und erzählen"
@@ -41,6 +42,14 @@ blocks:
             text: |
               1. Lies den Text. 2. Decke ihn zu. 3. Sage laut, was drinstand. 4. Schau nach: Stimmt es, ist es
               kurz und hast du eigene Worte benutzt?
+      - type: example
+        title: "Beispiel und Gegenbeispiel"
+        blocks:
+          - type: text
+            text: |
+              Text: „Regenwürmer graben Gänge, durch die Luft in den Boden kommt.“ Eigene Worte: „Durch die
+              Wurmgänge wird die Erde belüftet.“ Gegenbeispiel: „Regenwürmer graben Gänge, durch die Luft
+              kommt.“ Das ist fast abgeschrieben.
       - type: note
         title: "Typischer Fehler"
         blocks:

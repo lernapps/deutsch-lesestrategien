@@ -3,7 +3,7 @@
   werkzeug: leseziel
   hinweis: Klärst du hier, was du wissen willst, oder was du schon weißt?
 - id: ziel-kochen
-  auftrag: Du willst nachher die Bananenpizza nachbacken. Du fragst dich, was du dafür aus dem Rezept holen musst.
+  auftrag: "Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind?"
   werkzeug: leseziel
   hinweis: Geht es darum, wofür du liest, oder darum, was im Text stehen könnte?
 - id: wissen-wale
@@ -35,7 +35,7 @@
   werkzeug: marker
   hinweis: Willst du einzelne Wörter hervorheben oder den Text in Teile zerlegen?
 - id: marker-wiederfinden
-  auftrag: Morgen willst du auf einen Blick sehen, wovon ein Absatz handelt, ohne ihn noch einmal ganz zu lesen.
+  auftrag: Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst.
   werkzeug: marker
   hinweis: Was hilft dir, die wichtigsten Wörter sofort wiederzufinden?
 - id: schere-lang
@@ -71,7 +71,7 @@
   werkzeug: kernaussage
   hinweis: Suchst du eine Zahl, oder fasst du das Ganze zusammen?
 - id: bauplan-suchen
-  auftrag: In einem Sachbuch suchst du, unter welcher Überschrift etwas über die Nahrung steht.
+  auftrag: Eine Sachbuchseite hat viele Teile. Du willst verstehen, wie sie aufgebaut ist.
   werkzeug: bauplan
   hinweis: Welche Teile eines Sachtextes zeigen dir, wo etwas steht?
 - id: bauplan-bild

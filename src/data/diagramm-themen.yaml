@@ -1,5 +1,6 @@
 # Alle Zahlen sind ausgedacht und auf der Seite so gekennzeichnet.
 - id: gemuese
+  spalte: Gemüse
   titel: Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)
   zaehlt: Zwerge
   kategorien: [Kohlrabi, Erbsen, Rote Bete, Möhren]
@@ -7,6 +8,7 @@
     - "Kohlrabi ist gesünder als die anderen Gemüse."
     - "Die Zwerge essen ihr Lieblingsgemüse jeden Tag."
 - id: buecher
+  spalte: Buchsorte
   titel: Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)
   zaehlt: Bücher
   kategorien: [Krimis, Sachbücher, Comics, Märchen]
@@ -14,6 +16,7 @@
     - "Die meisten Kinder lesen am liebsten Comics."
     - "Die Sachbücher sind länger als die Krimis."
 - id: haustiere
+  spalte: Haustier
   titel: Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)
   zaehlt: Tiere
   kategorien: [Hunde, Katzen, Fische, Hamster]
@@ -21,6 +24,7 @@
     - "Katzen sind beliebter als Hunde, weil sie ruhiger sind."
     - "Die Kinder kümmern sich gut um ihre Tiere."
 - id: ausflug
+  spalte: Ziel
   titel: Stimmen für das Ausflugsziel der Waldschule (ausgedacht)
   zaehlt: Stimmen
   kategorien: [Zoo, Museum, Burg, See]
@@ -28,6 +32,7 @@
     - "Am See kostet der Eintritt weniger als im Zoo."
     - "Die Kinder waren schon einmal im Museum."
 - id: saft
+  spalte: Getränk
   titel: Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)
   zaehlt: Becher
   kategorien: [Apfelsaft, Orangensaft, Kirschsaft, Wasser]

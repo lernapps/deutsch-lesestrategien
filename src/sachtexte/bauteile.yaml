@@ -14,6 +14,25 @@ blocks:
         text: |
           Stell dir eine Buchseite über Igel vor: oben groß „Der Igel“, darunter kleinere Titel, ein Foto und
           ein farbiger Kasten.
+      - type: note
+        title: Der Igel
+        blocks:
+          - type: text
+            text: |
+              **Nahrung**
+
+              Igel fressen vor allem Käfer, Würmer und andere kleine Tiere.
+
+              **Zu Hause**
+
+              Am Tag schläft der Igel in einem Nest aus Laub.
+
+              *Ein Igel sucht im Gras nach Käfern.*
+      - type: note
+        title: Wusstest du?
+        blocks:
+          - type: text
+            text: Igel können schwimmen.
       - type: single-choice
         id: bt-einstieg
         text: "Du suchst, was Igel fressen. Wo schaust du zuerst?"
@@ -37,7 +56,8 @@ blocks:
     blocks:
       - type: definition
         term: Bauteile
-        explanation: "Die Teile eines Sachtextes, die sein Aufbau ausmachen."
+        explanation: "Die Teile eines Sachtextes, aus denen er zusammengesetzt ist, zum Beispiel Überschrift, Absatz und
+          Kasten."
       - type: example
         title: "Beispiel"
         blocks:
@@ -132,21 +152,21 @@ blocks:
         explanation: "Jedes Bauteil hat eine Aufgabe."
       - type: single-choice
         id: bt-bild
-        text: "Unter einem Foto steht „Junge Amsel im Nest“. Was ist das?"
+        text: "Auf der Seite oben: Wo steht, ob Igel schwimmen können?"
         options:
-          - text: "eine Zwischenüberschrift"
+          - text: "unter der Zwischenüberschrift „Nahrung“"
             correct: false
-            info: "Die steht vor einem Abschnitt, nicht unter dem Bild."
-          - text: "eine Bildunterschrift"
+            info: "Dort geht es nur ums Fressen."
+          - text: "im Kasten „Wusstest du?“"
             correct: true
-            info: "Sie erklärt das Bild darüber."
-          - text: "der Anfang des Haupttextes"
+            info: "Der Kasten bietet Zusatzwissen."
+          - text: "unter der Zwischenüberschrift „Zu Hause“"
             correct: false
-            info: "Sie gehört zum Bild."
-          - text: "ein Kasten mit Zusatzwissen"
+            info: "Dort geht es um das Nest."
+          - text: "in der Bildunterschrift"
             correct: false
-            info: "Ein Kasten ist ein abgesetztes Feld mit mehr Text."
-        explanation: "Die Bildunterschrift gehört zum Bild."
+            info: "Sie sagt, was auf dem Bild zu sehen ist."
+        explanation: "Zwischenüberschriften, Bildunterschrift und Kasten haben jeweils ihre Aufgabe."
       - type: text
         text: |
           Du kennst die Bauteile. Als Nächstes findest du damit Informationen.

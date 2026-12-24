@@ -111,13 +111,13 @@
     - {
         id: f3,
         fach: mehrere,
-        text: "Womit ist der Biber für das Leben am Wasser ausgestattet?",
+        text: "Was erfährst du über den Körper des Bibers?",
         hinweis: "Sammelst du die Antwort aus mehreren Sätzen?",
       }
     - {
         id: f4,
         fach: mehrere,
-        text: "Warum braucht der Biber Dämme und wie baut er sie?",
+        text: "Was frisst der Biber, und was davon besonders im Winter?",
         hinweis: "Reicht ein Satz, oder brauchst du zwei?",
       }
     - { id: f5, fach: nicht, text: "Wie alt wird ein Biber?", hinweis: "Suche im Text nach einer Zahl zum Alter." }
@@ -157,14 +157,14 @@
     - {
         id: d2,
         fach: buch,
-        text: "Das Tier ist ein Mauersegler.",
-        hinweis: "Sagt dir der Satz, was für ein Tier das ist?",
+        text: "Das Tier ist ein Lurch.",
+        hinweis: "Verraten dir Satz oder Wortteile, was für ein Tier das ist?",
       }
     - id: g6
       fach: buch
-      text: "Löwenzahn"
+      text: "Zaunkönig"
       hinweis: "Führen die Teile des Wortes hier wirklich zum Ziel?"
-      grenzfall: "Aus „Löwe“ und „Zahn“ wird keine Pflanze. Hier täuschen die Wortbausteine. Schlag nach."
+      grenzfall: "Ein „Zaunkönig“ ist kein König, sondern ein kleiner Vogel. Hier täuschen die Wortbausteine. Schlag nach."
 - id: kern
   auftrag: |
     Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie

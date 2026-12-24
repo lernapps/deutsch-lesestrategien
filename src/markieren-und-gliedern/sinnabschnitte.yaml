@@ -119,15 +119,15 @@ blocks:
             unbeantwortet: Tippe zuerst an, was gefragt ist.
             zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
             verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern."
-            fehlt: "Es fehlen noch wichtige Wörter ({n}). Schau besonders in Satz {satz}."
+            fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}."
             unnoetig: "„{wort}“ trägt hier nicht den Sinn. Sagt der Satz ohne dieses Wort noch dasselbe?"
-            anzahl: Setze genau {m} Schnitte.
+            anzahl: "Prüfe die Zahl der Schnitte. Gesucht: {m}."
             grenze: "Der Schnitt nach Satz {satz} passt nicht. Worum geht es vor dem Strich, worum danach?"
             titel: "Die Überschrift von Abschnitt {k} passt nicht. {hinweis}"
           beschriftung:
             woerter: Markiere die Schlüsselwörter.
-            gliedern: "Teile den Text mit {m} Schnitten in Sinnabschnitte und wähle zu jedem eine Überschrift."
-            alles: "Markiere die Schlüsselwörter, teile den Text mit {m} Schnitten und wähle die Überschriften."
+            gliedern: "Teile den Text in Sinnabschnitte (Zahl der Schnitte: {m}) und wähle zu jedem eine Überschrift."
+            alles: "Markiere die Schlüsselwörter, teile den Text (Zahl der Schnitte: {m}) und wähle die Überschriften."
             schnitt: Nach Satz {satz} schneiden
             abschnitt: Überschrift für Abschnitt {k}
             loesungWoerter: "Schlüsselwörter:"
@@ -176,13 +176,13 @@ blocks:
         explanation: "Ein Thema kann mehrere Gedanken enthalten."
       - type: ordering
         id: sa-reihe
-        text: "Ein Text über einen Garten hat vier Abschnitte. Er beginnt im Frühling und endet im Winter. Ordne die Überschriften."
+        text: "Vier Absätze eines Textes über eine Klassenfahrt beginnen so. Ordne sie."
         items:
-          - "Säen im Frühling"
-          - "Gießen im Sommer"
-          - "Ernten im Herbst"
-          - "Ruhe im Winter"
-        explanation: "Überschriften zeigen auch den Gang des Textes."
+          - "„Schon Wochen vorher packten wir Listen und überlegten, was mitmuss.“"
+          - "„Endlich am Morgen: Der Bus stand vor der Schule.“"
+          - "„Am dritten Tag stiegen wir auf den Berg.“"
+          - "„Wieder zu Hause, erzählten wir, was uns am besten gefallen hatte.“"
+        explanation: "Wörter wie „vorher“, „am Morgen“ und „wieder zu Hause“ zeigen den Gang des Textes."
       - type: text
         text: |
           Du kannst jetzt gliedern. Als Nächstes setzt du Marker und Schere zusammen ein.

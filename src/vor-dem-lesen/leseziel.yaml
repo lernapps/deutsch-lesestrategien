@@ -17,20 +17,20 @@ blocks:
           Überschrift „Wie Kraken ihre Farbe wechseln“.
       - type: single-choice
         id: lz-einstieg
-        text: "Was bringt dir vor dem Lesen am meisten?"
+        text: "Du willst nachher ein Plakat über Kraken machen. Was bringt dir vor dem Lesen am meisten?"
         options:
-          - text: "Sich fragen, wozu man den Text lesen will"
+          - text: "Mir überlegen, was auf das Plakat soll"
             correct: true
-            info: "Ein Ziel hilft dir zu merken, was im Text wichtig ist."
-          - text: "Sofort beim ersten Wort anfangen und weitersehen"
+            info: "So weißt du, worauf du beim Lesen achten musst."
+          - text: "Mir überlegen, was ich über Kraken schon weiß"
             correct: false
-            info: "So merkst du erst spät, ob der Text dir hilft."
-          - text: "Alle langen Wörter im Text zuerst nachschlagen"
-            correct: false
-            info: "Du weißt noch gar nicht, welche Wörter du brauchst."
-          - text: "Die Zeilen zählen, um zu wissen, wie lang er ist"
+            info: "Das ist nützlich, sagt dir aber noch nicht, was du für das Plakat brauchst."
+          - text: "Mir überlegen, wie lang der Text wohl ist"
             correct: false
             info: "Die Länge sagt nichts darüber, was du suchst."
+          - text: "Mir überlegen, wie der Text ausgehen könnte"
+            correct: false
+            info: "Eine Vermutung hilft, ersetzt aber dein Ziel nicht."
         explanation: "Wer vorher weiß, wozu er liest, merkt sich das Passende."
   - type: section
     id: regel

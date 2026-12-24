@@ -48,7 +48,7 @@ blocks:
     blocks:
       - type: definition
         term: W-Frage
-        explanation: "Eine Frage, die mit Wer, Was, Wann, Wo, Warum oder Wie beginnt."
+        explanation: "Eine Frage, die mit Wer, Was, Wann, Wo, Warum, Wie, Womit oder Woraus beginnt."
       - type: example
         title: "Beispiel"
         blocks:
@@ -143,13 +143,13 @@ blocks:
               category: Antwort
               share: 0.4
               passages:
-                - "Mit Dämmen"
+                - mit Dämmen
         examples:
           accepted:
             - seed: 1
               answer:
-                - from: 44
-                  to: 48
+                - from: 45
+                  to: 49
           rejected:
             - seed: 1
               answer:

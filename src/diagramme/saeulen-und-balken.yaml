@@ -15,21 +15,22 @@ blocks:
           Ein Diagramm zeigt Zahlen als Zeichnung. Eine **Säule** steht, ein **Balken** liegt.
       - type: single-choice
         id: sb-einstieg
-        text: "Zwei Säulen: Die erste reicht bis 6, die zweite bis 12. Was stimmt?"
+        text: "Tom sieht: Die Säule „Katze“ reicht bis 12, die Säule „Hund“ bis 6. Er sagt: „Doppelt so viele Kinder
+          mögen Katzen wie Hunde, also sind Katzen beliebter als alle anderen Tiere.“ Was stimmt?"
         options:
-          - text: "Die zweite steht für doppelt so viel."
+          - text: "Beides stimmt, die Zahlen zeigen es."
+            correct: false
+            info: "Andere Tiere kommen in den beiden Säulen nicht vor."
+          - text: "Nur der erste Teil stimmt."
             correct: true
-            info: "12 ist zweimal 6."
-          - text: "Die erste steht für mehr als die zweite."
+            info: "12 ist doppelt so viel wie 6. Über andere Tiere sagen diese Säulen nichts."
+          - text: "Nur der zweite Teil stimmt."
             correct: false
-            info: "Die kürzere Säule hat die kleinere Zahl."
-          - text: "Beide stehen für gleich viel."
+            info: "12 ist tatsächlich doppelt so viel wie 6."
+          - text: "Beides ist falsch."
             correct: false
-            info: "Sie reichen verschieden hoch."
-          - text: "Man kann nichts vergleichen."
-            correct: false
-            info: "Die Höhe zeigt die Zahl."
-        explanation: "Die Höhe einer Säule steht für die Zahl."
+            info: "Den ersten Teil kannst du an den Zahlen prüfen."
+        explanation: "Prüfe jede Behauptung an dem, was das Diagramm zeigt."
   - type: section
     id: regel
     title: "Achse und Höhe"
@@ -91,11 +92,10 @@ blocks:
           themen: { data: diagramm-themen }
           art: saeulen
           fragen: wert,groesster,unterschied,aussage
-          kategorie: Gruppe
           texte:
             wert: "Wie viele {zaehlt} sind es bei „{a}“?"
-            groesster: Welche Gruppe hat am meisten?
-            kleinster: Welche Gruppe hat am wenigsten?
+            groesster: Wo ist die Zahl am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
             unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
             anteil: "Welcher Satz passt zum Stück „{a}“?"
             aussage: "Stimmt das? {a}"
@@ -108,9 +108,9 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen der Gruppe genau, dann geh bis zum Ende ihrer Zahl."
+            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
-            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
             aussageFalsch:
@@ -130,11 +130,10 @@ blocks:
           themen: { data: diagramm-themen }
           art: balken
           fragen: kleinster,wert,unterschied
-          kategorie: Gruppe
           texte:
             wert: "Wie viele {zaehlt} sind es bei „{a}“?"
-            groesster: Welche Gruppe hat am meisten?
-            kleinster: Welche Gruppe hat am wenigsten?
+            groesster: Wo ist die Zahl am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
             unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
             anteil: "Welcher Satz passt zum Stück „{a}“?"
             aussage: "Stimmt das? {a}"
@@ -147,9 +146,9 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen der Gruppe genau, dann geh bis zum Ende ihrer Zahl."
+            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
-            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
             aussageFalsch:
@@ -164,21 +163,22 @@ blocks:
               answer: Zoo
       - type: single-choice
         id: sb-zweck
-        text: "Wofür eignet sich ein Säulendiagramm besonders?"
+        text: "Du willst zeigen, wie viel Prozent der Klasse welches Haustier haben und dass alles zusammen die ganze
+          Klasse ergibt. Was passt am besten?"
         options:
-          - text: "um Gruppen auf einen Blick zu vergleichen"
+          - text: "ein Kreisdiagramm"
             correct: true
-            info: "Die Höhen nebeneinander zeigen, wo mehr ist."
-          - text: "um zu erklären, aus welchem Grund etwas passiert"
+            info: "Der Kreis zeigt Anteile an einem Ganzen."
+          - text: "eine Zeichnung eines Hundes"
             correct: false
-            info: "Gründe stehen nicht in den Höhen."
-          - text: "um eine Geschichte zu erzählen"
+            info: "Ein Bild nennt keine Zahlen."
+          - text: "ein Text ohne Zahlen"
             correct: false
-            info: "Zahlen erzählen keine Handlung."
-          - text: "um jedes Wort eines Textes zu zeigen"
+            info: "Anteile brauchen Zahlen oder eine Zeichnung der Anteile."
+          - text: "eine Liste der Namen"
             correct: false
-            info: "Ein Diagramm zeigt Zahlen."
-        explanation: "Vergleichen ist die Stärke von Säulen."
+            info: "Die Namen zeigen keine Anteile."
+        explanation: "Jede Darstellung hat ihre Stärke: Säulen vergleichen, Kreise zeigen Anteile."
       - type: text
         text: |
           Du liest Säulen und Balken. Als Nächstes kommt der Kreis.

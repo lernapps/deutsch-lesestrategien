@@ -51,7 +51,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Im Frühling **baut** die **Amsel** ein **Nest** aus Halmen.“ Wer? die Amsel. Was passiert? Sie baut ein
+              „Im Frühling **baut** die **Amsel** ein **Nest** aus Halmen.“ Wer? Die Amsel. Was passiert? Sie baut ein
               Nest. Die drei Wörter reichen. Willst du auch wissen, woraus, markierst du „Halmen“ dazu. „Im“, „die“ und
               „ein“ kannst du streichen: Der Sinn bleibt.
       - type: note
@@ -167,15 +167,15 @@ blocks:
             unbeantwortet: Tippe zuerst die Wörter an, die den Sinn tragen.
             zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
             verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern: Stimmt er dann noch?"
-            fehlt: "Es fehlen noch wichtige Wörter ({n}). Schau besonders in Satz {satz}: Lies ihn nur mit deinen Wörtern. Weißt du dann, wer oder was gemeint ist und was passiert?"
+            fehlt: "Mindestens ein wichtiges Wort fehlt (fehlend: {n}). Schau besonders in Satz {satz}: Lies ihn nur mit deinen Wörtern. Weißt du dann, wer oder was gemeint ist und was passiert?"
             unnoetig: "„{wort}“ trägt hier nicht den Sinn. Sagt der Satz ohne dieses Wort noch dasselbe?"
-            anzahl: Setze genau {m} Schnitte.
+            anzahl: "Prüfe die Zahl der Schnitte. Gesucht: {m}."
             grenze: "Der Schnitt nach Satz {satz} passt nicht. Worum geht es vor dem Strich, worum danach?"
             titel: "Die Überschrift von Abschnitt {k} passt nicht. {hinweis}"
           beschriftung: &beschriftung
             woerter: Markiere die Schlüsselwörter.
-            gliedern: "Teile den Text mit {m} Schnitten in Sinnabschnitte und wähle zu jedem eine Überschrift."
-            alles: "Markiere die Schlüsselwörter, teile den Text mit {m} Schnitten und wähle die Überschriften."
+            gliedern: "Teile den Text in Sinnabschnitte (Zahl der Schnitte: {m}) und wähle zu jedem eine Überschrift."
+            alles: "Markiere die Schlüsselwörter, teile den Text (Zahl der Schnitte: {m}) und wähle die Überschriften."
             schnitt: Nach Satz {satz} schneiden
             abschnitt: Überschrift für Abschnitt {k}
             loesungWoerter: "Schlüsselwörter:"

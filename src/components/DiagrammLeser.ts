@@ -7,6 +7,7 @@ export interface Thema {
   /** @verbatim */
   id: string;
   titel: string;
+  spalte: string;
   zaehlt: string;
   kategorien: string[];
   nichts: string[];
@@ -14,6 +15,7 @@ export interface Thema {
 
 export interface Daten {
   titel: string;
+  spalte: string;
   zaehlt: string;
   kategorien: string[];
   werte: number[];
@@ -90,6 +92,7 @@ export function daten(thema: Thema, art: Art, next: () => number): Daten {
     const anteile = KREISE[Math.floor(next() * KREISE.length)] as number[];
     return {
       titel: thema.titel,
+      spalte: thema.spalte,
       zaehlt: "Prozent",
       kategorien: mischen(thema.kategorien, next).slice(0, anteile.length),
       werte: anteile,
@@ -100,7 +103,7 @@ export function daten(thema: Thema, art: Art, next: () => number): Daten {
     Array.from({ length: 12 }, (_, i) => (i + 1) * 2),
     next,
   ).slice(0, thema.kategorien.length);
-  return { titel: thema.titel, zaehlt: thema.zaehlt, kategorien: [...thema.kategorien], werte };
+  return { titel: thema.titel, spalte: thema.spalte, zaehlt: thema.zaehlt, kategorien: [...thema.kategorien], werte };
 }
 
 const zahlOderText = (v: number) => String(v);

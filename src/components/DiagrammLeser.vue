@@ -10,6 +10,7 @@ const props = defineProps<{
     /** @verbatim */
     id: string;
     titel: string;
+    spalte: string;
     zaehlt: string;
     kategorien: string[];
     nichts: string[];
@@ -39,8 +40,6 @@ const props = defineProps<{
     anteilFalsch: string;
     aussageFalsch: string;
   };
-  /** Überschrift der ersten Tabellenspalte. */
-  kategorie: string;
   seed: number;
   checked: boolean;
 }>();
@@ -72,7 +71,7 @@ function setze(v: string): void {
       :zaehlt="task.daten.zaehlt"
       :kategorien="task.daten.kategorien"
       :werte="task.daten.werte"
-      :kategorie="kategorie"
+      :kategorie="task.daten.spalte"
     />
     <p class="dl-frage">{{ task.text }}</p>
     <label v-if="task.optionen.length === 0" class="dl-zahl">

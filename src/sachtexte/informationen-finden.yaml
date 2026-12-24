@@ -27,21 +27,22 @@ blocks:
         nojs: { file: eichhoernchen }
       - type: single-choice
         id: if-einstieg
-        text: "Du suchst, wie Eichhörnchen durch den Winter kommen. Wo liest du genau?"
+        text: "Du fragst dich, woher die Tiere im Januar ihre Nüsse haben. Unter welcher Zwischenüberschrift liest du
+          genau?"
         options:
-          - text: "Unter „Wo es wohnt“"
+          - text: "„Wo es wohnt“"
             correct: false
-            info: "Dort geht es um das Zuhause."
-          - text: "Unter „Durch den Winter“"
+            info: "Dort geht es um das Zuhause, nicht um das Essen im Januar."
+          - text: "„Durch den Winter“"
             correct: true
-            info: "Die Zwischenüberschrift passt zu deiner Frage."
-          - text: "Unter „Was es frisst“"
+            info: "Januar ist Winter: Dort steht, wie die Tiere sich versorgen."
+          - text: "„Was es frisst“"
             correct: false
-            info: "Dort steht, was auf den Tisch kommt."
-          - text: "Alle Abschnitte zweimal"
+            info: "Nahe dran: Dort steht, was auf den Tisch kommt, nicht woher im Winter."
+          - text: "„Das Eichhörnchen“"
             correct: false
-            info: "Das ist mehr Arbeit als nötig."
-        explanation: "Die Zwischenüberschrift führt dich zum Abschnitt."
+            info: "Das ist die Überschrift des ganzen Textes."
+        explanation: "Manchmal nennt die Überschrift das Wort aus deiner Frage nicht."
   - type: section
     id: regel
     title: "So findest du"

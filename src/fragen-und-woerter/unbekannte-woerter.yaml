@@ -128,11 +128,12 @@ blocks:
         explanation: "Die Teile eines Wortes verraten oft, was es meint."
       - type: single-choice
         id: uw-buch
-        text: "„Im Meer schwebt Plankton.“ Du kennst „Plankton“ nicht und hast alle drei Wege geprüft. Was tust du?"
+        text: "„Im Meer schwebt Plankton.“ Du kennst „Plankton“ nicht. Satz und Wortbausteine helfen dir nicht. Was tust
+          du?"
         options:
           - text: "Du rätst, dass es eine Art Fisch ist."
             correct: false
-            info: "Raten ist riskant: Plankton sind winzige Lebewesen, die im Wasser treiben."
+            info: "Raten ist riskant: Plankton sind meist winzige Lebewesen, die im Wasser treiben."
           - text: "Du schlägst das Wort im Wörterbuch nach."
             correct: true
             info: "Weder Satz noch Bausteine sagen genug: Jetzt hilft das Wörterbuch."
@@ -146,10 +147,10 @@ blocks:
       - type: open-task
         id: uw-offen
         task: |
-          Ein Text erzählt: „Fledermäuse sind nachtaktiv.“ Erkläre „nachtaktiv“ mit eigenen Worten, sage, wie du
+          Ein Text erzählt: „Der Igel baut sich ein winterfestes Nest.“ Erkläre „winterfest“ mit eigenen Worten, sage, wie du
           darauf kommst, und stelle eine Frage an den Text.
         points:
-          - text: "Die Erklärung passt: wach oder unterwegs in der Nacht."
+          - text: "Die Erklärung passt: so gebaut, dass es den Winter aushält."
             source: /fragen-und-woerter/unbekannte-woerter/#regel
           - text: "Du nennst den Weg (Bausteine oder Satz)."
             source: /fragen-und-woerter/unbekannte-woerter/#regel

@@ -15,21 +15,22 @@ blocks:
           Ein Kreis zeigt das Ganze. Jedes Stück ist ein Anteil davon.
       - type: single-choice
         id: kd-einstieg
-        text: "Ein Stück ist halb so groß wie der Kreis. Wie groß ist sein Anteil?"
+        text: "Ein Kreis hat drei Stücke: eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß.
+          Welcher Anteil hat jedes der beiden kleinen Stücke?"
         options:
-          - text: "ein Viertel"
-            correct: false
-            info: "Ein Viertel ist kleiner: die Hälfte einer Hälfte."
           - text: "die Hälfte"
-            correct: true
-            info: "Halber Kreis heißt halber Anteil."
-          - text: "alles"
             correct: false
-            info: "Alles wäre der ganze Kreis."
+            info: "Dann wäre der Kreis schon mit zwei Stücken voll."
+          - text: "ein Viertel"
+            correct: true
+            info: "Die andere Hälfte teilen sich zwei Stücke: je ein Viertel."
+          - text: "ein Drittel"
+            correct: false
+            info: "Drittel gäbe es nur, wenn alle drei gleich groß wären."
           - text: "man kann es nicht sagen"
             correct: false
-            info: "Die Größe des Stücks zeigt den Anteil."
-        explanation: "Vergleiche das Stück mit dem ganzen Kreis."
+            info: "Aus „halb“ und „gleich groß“ folgt der Anteil."
+        explanation: "Alle Stücke zusammen ergeben den ganzen Kreis."
   - type: section
     id: regel
     title: "Halb und Viertel erkennen"
@@ -92,11 +93,10 @@ blocks:
           themen: { data: diagramm-themen }
           art: kreis
           fragen: anteil,groesster,anteil
-          kategorie: Gruppe
           texte:
             wert: "Wie viele {zaehlt} sind es bei „{a}“?"
-            groesster: Welche Gruppe hat am meisten?
-            kleinster: Welche Gruppe hat am wenigsten?
+            groesster: Wo ist die Zahl am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
             unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
             anteil: "Welcher Satz passt zum Stück „{a}“?"
             aussage: "Stimmt das? {a}"
@@ -109,9 +109,9 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen der Gruppe genau, dann geh bis zum Ende ihrer Zahl."
+            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
-            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
             aussageFalsch:
@@ -131,11 +131,10 @@ blocks:
           themen: { data: diagramm-themen }
           art: kreis
           fragen: aussage,anteil,aussage
-          kategorie: Gruppe
           texte:
             wert: "Wie viele {zaehlt} sind es bei „{a}“?"
-            groesster: Welche Gruppe hat am meisten?
-            kleinster: Welche Gruppe hat am wenigsten?
+            groesster: Wo ist die Zahl am größten?
+            kleinster: Wo ist die Zahl am kleinsten?
             unterschied: "Um wie viel ist der Wert bei „{a}“ größer als bei „{b}“?"
             anteil: "Welcher Satz passt zum Stück „{a}“?"
             aussage: "Stimmt das? {a}"
@@ -148,9 +147,9 @@ blocks:
             wenigerAlsViertel: weniger als ein Viertel
             zahl: Deine Zahl
             unbeantwortet: Gib zuerst eine Antwort.
-            wertFalsch: "Lies den Namen der Gruppe genau, dann geh bis zum Ende ihrer Zahl."
+            wertFalsch: "Lies den Namen genau, dann geh bis zum Ende der Zahl."
             unterschiedFalsch: "Lies beide Werte ab und ziehe den kleineren vom größeren ab."
-            extremFalsch: "Vergleiche alle Gruppen, nicht nur die ersten."
+            extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
             aussageFalsch:
