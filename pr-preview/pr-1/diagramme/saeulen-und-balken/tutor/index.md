@@ -279,13 +279,13 @@ Du liest Säulen und Balken. Als Nächstes kommt der Kreis.
 
 ### Aufgabe sb-zweck
 
-- Aufgabe: Du willst zeigen, wie viel Prozent der Klasse welches Haustier haben und dass alles zusammen die ganze Klasse ergibt. Was passt am besten?
+- Aufgabe: Du willst auf einen Blick vergleichen, wie viele Kinder Hunde, Katzen oder Fische haben. Was eignet sich am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ ein Kreisdiagramm – Der Kreis zeigt Anteile an einem Ganzen.
-  - ✗ eine Zeichnung eines Hundes – Ein Bild nennt keine Zahlen.
-  - ✗ ein Text ohne Zahlen – Anteile brauchen Zahlen oder eine Zeichnung der Anteile.
-  - ✗ eine Liste der Namen – Die Namen zeigen keine Anteile.
-- Lösung: ein Kreisdiagramm
-- Erklärung: Jede Darstellung hat ihre Stärke: Säulen vergleichen, Kreise zeigen Anteile.
+  - ✓ ein Säulendiagramm mit einer Säule je Tier – Die Höhen nebeneinander zeigen sofort, wo mehr ist.
+  - ✗ eine lange Liste mit allen Kindernamen – Dann müsstest du selbst zählen.
+  - ✗ ein einziger Satz ohne Zahlen – Vergleichen braucht Zahlen oder Höhen.
+  - ✗ ein Foto von einem der Haustiere – Ein Foto zeigt nicht, wie viele es sind.
+- Lösung: ein Säulendiagramm mit einer Säule je Tier
+- Erklärung: Vergleichen ist die Stärke von Säulen.
 - Link: [../?via=tutor#sb-zweck](../?via=tutor#sb-zweck)

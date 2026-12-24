@@ -161,14 +161,14 @@ Du hast das Fach „Beim Lesen“ zur Hälfte gefüllt. Als Nächstes stellst du
 
 ### Aufgabe gt-ueber
 
-- Aufgabe: Ein Abschnitt erzählt, dass Regenwürmer keine Lunge haben, durch die Haut atmen und nicht austrocknen dürfen. Welche Überschrift passt?
+- Aufgabe: Ein Abschnitt erzählt, dass der Biber in einer Burg wohnt, dass ihr Eingang unter Wasser liegt und dass er Dämme baut. Welche Überschrift passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wo der Regenwurm wohnt – Der Wohnort kommt in diesen Sätzen nicht vor.
-  - ✓ So atmet der Regenwurm – Alle drei Aussagen drehen sich ums Atmen.
-  - ✗ Die Lunge – Der Wurm hat keine Lunge, und es geht um mehr.
-  - ✗ Gefahren für Tiere – Zu weit: Es geht um den Regenwurm und seine Haut.
-- Lösung: So atmet der Regenwurm
+  - ✗ Was der Biber frisst – Vom Fressen ist in diesen Sätzen keine Rede.
+  - ✓ Wohnen und Bauen – Alle drei Aussagen handeln von seinem Zuhause und seinen Bauten.
+  - ✗ Der Eingang – Zu eng: Burg und Dämme fehlen.
+  - ✗ Tiere am Wasser – Zu weit: Es geht nur um den Biber.
+- Lösung: Wohnen und Bauen
 - Erklärung: Die Überschrift nennt, was alle Sätze verbindet.
 - Link: [../?via=tutor#gt-ueber](../?via=tutor#gt-ueber)
 

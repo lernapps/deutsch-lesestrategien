@@ -47,7 +47,9 @@ Erst zur richtigen Zwischenüberschrift, dann genau lesen.
 
 Lies den Sachtext. Du musst noch nichts behalten.
 
-Interaktiv: Das Eichhörnchen: Kletterer mit Vorratslager Wo es wohnt Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. Was es frisst Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. Durch den Winter Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee.
+Du darfst im Text markieren, musst aber nicht.
+
+Interaktiv: Das Eichhörnchen: Kletterer mit Vorratslager WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee.
 
 - Aufgabe `if-einstieg` (unten)
 
@@ -132,8 +134,8 @@ Du findest dich in Sachtexten zurecht. Als Nächstes liest du Zahlen aus Tabelle
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?if-belege=n&via=tutor#if-belege`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wo baut das Eichhörnchen sein Nest? Markiere die Stelle. Das Eichhörnchen: Kletterer mit Vorratslager Wo es wohnt Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. Was es frisst Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. Durch den Winter Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. → Lösung: - Z. 3–4: „Hoch oben im Baum baut es sein Nest, den Kobel.“
-  - Nr. 2: Wie finden die Tiere ihre Verstecke wieder? Markiere die Stelle. Das Eichhörnchen: Kletterer mit Vorratslager Wo es wohnt Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. Was es frisst Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. Durch den Winter Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. → Lösung: - Z. 10–11: „mit dem Geruchssinn“
+  - Nr. 1: Wo baut das Eichhörnchen sein Nest? Markiere die Stelle. Das Eichhörnchen: Kletterer mit Vorratslager WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. → Lösung: - Z. 3: „Hoch oben im Baum baut es sein Nest, den Kobel.“
+  - Nr. 2: Wie finden die Tiere ihre Verstecke wieder? Markiere die Stelle. Das Eichhörnchen: Kletterer mit Vorratslager WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. → Lösung: - Z. 7: „mit dem Geruchssinn“
 
 ### Aufgabe if-reihe
 

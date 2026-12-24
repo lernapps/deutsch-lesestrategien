@@ -53,8 +53,8 @@ Lies: „Die Raupe spinnt sich in einen Kokon ein und kommt Wochen später als F
 
 **Beispiel: Beispiel**
 
-**Satz:** „Er trug eine Joppe, eine kurze Jacke.“ **Wortbausteine:** „nachtaktiv“ ist „Nacht“ und
-„aktiv“: nachts wach. **Wörterbuch:** „Gezeiten“ sind Ebbe und Flut.
+**Satz:** „Er schnürte seinen Tornister, den Ranzen für den Rücken.“ **Wortbausteine:**
+„nachtaktiv“ ist „Nacht“ und „aktiv“: nachts wach. **Wörterbuch:** „Biotop“ bedeutet Lebensraum.
 
 **Merke: Typischer Fehler**
 

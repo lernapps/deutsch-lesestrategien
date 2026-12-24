@@ -184,7 +184,7 @@ Du kennst jetzt drei Techniken. Als Nächstes setzt du sie an einem Text ein.
 
 - Aufgabe: Was tust du bei welchem Ziel?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ich will ein Thema für mein Referat finden. – Kapitelüberschriften und erste Sätze ansehen; Ich suche den Preis einer Eintrittskarte. – Nach Zahlen mit dem Eurozeichen Ausschau halten; Ich baue ein Modell aus Pappe. – Jeden Schritt lesen, bevor du schneidest; Ich will wissen, ob ein Text von Vögeln handelt. – Überschrift und Bilder anschauen
+- Lösung: Ich will ein Thema für mein Referat finden. – Kapitelüberschriften und erste Sätze ansehen; Ich will wissen, was der Eintritt ins Museum kostet. – Nach Zahlen und dem Zeichen € Ausschau halten; Ich will ein Regal zusammenbauen. – Satz für Satz lesen und jeden Schritt verstehen; Ich will wissen, wie oft „Amsel“ im Text steht. – Mit den Augen nur nach diesem einen Wort springen
 - Erklärung: Jedes Ziel verlangt eine andere Art zu lesen.
 - Link: [../?via=tutor#lt-paare](../?via=tutor#lt-paare)
 

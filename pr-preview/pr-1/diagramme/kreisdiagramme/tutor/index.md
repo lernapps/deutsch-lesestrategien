@@ -56,7 +56,8 @@ Ein Kreis zeigt das Ganze. Jedes Stück ist ein Anteil davon.
 **Beispiel: So erkennst du**
 
 Halber Kreis: die Hälfte. Rechter Winkel am Mittelpunkt: ein Viertel. Größer als halb: mehr als
-die Hälfte.
+die Hälfte. Manchmal stehen Anteile in **Prozent**, das heißt „von hundert“: 50 Prozent sind die
+Hälfte, 25 Prozent ein Viertel.
 
 **Merke: Typischer Fehler**
 
@@ -82,13 +83,13 @@ Diagramm-Leser.
 
 ### Aufgabe kd-einstieg
 
-- Aufgabe: Ein Kreis hat drei Stücke: eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß. Welcher Anteil hat jedes der beiden kleinen Stücke?
+- Aufgabe: Ein Kreis hat drei Stücke: Eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß. Welchen Anteil hat jedes der beiden kleinen Stücke?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ die Hälfte – Dann wäre der Kreis schon mit zwei Stücken voll.
   - ✓ ein Viertel – Die andere Hälfte teilen sich zwei Stücke: je ein Viertel.
   - ✗ ein Drittel – Drittel gäbe es nur, wenn alle drei gleich groß wären.
-  - ✗ man kann es nicht sagen – Aus „halb“ und „gleich groß“ folgt der Anteil.
+  - ✗ das Ganze – Das Ganze ist der ganze Kreis, nicht ein Stück davon.
 - Lösung: ein Viertel
 - Erklärung: Alle Stücke zusammen ergeben den ganzen Kreis.
 - Link: [../?via=tutor#kd-einstieg](../?via=tutor#kd-einstieg)
@@ -135,18 +136,18 @@ Diagramm-Leser.
   - F2: Das Diagramm sagt etwas, was es nicht zeigt.
 - Link zu Nummer n: `../?kd-anteil=n&via=tutor#kd-anteil`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welcher Satz passt zum Stück „See“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Zoo: 50 Prozent - Museum: 30 Prozent - See: 20 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 1: Welcher Satz passt zum Stück „Zoo“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Zoo: 50 Prozent - Museum: 30 Prozent - See: 20 Prozent → Lösung: genau die Hälfte
   - Nr. 2: Wo ist die Zahl am größten? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Zoo: 60 Prozent - Burg: 25 Prozent - See: 15 Prozent → Lösung: Zoo
-  - Nr. 3: Welcher Satz passt zum Stück „Zoo“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Burg: 50 Prozent - See: 30 Prozent - Zoo: 20 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 3: Welcher Satz passt zum Stück „Burg“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Burg: 50 Prozent - See: 30 Prozent - Zoo: 20 Prozent → Lösung: genau die Hälfte
   - Nr. 4: Welcher Satz passt zum Stück „Wasser“? **Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)** - Orangensaft: 60 Prozent - Kirschsaft: 25 Prozent - Wasser: 15 Prozent → Lösung: weniger als ein Viertel
   - Nr. 5: Wo ist die Zahl am größten? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Burg: 40 Prozent - See: 35 Prozent - Museum: 25 Prozent → Lösung: Burg
-  - Nr. 6: Welcher Satz passt zum Stück „Hunde“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hamster: 50 Prozent - Katzen: 30 Prozent - Hunde: 20 Prozent → Lösung: weniger als ein Viertel
-  - Nr. 7: Welcher Satz passt zum Stück „Rote Bete“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 50 Prozent - Erbsen: 30 Prozent - Rote Bete: 20 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 6: Welcher Satz passt zum Stück „Hamster“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hamster: 50 Prozent - Katzen: 30 Prozent - Hunde: 20 Prozent → Lösung: genau die Hälfte
+  - Nr. 7: Welcher Satz passt zum Stück „Kohlrabi“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 50 Prozent - Erbsen: 30 Prozent - Rote Bete: 20 Prozent → Lösung: genau die Hälfte
   - Nr. 8: Wo ist die Zahl am größten? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Kohlrabi: 25 Prozent - Möhren: 25 Prozent - Rote Bete: 50 Prozent → Lösung: Rote Bete
   - Nr. 9: Welcher Satz passt zum Stück „Rote Bete“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Möhren: 40 Prozent - Erbsen: 35 Prozent - Rote Bete: 25 Prozent → Lösung: genau ein Viertel
   - Nr. 10: Welcher Satz passt zum Stück „Hamster“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Katzen: 65 Prozent - Hunde: 20 Prozent - Hamster: 15 Prozent → Lösung: weniger als ein Viertel
   - Nr. 11: Wo ist die Zahl am größten? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hunde: 70 Prozent - Hamster: 20 Prozent - Katzen: 10 Prozent → Lösung: Hunde
-  - Nr. 12: Welcher Satz passt zum Stück „Märchen“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Sachbücher: 50 Prozent - Krimis: 30 Prozent - Märchen: 20 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 12: Welcher Satz passt zum Stück „Sachbücher“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Sachbücher: 50 Prozent - Krimis: 30 Prozent - Märchen: 20 Prozent → Lösung: genau die Hälfte
   - Nr. 13: Welcher Satz passt zum Stück „Fische“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Katzen: 60 Prozent - Fische: 25 Prozent - Hamster: 15 Prozent → Lösung: genau ein Viertel
   - Nr. 14: Wo ist die Zahl am größten? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hamster: 50 Prozent - Hunde: 25 Prozent - Katzen: 25 Prozent → Lösung: Hamster
   - Nr. 15: Welcher Satz passt zum Stück „Comics“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Comics: 50 Prozent - Krimis: 25 Prozent - Märchen: 25 Prozent → Lösung: genau die Hälfte
@@ -158,10 +159,10 @@ Diagramm-Leser.
   - Nr. 21: Welcher Satz passt zum Stück „Fische“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Fische: 50 Prozent - Hunde: 25 Prozent - Hamster: 25 Prozent → Lösung: genau die Hälfte
   - Nr. 22: Welcher Satz passt zum Stück „Museum“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Museum: 25 Prozent - Burg: 45 Prozent - See: 30 Prozent → Lösung: genau ein Viertel
   - Nr. 23: Wo ist die Zahl am größten? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Erbsen: 50 Prozent - Möhren: 30 Prozent - Kohlrabi: 20 Prozent → Lösung: Erbsen
-  - Nr. 24: Welcher Satz passt zum Stück „Märchen“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Comics: 65 Prozent - Märchen: 20 Prozent - Krimis: 15 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 24: Welcher Satz passt zum Stück „Krimis“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Comics: 65 Prozent - Märchen: 20 Prozent - Krimis: 15 Prozent → Lösung: weniger als ein Viertel
   - Nr. 25: Welcher Satz passt zum Stück „Hamster“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Katzen: 40 Prozent - Hunde: 35 Prozent - Hamster: 25 Prozent → Lösung: genau ein Viertel
   - Nr. 26: Wo ist die Zahl am größten? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hamster: 25 Prozent - Katzen: 25 Prozent - Hunde: 50 Prozent → Lösung: Hunde
-  - Nr. 27: Welcher Satz passt zum Stück „Hamster“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Fische: 50 Prozent - Katzen: 30 Prozent - Hamster: 20 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 27: Welcher Satz passt zum Stück „Fische“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Fische: 50 Prozent - Katzen: 30 Prozent - Hamster: 20 Prozent → Lösung: genau die Hälfte
   - Nr. 28: Welcher Satz passt zum Stück „Hunde“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Katzen: 25 Prozent - Hunde: 25 Prozent - Hamster: 50 Prozent → Lösung: genau ein Viertel
   - Nr. 29: Wo ist die Zahl am größten? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Märchen: 25 Prozent - Comics: 45 Prozent - Krimis: 30 Prozent → Lösung: Comics
   - Nr. 30: Welcher Satz passt zum Stück „Apfelsaft“? **Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)** - Wasser: 40 Prozent - Kirschsaft: 35 Prozent - Apfelsaft: 25 Prozent → Lösung: genau ein Viertel
@@ -182,11 +183,11 @@ Diagramm-Leser.
   - Nr. 45: Welcher Satz passt zum Stück „Erbsen“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Rote Bete: 65 Prozent - Kohlrabi: 20 Prozent - Erbsen: 15 Prozent → Lösung: weniger als ein Viertel
   - Nr. 46: Welcher Satz passt zum Stück „Rote Bete“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Möhren: 65 Prozent - Kohlrabi: 20 Prozent - Rote Bete: 15 Prozent → Lösung: weniger als ein Viertel
   - Nr. 47: Wo ist die Zahl am größten? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Zoo: 50 Prozent - Burg: 30 Prozent - See: 20 Prozent → Lösung: Zoo
-  - Nr. 48: Welcher Satz passt zum Stück „Kirschsaft“? **Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)** - Wasser: 70 Prozent - Kirschsaft: 20 Prozent - Apfelsaft: 10 Prozent → Lösung: weniger als ein Viertel
-  - Nr. 49: Welcher Satz passt zum Stück „Sachbücher“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Comics: 70 Prozent - Sachbücher: 20 Prozent - Krimis: 10 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 48: Welcher Satz passt zum Stück „Wasser“? **Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)** - Wasser: 70 Prozent - Kirschsaft: 20 Prozent - Apfelsaft: 10 Prozent → Lösung: mehr als die Hälfte
+  - Nr. 49: Welcher Satz passt zum Stück „Krimis“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Comics: 70 Prozent - Sachbücher: 20 Prozent - Krimis: 10 Prozent → Lösung: weniger als ein Viertel
   - Nr. 50: Wo ist die Zahl am größten? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hamster: 50 Prozent - Fische: 30 Prozent - Hunde: 20 Prozent → Lösung: Hamster
-  - Nr. 51: Welcher Satz passt zum Stück „Kohlrabi“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Möhren: 50 Prozent - Rote Bete: 30 Prozent - Kohlrabi: 20 Prozent → Lösung: weniger als ein Viertel
-  - Nr. 52: Welcher Satz passt zum Stück „Comics“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 50 Prozent - Märchen: 30 Prozent - Comics: 20 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 51: Welcher Satz passt zum Stück „Möhren“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Möhren: 50 Prozent - Rote Bete: 30 Prozent - Kohlrabi: 20 Prozent → Lösung: genau die Hälfte
+  - Nr. 52: Welcher Satz passt zum Stück „Krimis“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 50 Prozent - Märchen: 30 Prozent - Comics: 20 Prozent → Lösung: genau die Hälfte
   - Nr. 53: Wo ist die Zahl am größten? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Erbsen: 40 Prozent - Möhren: 35 Prozent - Rote Bete: 25 Prozent → Lösung: Erbsen
   - Nr. 54: Welcher Satz passt zum Stück „Comics“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Comics: 25 Prozent - Krimis: 25 Prozent - Märchen: 50 Prozent → Lösung: genau ein Viertel
   - Nr. 55: Wo ist die Zahl am größten? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Erbsen: 50 Prozent - Möhren: 25 Prozent - Kohlrabi: 25 Prozent → Lösung: Erbsen
@@ -235,7 +236,7 @@ Diagramm-Leser.
   - Nr. 20: Welcher Satz passt zum Stück „Zoo“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Museum: 50 Prozent - See: 25 Prozent - Zoo: 25 Prozent → Lösung: genau ein Viertel
   - Nr. 21: Stimmt das? Bei „Hunde“ sind es mehr als bei „Fische“. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Fische: 50 Prozent - Hunde: 25 Prozent - Hamster: 25 Prozent → Lösung: Stimmt nicht
   - Nr. 22: Stimmt das? Die Kinder waren schon einmal im Museum. **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Museum: 25 Prozent - Burg: 45 Prozent - See: 30 Prozent → Lösung: Dazu sagt das Diagramm nichts
-  - Nr. 23: Welcher Satz passt zum Stück „Kohlrabi“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Erbsen: 50 Prozent - Möhren: 30 Prozent - Kohlrabi: 20 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 23: Welcher Satz passt zum Stück „Erbsen“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Erbsen: 50 Prozent - Möhren: 30 Prozent - Kohlrabi: 20 Prozent → Lösung: genau die Hälfte
   - Nr. 24: Stimmt das? Bei „Krimis“ sind es mehr als bei „Märchen“. **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Comics: 65 Prozent - Märchen: 20 Prozent - Krimis: 15 Prozent → Lösung: Stimmt nicht
   - Nr. 25: Stimmt das? Bei „Hamster“ sind es mehr als bei „Hunde“. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Katzen: 40 Prozent - Hunde: 35 Prozent - Hamster: 25 Prozent → Lösung: Stimmt nicht
   - Nr. 26: Welcher Satz passt zum Stück „Hamster“? **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Hamster: 25 Prozent - Katzen: 25 Prozent - Hunde: 50 Prozent → Lösung: genau ein Viertel
@@ -247,7 +248,7 @@ Diagramm-Leser.
   - Nr. 32: Welcher Satz passt zum Stück „Comics“? **Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)** - Krimis: 40 Prozent - Märchen: 35 Prozent - Comics: 25 Prozent → Lösung: genau ein Viertel
   - Nr. 33: Stimmt das? Bei „Hamster“ sind es mehr als bei „Hunde“. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Katzen: 25 Prozent - Hamster: 25 Prozent - Hunde: 50 Prozent → Lösung: Stimmt nicht
   - Nr. 34: Stimmt das? Am See kostet der Eintritt weniger als im Zoo. **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - Burg: 40 Prozent - See: 35 Prozent - Museum: 25 Prozent → Lösung: Dazu sagt das Diagramm nichts
-  - Nr. 35: Welcher Satz passt zum Stück „Kohlrabi“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Erbsen: 70 Prozent - Kohlrabi: 20 Prozent - Möhren: 10 Prozent → Lösung: weniger als ein Viertel
+  - Nr. 35: Welcher Satz passt zum Stück „Möhren“? **Lieblingsgemüse der Gartenzwerge in Kleinwiesental (ausgedacht)** - Erbsen: 70 Prozent - Kohlrabi: 20 Prozent - Möhren: 10 Prozent → Lösung: weniger als ein Viertel
   - Nr. 36: Stimmt das? Am Nachmittag war es am Stand heißer als am Vormittag. **Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)** - Kirschsaft: 65 Prozent - Wasser: 20 Prozent - Apfelsaft: 15 Prozent → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 37: Stimmt das? Die Kinder kümmern sich gut um ihre Tiere. **Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)** - Katzen: 65 Prozent - Hamster: 20 Prozent - Fische: 15 Prozent → Lösung: Dazu sagt das Diagramm nichts
   - Nr. 38: Welcher Satz passt zum Stück „Burg“? **Stimmen für das Ausflugsziel der Waldschule (ausgedacht)** - See: 40 Prozent - Museum: 35 Prozent - Burg: 25 Prozent → Lösung: genau ein Viertel

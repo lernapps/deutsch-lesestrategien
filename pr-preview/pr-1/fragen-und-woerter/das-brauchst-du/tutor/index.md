@@ -45,14 +45,14 @@ Kurz wiederholt: ein Wort im Wörterbuch nachschlagen.
 
 ### Kannst du das schon?
 
-Ich kann die Schreibung eines Wortes im Wörterbuch und mit einer digitalen Rechtschreibhilfe
+Ich kann die Schreibung eines Wortes im Wörterbuch und mit einer digitalen Rechtschreibhilfe (ein Programm, das Fehler anzeigt)
 nachschlagen.
 
 So geht es: Ein Wörterbuch ist nach dem **Alphabet** geordnet. Bei gleichen ersten Buchstaben
 entscheidet der nächste. Du suchst die **Grundform**: bei „sie nagte“ suchst du „nagen“, bei „die
 Häuser“ suchst du „Haus“.
 
-Kurztest: Unter welchem Wort schlägst du „Dämme“ nach?
-- Damm ✓: Die Einzahl ist die Grundform.
-- Dämme: Die Mehrzahl steht meist nur beim Eintrag der Einzahl.
-- dämmen: Das ist ein Verb mit anderer Bedeutung.
+Kurztest: Unter welchem Wort schlägst du „er fraß“ nach?
+- fressen ✓: Die Grundform eines Verbs ist der Infinitiv.
+- fraß: So steht das Wort im Text, nicht im Wörterbuch.
+- Fraß: Das ist ein Nomen mit anderer Bedeutung.

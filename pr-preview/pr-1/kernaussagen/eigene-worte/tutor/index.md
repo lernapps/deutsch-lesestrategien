@@ -89,10 +89,10 @@ Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtex
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Im Herbst verstecken Eichhörnchen viele Nüsse. – Das ist abgeschrieben.
-  - ✓ Eichhörnchen legen sich vor dem Winter Nussverstecke an. – Neue Wörter, gleicher Sinn.
+  - ✓ Eichhörnchen bringen im Herbst eine Menge Nüsse in Verstecke. – Neue Wörter, gleicher Sinn.
   - ✗ Eichhörnchen verstecken im Herbst alle Nüsse. – „Alle“ ist mehr als „viele“.
   - ✗ Eichhörnchen fressen im Herbst viele Nüsse auf. – Verstecken ist etwas anderes als auffressen.
-- Lösung: Eichhörnchen legen sich vor dem Winter Nussverstecke an.
+- Lösung: Eichhörnchen bringen im Herbst eine Menge Nüsse in Verstecke.
 - Erklärung: Eigene Worte heißen: neu gesagt, aber nichts verändert.
 - Link: [../?via=tutor#ew-einstieg](../?via=tutor#ew-einstieg)
 

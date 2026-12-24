@@ -47,6 +47,8 @@ Fragen helfen dir zu prüfen, ob du verstanden hast.
 
 Auf dieser Seite fragst du den Text. Lies zuerst.
 
+Du darfst im Text markieren, musst aber nicht.
+
 Interaktiv: Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell. Seine großen Nagezähne sind orange und wachsen immer weiter. Er frisst nur Pflanzen. Im Winter nagt er vor allem die Rinde von Bäumen. Oft wohnt er in einer Burg aus Ästen und Schlamm. Der Eingang liegt unter Wasser. Ist das Wasser zu flach, staut er es mit Dämmen.
 
 - Aufgabe `fr-einstieg` (unten)
@@ -55,10 +57,10 @@ Interaktiv: Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes
 
 - **W-Frage**: Eine Frage, die mit Wer, Was, Wann, Wo, Warum, Wie, Womit oder Woraus beginnt.
 
-**Beispiel: Beispiel**
+**Beispiel: Beispiel: ein Text über Amseln**
 
-An **einer** Stelle: „Wo liegt der Eingang der Burg?“ An **mehreren** Stellen: „Was erfährst du
-über den Körper?“ **Nicht** im Text: „Wie schwer ist ein Biber?“
+An **einer** Stelle: „Wann schlüpfen die Küken?“ An **mehreren** Stellen: „Was frisst die Amsel
+alles?“ **Nicht** im Text: „Wie alt wird sie?“
 
 **Merke: Typischer Fehler**
 
@@ -182,8 +184,7 @@ Du kannst jetzt fragen. Als Nächstes klärst du Wörter, die du nicht kennst.
   - Nr. 54: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Was frisst der Biber im Winter besonders gern? - Was erfährst du über den Körper des Bibers? - Wo liegt der Eingang zur Biberburg? - Wie schwer ist ein Biber? - Warum sind die Nagezähne des Bibers orange? - Was frisst der Biber, und was davon besonders im Winter? → Lösung: - Was frisst der Biber im Winter besonders gern? → An einer Stelle - Was erfährst du über den Körper des Bibers? → An mehreren Stellen - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Wie schwer ist ein Biber? → Nicht im Text - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Was frisst der Biber, und was davon besonders im Winter? → An mehreren Stellen
   - Nr. 55: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Wo liegt der Eingang zur Biberburg? - Was frisst der Biber, und was davon besonders im Winter? - Wie schwer ist ein Biber? - Was erfährst du über den Körper des Bibers? - Was frisst der Biber im Winter besonders gern? - Warum sind die Nagezähne des Bibers orange? → Lösung: - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Was frisst der Biber, und was davon besonders im Winter? → An mehreren Stellen - Wie schwer ist ein Biber? → Nicht im Text - Was erfährst du über den Körper des Bibers? → An mehreren Stellen - Was frisst der Biber im Winter besonders gern? → An einer Stelle - Warum sind die Nagezähne des Bibers orange? → Nicht im Text
   - Nr. 56: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Wie alt wird ein Biber? - Was frisst der Biber im Winter besonders gern? - Wie schwer ist ein Biber? - Wo liegt der Eingang zur Biberburg? - Warum sind die Nagezähne des Bibers orange? - Was erfährst du über den Körper des Bibers? → Lösung: - Wie alt wird ein Biber? → Nicht im Text - Was frisst der Biber im Winter besonders gern? → An einer Stelle - Wie schwer ist ein Biber? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Was erfährst du über den Körper des Bibers? → An mehreren Stellen
-  - Nr. 57: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Wie schwer ist ein Biber? - Warum sind die Nagezähne des Bibers orange? - Wo liegt der Eingang zur Biberburg? - Wie alt wird ein Biber? - Was frisst der Biber, und was davon besonders im Winter? - Was erfährst du über den Körper des Bibers? → Lösung: - Wie schwer ist ein Biber? → Nicht im Text - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Wie alt wird ein Biber? → Nicht im Text - Was frisst der Biber, und was davon besonders im Winter? → An mehreren Stellen - Was erfährst du über den Körper des Bibers? → An mehreren Stellen
-- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fr-belege
 
@@ -195,8 +196,8 @@ Du kannst jetzt fragen. Als Nächstes klärst du Wörter, die du nicht kennst.
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?fr-belege=n&via=tutor#fr-belege`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Frage: Wo liegt der Eingang? Markiere die Stelle mit der Antwort. Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell. Seine großen Nagezähne sind orange und wachsen immer weiter. Er frisst nur Pflanzen. Im Winter nagt er vor allem die Rinde von Bäumen. Oft wohnt er in einer Burg aus Ästen und Schlamm. Der Eingang liegt unter Wasser. Ist das Wasser zu flach, staut er es mit Dämmen. → Lösung: - Z. 5–6: „Der Eingang liegt unter Wasser.“
-  - Nr. 2: Frage: Womit staut der Biber das Wasser? Markiere die Stelle mit der Antwort. Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell. Seine großen Nagezähne sind orange und wachsen immer weiter. Er frisst nur Pflanzen. Im Winter nagt er vor allem die Rinde von Bäumen. Oft wohnt er in einer Burg aus Ästen und Schlamm. Der Eingang liegt unter Wasser. Ist das Wasser zu flach, staut er es mit Dämmen. → Lösung: - Z. 6: „mit Dämmen.“
+  - Nr. 1: Frage: Wo liegt der Eingang? Markiere die Stelle mit der Antwort. Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell. Seine großen Nagezähne sind orange und wachsen immer weiter. Er frisst nur Pflanzen. Im Winter nagt er vor allem die Rinde von Bäumen. Oft wohnt er in einer Burg aus Ästen und Schlamm. Der Eingang liegt unter Wasser. Ist das Wasser zu flach, staut er es mit Dämmen. → Lösung: - Z. 3: „Der Eingang liegt unter Wasser.“
+  - Nr. 2: Frage: Womit staut der Biber das Wasser? Markiere die Stelle mit der Antwort. Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell. Seine großen Nagezähne sind orange und wachsen immer weiter. Er frisst nur Pflanzen. Im Winter nagt er vor allem die Rinde von Bäumen. Oft wohnt er in einer Burg aus Ästen und Schlamm. Der Eingang liegt unter Wasser. Ist das Wasser zu flach, staut er es mit Dämmen. → Lösung: - Z. 3: „mit Dämmen.“
 
 ### Aufgabe fr-wfrage
 
