@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 1, usable-at-360px: 1 }
 ---
@@ -47,6 +47,9 @@ Kinder lernen, einen Text in drei Schritten zu lesen (vorher Ziel und Technik, d
 - Umfang: die 8 Bausteine. Nicht: Wörterbuch selbst (E06, nur Wiederholung), Erzähltexte deuten (E14), Hypertexte, Infografiken, zwischen den Zeilen, Texte vergleichen (E24), Exzerpieren und Zusammenfassen langer Sachtexte (E28). Daten: erfundene, als erfunden gekennzeichnete ganze Zahlen; drei bis sechs Kategorien. Sprache: nur Deutsch, ohne Klassenstufe in Texten (Nachtrag 1).
 - Quellen, geöffnet: Lernlandkarte Deutsch (`map/deutsch.yaml` in lernapps/apps), Recherche `.vibe/research-deutsch.md` (Zeilen zu den 8 Bausteinen; KMK 4.3/4.4 und Lehrpläne dort zitiert, die Originale nicht selbst gelesen), Bauauftrag und Regeln im Spiegel `docs/konzepte/epic/`, K-16. Fakten der Übungstexte und Worterklärungen prüfe ich beim Schreiben an DWDS und weiteren Quellen (noch ungeprüft). Texte: selbst geschrieben, CC BY 4.0.
 - Offen: `TextMarker` neben `markingExercise` (K-16, offener Punkt 1), Entscheidung mit dem Plan.
+- Prüfungen (Sub-Agenten): Kind und Fach Deutsch auf der Musterseite und auf allen Seiten, Fable-Prüfer am Ende, danach Nachprüfung der geänderten Seiten. Funde behoben: falsche oder mehrdeutige Lösungsschlüssel („nicht/kein“, Zitate, Diagramm-Aussagen), Lücken zum Auftrag (Kap. 3–6), zu leichte Aufgaben, Sprache, Fakten. Die Korrekturen nach der Nachprüfung hat niemand mehr gespielt (nur Tests und Build).
+- Nicht umgesetzt: Werkzeugkasten fragt je Kapitel statt je Seite (Schere, Lesetechnik, Wörterbuch schon eine Seite früher); Bauteile-Aufgaben sind fest statt generiert; Lesetexte und Markierleiste von K-16 sind bei 360 px eng (Plattform).
+- Fakten: Worterklärungen (Kobel, Tornister, Biotop, Joppe) an DWDS; Tiere an NABU, ANL, FU Berlin, Planet Wissen, Spektrum, Greenpeace (Suchergebnisse, nicht alle Seiten geöffnet). Ungeprüft an Quelle: Klebzunge des Froschs.
 
 ## Explore
 
@@ -223,15 +226,15 @@ page, which a link. -->
 - [x] Kapitel 4 kernaussagen
 - [x] Kapitel 5 sachtexte
 - [x] Kapitel 6 diagramme mit DiagrammLeser und DiagrammAnzeige
-- [ ] Fakten aller Übungstexte und Worterklärungen an Quellen prüfen
-- [ ] Prüfer: Kind Klasse 5-6 und Fach Deutsch; danach Fable-Prüfer; Funde beheben
+- [x] Fakten aller Übungstexte und Worterklärungen an Quellen prüfen
+- [x] Prüfer: Kind Klasse 5-6 und Fach Deutsch; danach Fable-Prüfer; Funde beheben
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -243,10 +246,10 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that

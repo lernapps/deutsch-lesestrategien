@@ -23,7 +23,7 @@ Einheiten-App `subject: deutsch`. Stränge: `lesen` (Kapitel 1–4), `texte-medi
 ## Content structure
 
 - Jede Lernseite: `einstieg` (Ziel in Ich-Form, eine erste Aufgabe), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (von leicht zu schwer, mindestens vier Übungen, mindestens zwei Arten, mindestens eine eingebaute Frage). Schlusssatz mit dem Nächsten.
-- Das Modell ist der Lese-Werkzeugkasten mit den Fächern „Vor dem Lesen“, „Beim Lesen“, „Nach dem Lesen“ und zwei eigenen Werkzeugen (Bauplan, Diagramm-Leser). Jede Übungsrunde beginnt mit `Werkzeugkasten` (Leseauftrag → Werkzeug).
+- Das Modell ist der Lese-Werkzeugkasten mit den Fächern „Vor dem Lesen“, „Beim Lesen“, „Nach dem Lesen“ und zwei eigenen Werkzeugen (Bauplan, Diagramm-Leser). Jede Übungsrunde enthält `Werkzeugkasten` (Leseauftrag → Werkzeug), meist als erste Aufgabe. Jede Lernseite hat eine Selbsteinschätzung nur, wenn ihre Aufgaben ohne die Seite verständlich sind (`selfAssessment` je Kapitel).
 - Jedes Kapitel endet mit einer `open-task` (Checkliste, Musterlösung). `scope` auf jeder Seite (die App hat offene Aufgaben).
 - Höchstens 350 Wörter Lesetext je Seite. Keine Rahmengeschichte.
 
@@ -39,6 +39,7 @@ Komponenten in `src/components/` (Herkunft im Dateikopf). `Werkzeugkasten` und `
 - Markieren und Gliedern: `TextMarker`, Daten `src/data/markiertexte.yaml`: im Satz `*Pflichtwort*` und `~erlaubtes Wort~`, `grenzen` (Schnitt nach Satz n, mit erlaubten Nachbarstellen), je Abschnitt `titel` (richtig, zwei schwächere). Spielraum: ein weiteres Wort. Nichts vormarkiert.
 - Stelle zeigen: `MarkingExercise` (Zitate); ganzen Text lesen: `TextReader`. Auftrag nennt nur das Merkmal.
 - Zuordnen: `Sortieren` (Daten `src/data/sortieren.yaml`, Runde je Übung).
+- Zahlen in Tabellen mit zwei Spalten: `table`-Block mit `number`- und `single-choice`-Frage (tabellen). `art: beides` zeigt Tabelle und Säulen derselben Daten.
 - Diagramme: `DiagrammLeser` mit `DiagrammAnsicht` (Zeichnung), Daten `src/data/diagramm-themen.yaml` (ausgedacht, so gekennzeichnet).
 - Feste Fragen: Ablenker aus demselben Text oder Satz, etwa gleich lang, immer gleich viele Optionen. Die Runtime mischt `single-choice` fest nach der `id`; `src/components/Zufall.test.ts` prüft, dass die richtige Option an allen Plätzen steht.
 - Rückmeldung sagt warum (Probe oder Fehlertyp) und verrät die Lösung nicht.
