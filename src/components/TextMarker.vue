@@ -20,6 +20,7 @@ const props = defineProps<{
   meldungen: {
     unbeantwortet: string;
     zuviel: string;
+    verneinung: string;
     fehlt: string;
     unnoetig: string;
     anzahl: string;

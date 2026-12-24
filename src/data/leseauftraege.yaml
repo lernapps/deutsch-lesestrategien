@@ -7,15 +7,15 @@
   werkzeug: leseziel
   hinweis: Geht es darum, wofür du liest, oder darum, was im Text stehen könnte?
 - id: wissen-wale
-  auftrag: Du liest gleich über Wale und notierst, was du über sie schon gehört hast.
+  auftrag: Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist.
   werkzeug: vorwissen
   hinweis: Schaust du auf das, was du schon kennst, oder auf das, was du noch vermutest?
 - id: wissen-burg
-  auftrag: Vor dem Text über Burgen sammelst du mit deiner Nachbarin, was ihr über Ritter wisst.
+  auftrag: Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt.
   werkzeug: vorwissen
   hinweis: Sammelt ihr Bekanntes, oder ratet ihr, was kommt?
 - id: erwartung-bild
-  auftrag: Du siehst nur die Überschrift und das Bild eines Textes und vermutest, worum es gleich geht.
+  auftrag: Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht.
   werkzeug: erwartung
   hinweis: Vermutest du etwas über den Text, der noch kommt?
 - id: erwartung-titel

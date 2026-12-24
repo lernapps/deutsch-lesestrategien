@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ich kann in einem Text die Wörter markieren, die den Sinn tragen. Probiere es vorab: Jemand hat in diesem Satz
-          Wörter markiert. „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz herum.“
+          Auf dieser Seite lernst du, in einem Text die wichtigsten Wörter zu markieren. Probiere es vorab: Jemand hat in
+          diesem Satz Wörter markiert. „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz herum.“
       - type: single-choice
         id: sw-drei-markierungen
         text: Welche Markierung hilft dir morgen am besten, wenn du nur noch die markierten Wörter liest?
@@ -39,24 +39,31 @@ blocks:
     blocks:
       - type: definition
         term: Schlüsselwort
-        explanation: Ein Wort, das zum Wichtigsten eines Satzes gehört. Ohne dieses Wort fehlt dir etwas Wichtiges.
+        explanation: Ein Wort, das du brauchst, um später noch zu wissen, worum es in dem Satz ging.
       - type: text
         text: |
-          Markiere nur wenige Wörter. Bei jedem Wort hilft die **Streichprobe**: Streiche es in Gedanken. Weißt du ohne
-          das Wort noch, was das Wichtige ist? Dann ist es kein Schlüsselwort. Ein „nicht“ oder „kein“ markierst du immer
-          mit, denn es dreht den Sinn um.
+          Ein Schlüsselwort beantwortet meist eine dieser Fragen: **Wer oder was? Was passiert?** Wörter zu **wann** oder
+          **wo** markierst du dazu, wenn du sie dir merken willst. Markiere nur wenige Wörter. Bei jedem hilft die
+          **Streichprobe**: Streiche es in Gedanken. Fehlt dann etwas, das du dir merken willst? Wenn nein, ist es kein
+          Schlüsselwort. Ein „nicht“ oder „kein“ markierst du immer mit, denn es dreht den Sinn um.
       - type: example
         title: Beispiel
         blocks:
           - type: text
             text: |
-              „Im Frühling **baut** die **Amsel** ein **Nest** aus **Halmen**.“ Ohne „Nest“ weißt du nicht, was die Amsel
-              baut. „Im“, „die“ und „ein“ kannst du streichen: Der Sinn bleibt.
+              „Im Frühling **baut** die **Amsel** ein **Nest** aus Halmen.“ Wer? die Amsel. Was passiert? Sie baut ein
+              Nest. Die drei Wörter reichen. Willst du auch wissen, woraus, markierst du „Halmen“ dazu. „Im“, „die“ und
+              „ein“ kannst du streichen: Der Sinn bleibt.
       - type: note
         title: Typischer Fehler
         blocks:
           - type: text
             text: Alles bunt anzustreichen. Wenn fast jedes Wort markiert ist, ist keines mehr wichtig.
+      - type: text
+        text: |
+          Das Werkzeug dazu heißt **Marker**. Er liegt im Lese-Werkzeugkasten: Hier siehst du, was du bisher darin hast.
+          „neu“ kommt auf dieser Seite dazu. Die **Schere** nutzt du auf der nächsten Seite. Das Fach „Nach dem Lesen“
+          füllt sich später.
       - type: vue-component
         component: WerkzeugkastenAnzeige
         props:
@@ -64,6 +71,7 @@ blocks:
           faecher: { data: faecher }
           stand: 2
           neu: neu
+          hilft: Hilft dir,
         nojs: |
           Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der
           Marker (wenige Wörter hervorheben) und die Schere (Text in Abschnitte teilen).
@@ -156,8 +164,9 @@ blocks:
           modus: woerter
           meldungen: &meldungen
             unbeantwortet: Tippe zuerst die Wörter an, die den Sinn tragen.
-            zuviel: Du hast viele Wörter markiert. Ein Schlüsselwort trägt den Sinn. Prüfe jedes mit der Streichprobe.
-            fehlt: "Es fehlen noch wichtige Wörter ({n}). Schau besonders in Satz {satz}: Wer tut etwas, und was passiert?"
+            zuviel: "Du hast {zahl} Wörter markiert, sinnvoll sind höchstens {max}. Prüfe jedes mit der Streichprobe."
+            verneinung: "In Satz {satz} steht ein Wort, das den Sinn umdreht. Lies den Satz nur mit deinen Wörtern: Stimmt er dann noch?"
+            fehlt: "Es fehlen noch wichtige Wörter ({n}). Schau besonders in Satz {satz}: Lies ihn nur mit deinen Wörtern. Weißt du dann, wer oder was gemeint ist und was passiert?"
             unnoetig: "„{wort}“ trägt hier nicht den Sinn. Sagt der Satz ohne dieses Wort noch dasselbe?"
             anzahl: Setze genau {m} Schnitte.
             grenze: "Der Schnitt nach Satz {satz} passt nicht. Worum geht es vor dem Strich, worum danach?"
@@ -174,7 +183,7 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: { woerter: ["0:4", "0:11", "1:4", "1:7", "2:4", "3:1", "3:3"], schnitte: [], titel: [] }
+              answer: { woerter: ["0:4", "0:11", "1:7", "2:4", "3:1", "3:3"], schnitte: [], titel: [] }
           rejected:
             - seed: 1
               answer: { woerter: ["0:0"], schnitte: [], titel: [] }

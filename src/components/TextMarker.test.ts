@@ -19,7 +19,8 @@ import {
 const texte = parse(texteRoh) as Text[];
 const meldungen = {
   unbeantwortet: "Los.",
-  zuviel: "ZUVIEL",
+  zuviel: "ZUVIEL {zahl} {max}",
+  verneinung: "VERNEINUNG {satz}",
   fehlt: "FEHLT {n} in {satz}",
   unnoetig: "UNNOETIG {wort}",
   anzahl: "ANZAHL {m}",
@@ -85,13 +86,21 @@ test("Markieren: erlaubte Wörter zählen nicht gegen die Lösung, ein weiteres 
   const erlaubt = alle.filter((w) => w.art === "erlaubt").map((w) => w.id);
   const sonst = alle.filter((w) => w.art === "").map((w) => w.id);
   const antwort = (woerter: string[]): Answer => ({ woerter, schnitte: [], titel: [] });
-  expect(check(task, antwort([...pflicht, ...erlaubt.slice(0, 3)]))).toBe(true);
+  expect(check(task, antwort([...pflicht, ...erlaubt.slice(0, 2)]))).toBe(true);
   // alles Erlaubte auf einmal ist zu viel: dann hebt nichts mehr hervor
   expect(check(task, antwort([...pflicht, ...erlaubt, ...sonst]))).toBe(false);
   expect(check(task, antwort([...pflicht, sonst[0]!]))).toBe(true);
   expect(check(task, antwort([...pflicht, sonst[0]!, sonst[1]!]))).toBe(false);
   expect(reason(task, antwort([...pflicht, sonst[0]!, sonst[1]!]), p)).toContain("UNNOETIG");
   expect(check(task, antwort(alle.map((w) => w.id)))).toBe(false);
-  expect(reason(task, antwort(alle.map((w) => w.id)), p)).toBe("ZUVIEL");
+  expect(reason(task, antwort(alle.map((w) => w.id)), p)).toContain("ZUVIEL");
   expect(reason(task, antwort(pflicht.slice(1)), p)).toContain("FEHLT 1");
+});
+
+test("ein fehlendes „nicht“ hat eine eigene Meldung", () => {
+  const p = props("fledermaus", "woerter");
+  const task = generate(1, p);
+  const alle = alleWoerter(textVon(p, "fledermaus"));
+  const ohne = alle.filter((w) => w.art === "pflicht" && !w.text.startsWith("nicht")).map((w) => w.id);
+  expect(reason(task, { woerter: ohne, schnitte: [], titel: [] }, p)).toContain("VERNEINUNG");
 });

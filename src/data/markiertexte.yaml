@@ -3,14 +3,14 @@
   titel: Der Igel im Winter
   saetze:
     - "Im ~Herbst~ ~frisst~ der *Igel* sehr viel und bildet eine ~dicke~ *Fettschicht*."
-    - "Dann ~baut~ er aus *Laub* ein ~dichtes~ *Nest*."
+    - "Dann ~baut~ er aus ~Laub~ ein ~dichtes~ *Nest*."
     - "Dort hält er ~monatelang~ *Winterschlaf*."
     - "Dabei *sinkt* seine *Körpertemperatur* stark, und sein ~Herz~ ~schlägt~ ganz ~langsam~."
 - id: fledermaus
   titel: Jäger in der Nacht
   saetze:
     - "*Fledermäuse* sind *nachtaktiv*: Am ~Tag~ ~schlafen~ sie ~kopfüber~ in einem ~Versteck~."
-    - "~Nachts~ ~jagen~ die Arten bei uns vor allem *Insekten*."
+    - "~Nachts~ ~jagen~ sie bei uns vor allem *Insekten*."
     - "Dabei stoßen sie sehr ~hohe~ *Rufe* aus, die ~Menschen~ *nicht* *hören*."
     - "Aus dem *Echo* ~erkennen~ sie, wo ein ~Hindernis~ oder eine ~Beute~ ist."
 - id: biene

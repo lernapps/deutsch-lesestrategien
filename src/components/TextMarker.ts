@@ -28,8 +28,10 @@ export interface Text {
 
 export interface Meldungen {
   unbeantwortet: string;
-  /** Zu viel markiert. */
+  /** Zu viel markiert, mit {zahl} Markierungen und {max}. */
   zuviel: string;
+  /** Ein „nicht“ oder „kein“ fehlt, mit {satz}. */
+  verneinung: string;
   /** {n} Zahl der fehlenden Wörter, {satz} erster Satz mit Lücke. */
   fehlt: string;
   /** {wort} ein markiertes Wort, das den Sinn nicht trägt. */
@@ -146,7 +148,7 @@ export function befund(text: Text, markiert: readonly string[]): Befund {
 export const SPIELRAUM = 1;
 
 /** Mehr als so viele Markierungen hebt nichts mehr hervor, auch wenn jede für sich erlaubt ist. */
-export const obergrenze = (pflicht: number) => 2 * pflicht + SPIELRAUM;
+export const obergrenze = (pflicht: number) => pflicht + 3;
 
 export function schnittePassen(text: Text, schnitte: readonly number[]): number | undefined {
   const sortiert = [...schnitte].sort((a, b) => a - b);
@@ -218,7 +220,11 @@ export function reason(task: Aufgabe, answer: Answer | undefined, props: Props, 
   if (teile.woerter) {
     const { fehlend, unnoetig } = befund(text, answer.woerter);
     const pflicht = alleWoerter(text).filter((w) => w.art === "pflicht").length;
-    if (unnoetig.length > Math.max(SPIELRAUM, 2) || answer.woerter.length > obergrenze(pflicht)) return m.zuviel;
+    if (unnoetig.length > Math.max(SPIELRAUM, 2) || answer.woerter.length > obergrenze(pflicht)) {
+      return fuellen(m.zuviel, { zahl: answer.woerter.length, max: obergrenze(pflicht) });
+    }
+    const nein = fehlend.find((w) => /^(nicht|kein\w*)$/i.test(nur(w.text)));
+    if (nein !== undefined) return fuellen(m.verneinung, { satz: Number(nein.id.split(":")[0]) + 1 });
     const erstes = fehlend[0];
     if (erstes !== undefined) {
       return fuellen(m.fehlt, { n: fehlend.length, satz: Number(erstes.id.split(":")[0]) + 1 });

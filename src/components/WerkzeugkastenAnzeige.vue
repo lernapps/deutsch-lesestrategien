@@ -24,6 +24,8 @@ const props = defineProps<{
   /** Bis zu diesem Kapitel sind die Werkzeuge gesammelt. */
   stand: number;
   neu: string;
+  /** Vor dem Zweck eines Werkzeugs, z. B. „Hilft dir,“. */
+  hilft: string;
 }>();
 
 const kasten = computed(() =>
@@ -41,7 +43,7 @@ const kasten = computed(() =>
         <li v-for="w in f.werkzeuge" :key="w.id" :class="{ 'wk-neu': w.ab === stand }">
           <span aria-hidden="true">{{ w.zeichen }}</span> <strong>{{ w.name }}</strong>
           <span v-if="w.ab === stand" class="wk-marke">{{ neu }}</span>
-          <br />{{ w.wozu }}
+          <br />{{ hilft }} {{ w.wozu }}.
         </li>
       </ul>
     </div>
