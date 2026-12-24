@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "markieren-und-gliedern/schluesselwoerter/",
+      "title": "Schlüsselwörter markieren",
+      "competencies": [
+        "markieren-und-gliedern"
+      ]
+    }
+  ]
+}
