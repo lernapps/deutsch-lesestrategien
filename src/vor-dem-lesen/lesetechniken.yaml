@@ -128,12 +128,12 @@ blocks:
         pairs:
           - left: "Ich will ein Thema für mein Referat finden."
             right: "Kapitelüberschriften und erste Sätze ansehen"
-          - left: "Ich suche den Preis einer Eintrittskarte."
-            right: "Nach Zahlen mit dem Eurozeichen Ausschau halten"
-          - left: "Ich baue ein Modell aus Pappe."
-            right: "Jeden Schritt lesen, bevor du schneidest"
-          - left: "Ich will wissen, ob ein Text von Vögeln handelt."
-            right: "Überschrift und Bilder anschauen"
+          - left: "Ich will wissen, was der Eintritt ins Museum kostet."
+            right: "Nach Zahlen und dem Zeichen € Ausschau halten"
+          - left: "Ich will ein Regal zusammenbauen."
+            right: "Satz für Satz lesen und jeden Schritt verstehen"
+          - left: "Ich will wissen, wie oft „Amsel“ im Text steht."
+            right: "Mit den Augen nur nach diesem einen Wort springen"
         explanation: "Jedes Ziel verlangt eine andere Art zu lesen."
       - type: single-choice
         id: lt-nur

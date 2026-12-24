@@ -46,12 +46,12 @@ blocks:
         term: Erwartung
         explanation: "Deine Vermutung, was im Text stehen wird. Sie muss nicht stimmen."
       - type: example
-        title: "Beispiel: Kraken"
+        title: "Beispiel: ein Text über Vulkane"
         blocks:
           - type: text
             text: |
-              Leseziel: „Ich will wissen, wie die Farbe wechselt.“ Vorwissen: „Kraken leben im Meer und haben
-              acht Arme.“ Erwartung: „Der Text erklärt wohl etwas in der Haut.“
+              Leseziel: „Ich will wissen, wie ein Ausbruch entsteht.“ Vorwissen: „Lava ist sehr heiß.“
+              Erwartung: „Der Text erklärt wohl, was im Berg passiert.“
       - type: note
         title: "Typischer Fehler"
         blocks:
@@ -172,7 +172,7 @@ blocks:
             source: /vor-dem-lesen/leseziel/#regel
           - text: "Das Vorwissen nennt etwas, das du wirklich schon weißt."
             source: /vor-dem-lesen/leseziel/#regel
-          - text: "Die Erwartung ist als Vermutung formuliert (vielleicht, wohl, sicher)."
+          - text: "Die Erwartung ist als Vermutung formuliert (vielleicht, wohl, ich vermute)."
             source: /vor-dem-lesen/leseziel/#regel
           - text: "Drei ganze Sätze."
             kind: form

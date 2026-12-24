@@ -113,9 +113,7 @@ blocks:
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
-            aussageFalsch:
-              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
-              Diagramm sie nicht."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
         examples:
           accepted:
             - seed: 1
@@ -151,9 +149,7 @@ blocks:
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
-            aussageFalsch:
-              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
-              Diagramm sie nicht."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
         examples:
           accepted:
             - seed: 1
@@ -163,22 +159,22 @@ blocks:
               answer: Zoo
       - type: single-choice
         id: sb-zweck
-        text: "Du willst zeigen, wie viel Prozent der Klasse welches Haustier haben und dass alles zusammen die ganze
-          Klasse ergibt. Was passt am besten?"
+        text: "Du willst auf einen Blick vergleichen, wie viele Kinder Hunde, Katzen oder Fische haben. Was eignet sich
+          am besten?"
         options:
-          - text: "ein Kreisdiagramm"
+          - text: "ein Säulendiagramm mit einer Säule je Tier"
             correct: true
-            info: "Der Kreis zeigt Anteile an einem Ganzen."
-          - text: "eine Zeichnung eines Hundes"
+            info: "Die Höhen nebeneinander zeigen sofort, wo mehr ist."
+          - text: "eine lange Liste mit allen Kindernamen"
             correct: false
-            info: "Ein Bild nennt keine Zahlen."
-          - text: "ein Text ohne Zahlen"
+            info: "Dann müsstest du selbst zählen."
+          - text: "ein einziger Satz ohne Zahlen"
             correct: false
-            info: "Anteile brauchen Zahlen oder eine Zeichnung der Anteile."
-          - text: "eine Liste der Namen"
+            info: "Vergleichen braucht Zahlen oder Höhen."
+          - text: "ein Foto von einem der Haustiere"
             correct: false
-            info: "Die Namen zeigen keine Anteile."
-        explanation: "Jede Darstellung hat ihre Stärke: Säulen vergleichen, Kreise zeigen Anteile."
+            info: "Ein Foto zeigt nicht, wie viele es sind."
+        explanation: "Vergleichen ist die Stärke von Säulen."
       - type: text
         text: |
           Du liest Säulen und Balken. Als Nächstes kommt der Kreis.

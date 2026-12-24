@@ -8,15 +8,11 @@ licence: CC-BY-4.0
 
 Das Eichhörnchen: Kletterer mit Vorratslager
 
-Wo es wohnt
-Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im
-Baum baut es sein Nest, den Kobel.
+WO ES WOHNT
+Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel.
 
-Was es frisst
-Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und
-Kastanien.
+WAS ES FRISST
+Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien.
 
-Durch den Winter
-Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im
-Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit
-dem Geruchssinn wieder, sogar unter Schnee.
+DURCH DEN WINTER
+Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee.

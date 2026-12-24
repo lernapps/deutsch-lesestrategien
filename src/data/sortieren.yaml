@@ -22,7 +22,7 @@
     - {
         id: e1,
         fach: erwartung,
-        text: "Sicher erklärt der Text, was in der Haut passiert.",
+        text: "Ich vermute, der Text erklärt, was in der Haut passiert.",
         hinweis: "Geht es um das, was im Text noch kommt?",
       }
     - {
@@ -247,9 +247,9 @@
 - id: bauteile
   auftrag: Ein Sachtext hat Bauteile. Wozu dient jeder?
   faecher:
-    - { id: suche, name: Zum Finden }
-    - { id: bild, name: Zum Bild }
-    - { id: zusatz, name: Zusatz am Rand }
+    - { id: suche, name: Hilft beim Finden }
+    - { id: bild, name: Gehört zum Bild }
+    - { id: zusatz, name: Extra neben dem Haupttext }
   karten:
     - { id: s1, fach: suche, text: "Überschrift", hinweis: "Hilft dieses Teil beim Auffinden eines Themas?" }
     - {
@@ -258,9 +258,8 @@
         text: "Zwischenüberschrift",
         hinweis: "Hilft dieses Teil beim Auffinden eines Abschnitts?",
       }
-    - { id: s3, fach: suche, text: "Inhaltsverzeichnis", hinweis: "Wofür blätterst du es auf?" }
     - { id: p1, fach: bild, text: "Bildunterschrift", hinweis: "Worunter steht es?" }
-    - { id: p2, fach: bild, text: "Foto mit Pfeilen und Namen", hinweis: "Zeigt es etwas oder erklärt es den Text?" }
+    - { id: p2, fach: bild, text: "Ein Foto von einem Igel", hinweis: "Zeigt es etwas oder erklärt es den Text?" }
     - { id: q1, fach: zusatz, text: "Kasten „Wusstest du?“", hinweis: "Gehört das zum Haupttext?" }
     - id: g9
       fach: zusatz

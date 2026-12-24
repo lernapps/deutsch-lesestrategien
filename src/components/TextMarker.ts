@@ -148,7 +148,7 @@ export function befund(text: Text, markiert: readonly string[]): Befund {
 export const SPIELRAUM = 1;
 
 /** Mehr als so viele Markierungen hebt nichts mehr hervor, auch wenn jede für sich erlaubt ist. */
-export const obergrenze = (pflicht: number) => pflicht + 3;
+export const obergrenze = (pflicht: number) => pflicht + 4;
 
 export function schnittePassen(text: Text, schnitte: readonly number[]): number | undefined {
   const sortiert = [...schnitte].sort((a, b) => a - b);

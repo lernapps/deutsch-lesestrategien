@@ -15,8 +15,8 @@ blocks:
           Ein Kreis zeigt das Ganze. Jedes Stück ist ein Anteil davon.
       - type: single-choice
         id: kd-einstieg
-        text: "Ein Kreis hat drei Stücke: eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß.
-          Welcher Anteil hat jedes der beiden kleinen Stücke?"
+        text: "Ein Kreis hat drei Stücke: Eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß.
+          Welchen Anteil hat jedes der beiden kleinen Stücke?"
         options:
           - text: "die Hälfte"
             correct: false
@@ -27,9 +27,9 @@ blocks:
           - text: "ein Drittel"
             correct: false
             info: "Drittel gäbe es nur, wenn alle drei gleich groß wären."
-          - text: "man kann es nicht sagen"
+          - text: "das Ganze"
             correct: false
-            info: "Aus „halb“ und „gleich groß“ folgt der Anteil."
+            info: "Das Ganze ist der ganze Kreis, nicht ein Stück davon."
         explanation: "Alle Stücke zusammen ergeben den ganzen Kreis."
   - type: section
     id: regel
@@ -44,7 +44,8 @@ blocks:
           - type: text
             text: |
               Halber Kreis: die Hälfte. Rechter Winkel am Mittelpunkt: ein Viertel. Größer als halb: mehr als
-              die Hälfte.
+              die Hälfte. Manchmal stehen Anteile in **Prozent**, das heißt „von hundert“: 50 Prozent sind die
+              Hälfte, 25 Prozent ein Viertel.
       - type: note
         title: "Typischer Fehler"
         blocks:
@@ -114,16 +115,14 @@ blocks:
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
-            aussageFalsch:
-              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
-              Diagramm sie nicht."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
         examples:
           accepted:
             - seed: 1
-              answer: weniger
+              answer: haelfte
           rejected:
             - seed: 1
-              answer: haelfte
+              answer: viertel
       - type: vue-component
         id: kd-aussage
         component: DiagrammLeser
@@ -152,9 +151,7 @@ blocks:
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
-            aussageFalsch:
-              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
-              Diagramm sie nicht."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
         examples:
           accepted:
             - seed: 1

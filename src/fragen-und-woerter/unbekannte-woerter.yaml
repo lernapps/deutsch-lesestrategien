@@ -39,8 +39,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Satz:** „Er trug eine Joppe, eine kurze Jacke.“ **Wortbausteine:** „nachtaktiv“ ist „Nacht“ und
-              „aktiv“: nachts wach. **Wörterbuch:** „Gezeiten“ sind Ebbe und Flut.
+              **Satz:** „Er schnürte seinen Tornister, den Ranzen für den Rücken.“ **Wortbausteine:**
+              „nachtaktiv“ ist „Nacht“ und „aktiv“: nachts wach. **Wörterbuch:** „Biotop“ bedeutet Lebensraum.
       - type: note
         title: "Typischer Fehler"
         blocks:

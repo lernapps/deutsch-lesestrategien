@@ -13,6 +13,9 @@ blocks:
       - type: text
         text: |
           Lies den Sachtext. Du musst noch nichts behalten.
+      - type: text
+        text: |
+          Du darfst im Text markieren, musst aber nicht.
       - type: vue-component
         id: if-lesen
         component: TextReader

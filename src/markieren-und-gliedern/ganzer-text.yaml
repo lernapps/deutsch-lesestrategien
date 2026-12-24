@@ -146,21 +146,21 @@ blocks:
                   - Tarnung durch Farbe
       - type: single-choice
         id: gt-ueber
-        text: "Ein Abschnitt erzählt, dass Regenwürmer keine Lunge haben, durch die Haut atmen und nicht austrocknen
-          dürfen. Welche Überschrift passt?"
+        text: "Ein Abschnitt erzählt, dass der Biber in einer Burg wohnt, dass ihr Eingang unter Wasser liegt und dass
+          er Dämme baut. Welche Überschrift passt?"
         options:
-          - text: "Wo der Regenwurm wohnt"
+          - text: "Was der Biber frisst"
             correct: false
-            info: "Der Wohnort kommt in diesen Sätzen nicht vor."
-          - text: "So atmet der Regenwurm"
+            info: "Vom Fressen ist in diesen Sätzen keine Rede."
+          - text: "Wohnen und Bauen"
             correct: true
-            info: "Alle drei Aussagen drehen sich ums Atmen."
-          - text: "Die Lunge"
+            info: "Alle drei Aussagen handeln von seinem Zuhause und seinen Bauten."
+          - text: "Der Eingang"
             correct: false
-            info: "Der Wurm hat keine Lunge, und es geht um mehr."
-          - text: "Gefahren für Tiere"
+            info: "Zu eng: Burg und Dämme fehlen."
+          - text: "Tiere am Wasser"
             correct: false
-            info: "Zu weit: Es geht um den Regenwurm und seine Haut."
+            info: "Zu weit: Es geht nur um den Biber."
         explanation: "Die Überschrift nennt, was alle Sätze verbindet."
       - type: vue-component
         id: gt-wurm

@@ -107,7 +107,7 @@ blocks:
             aussage: "Stimmt das? {a}"
             stimmt: Stimmt
             stimmtNicht: Stimmt nicht
-            nichts: Dazu sagt das Diagramm nichts
+            nichts: Dazu sagt die Tabelle nichts
             haelfte: genau die Hälfte
             viertel: genau ein Viertel
             mehrAlsHaelfte: mehr als die Hälfte
@@ -119,9 +119,7 @@ blocks:
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
-            aussageFalsch:
-              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
-              Diagramm sie nicht."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
         examples:
           accepted:
             - seed: 1
@@ -157,9 +155,7 @@ blocks:
             extremFalsch: "Vergleiche alle Angaben, nicht nur die ersten."
             anteilFalsch: "Vergleiche das Stück mit dem ganzen Kreis: die Hälfte ist ein halber Kreis, ein Viertel ein
               rechter Winkel."
-            aussageFalsch:
-              "Steht die Aussage in den Zahlen? Wenn sie nach dem Grund oder nach Geschmack fragt, zeigt das
-              Diagramm sie nicht."
+            aussageFalsch: "Prüfe: Kannst du den Satz allein mit den Zahlen belegen oder widerlegen?"
         examples:
           accepted:
             - seed: 1

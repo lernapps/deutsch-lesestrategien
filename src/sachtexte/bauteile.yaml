@@ -12,8 +12,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Stell dir eine Buchseite über Igel vor: oben groß „Der Igel“, darunter kleinere Titel, ein Foto und
-          ein farbiger Kasten.
+          Stell dir eine Buchseite über Igel vor: oben die Überschrift, darunter Zwischenüberschriften, ein Foto und ein Kasten.
       - type: note
         title: Der Igel
         blocks:
@@ -26,6 +25,8 @@ blocks:
               **Zu Hause**
 
               Am Tag schläft der Igel in einem Nest aus Laub.
+
+              [Hier steht ein Foto.]
 
               *Ein Igel sucht im Gras nach Käfern.*
       - type: note
@@ -122,21 +123,21 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                s2: suche
-                q1: zusatz
+                s1: suche
                 g9: zusatz
-                p2: bild
-                s3: suche
+                q1: zusatz
+                s2: suche
                 p1: bild
+                p2: bild
           rejected:
             - seed: 1
               answer:
-                s2: zusatz
-                q1: zusatz
+                s1: zusatz
                 g9: zusatz
-                p2: bild
-                s3: suche
+                q1: zusatz
+                s2: suche
                 p1: bild
+                p2: bild
       - type: matching
         id: bt-zweck
         text: "Was verrät dir welches Bauteil?"

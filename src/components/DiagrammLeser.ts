@@ -112,8 +112,8 @@ const zahlOderText = (v: number) => String(v);
 export function anteilArt(prozent: number): "viertel" | "haelfte" | "mehr" | "weniger" | "zwischen" {
   if (prozent === 50) return "haelfte";
   if (prozent === 25) return "viertel";
-  if (prozent > 50) return "mehr";
-  if (prozent < 25) return "weniger";
+  if (prozent >= 60) return "mehr";
+  if (prozent <= 15) return "weniger";
   return "zwischen";
 }
 

@@ -15,7 +15,7 @@ const props = defineProps<{
 
 const id = useId();
 const hoechstens = computed(() => Math.max(24, ...props.werte));
-const achse = computed(() => Array.from({ length: Math.floor(hoechstens.value / 4) + 1 }, (_, i) => i * 4));
+const achse = computed(() => Array.from({ length: Math.floor(hoechstens.value / 2) + 1 }, (_, i) => i * 2));
 const linien = computed(() => Array.from({ length: Math.floor(hoechstens.value / 2) + 1 }, (_, i) => i * 2));
 
 const BREITE = 320;

@@ -13,6 +13,9 @@ blocks:
       - type: text
         text: |
           Auf dieser Seite fragst du den Text. Lies zuerst.
+      - type: text
+        text: |
+          Du darfst im Text markieren, musst aber nicht.
       - type: vue-component
         id: fr-lesen
         component: TextReader
@@ -50,12 +53,12 @@ blocks:
         term: W-Frage
         explanation: "Eine Frage, die mit Wer, Was, Wann, Wo, Warum, Wie, Womit oder Woraus beginnt."
       - type: example
-        title: "Beispiel"
+        title: "Beispiel: ein Text über Amseln"
         blocks:
           - type: text
             text: |
-              An **einer** Stelle: „Wo liegt der Eingang der Burg?“ An **mehreren** Stellen: „Was erfährst du
-              über den Körper?“ **Nicht** im Text: „Wie schwer ist ein Biber?“
+              An **einer** Stelle: „Wann schlüpfen die Küken?“ An **mehreren** Stellen: „Was frisst die Amsel
+              alles?“ **Nicht** im Text: „Wie alt wird sie?“
       - type: note
         title: "Typischer Fehler"
         blocks:

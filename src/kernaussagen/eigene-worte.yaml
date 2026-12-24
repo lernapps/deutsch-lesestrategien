@@ -21,7 +21,7 @@ blocks:
           - text: "Im Herbst verstecken Eichhörnchen viele Nüsse."
             correct: false
             info: "Das ist abgeschrieben."
-          - text: "Eichhörnchen legen sich vor dem Winter Nussverstecke an."
+          - text: "Eichhörnchen bringen im Herbst eine Menge Nüsse in Verstecke."
             correct: true
             info: "Neue Wörter, gleicher Sinn."
           - text: "Eichhörnchen verstecken im Herbst alle Nüsse."
