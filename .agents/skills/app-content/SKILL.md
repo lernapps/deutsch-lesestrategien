@@ -33,13 +33,13 @@ Einheiten-App `subject: deutsch`. Stränge: `lesen` (Kapitel 1–4), `texte-medi
 
 ## Exercise patterns
 
-Komponenten in `src/components/` (Herkunft im Dateikopf). `Werkzeugkasten` und `WerkzeugkastenAnzeige` werden hier zuerst gebaut; `TextMarker`, `DiagrammLeser`, `DiagrammAnzeige` sind eigene; `Sortieren` und `Zufall` sind aus lernapps/deutsch-schreiben-planen-beschreiben (b8595fc) kopiert; `TextReader` und `MarkingExercise` sind K-16-Hüllen aus deutsch-maerchen-fabeln-sagen. Daten in `src/data/`, Texte für Kinder kommen über Props.
+Komponenten in `src/components/` (Herkunft im Dateikopf). `Werkzeugkasten` und `WerkzeugkastenAnzeige` werden hier zuerst gebaut; `TextMarker`, `DiagrammLeser`, `DiagrammAnsicht` sind eigene; `Sortieren` und `Zufall` sind aus lernapps/deutsch-schreiben-planen-beschreiben (b8595fc) kopiert; `TextReader` und `MarkingExercise` sind K-16-Hüllen aus deutsch-maerchen-fabeln-sagen. Daten in `src/data/`, Texte für Kinder kommen über Props.
 
 - Werkzeug wählen: `Werkzeugkasten`, Aufgaben `src/data/leseauftraege.yaml`, Werkzeuge `src/data/werkzeuge.yaml` (Feld `ab`: Kapitel, ab dem das Werkzeug im Kasten liegt).
 - Markieren und Gliedern: `TextMarker`, Daten `src/data/markiertexte.yaml`: im Satz `*Pflichtwort*` und `~erlaubtes Wort~`, `grenzen` (Schnitt nach Satz n, mit erlaubten Nachbarstellen), je Abschnitt `titel` (richtig, zwei schwächere). Spielraum: ein weiteres Wort. Nichts vormarkiert.
 - Stelle zeigen: `MarkingExercise` (Zitate); ganzen Text lesen: `TextReader`. Auftrag nennt nur das Merkmal.
 - Zuordnen: `Sortieren` (Daten `src/data/sortieren.yaml`, Runde je Übung).
-- Diagramme: `DiagrammLeser`, `DiagrammAnzeige`, Daten `src/data/diagramm-themen.yaml` (ausgedacht, so gekennzeichnet).
+- Diagramme: `DiagrammLeser` mit `DiagrammAnsicht` (Zeichnung), Daten `src/data/diagramm-themen.yaml` (ausgedacht, so gekennzeichnet).
 - Feste Fragen: Ablenker aus demselben Text oder Satz, etwa gleich lang, immer gleich viele Optionen. Die Runtime mischt `single-choice` fest nach der `id`; `src/components/Zufall.test.ts` prüft, dass die richtige Option an allen Plätzen steht.
 - Rückmeldung sagt warum (Probe oder Fehlertyp) und verrät die Lösung nicht.
 

@@ -217,12 +217,12 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen 15 Seiten folgen diesem Muster. Kleinigkeit: „neu“ nur beim Werkzeug dieser Seite (nicht bei der Schere).
-- [ ] Kapitel 1 vor-dem-lesen (leseziel, lesetechniken, techniken-anwenden) mit Zuordnen und K-16-Hüllen
-- [ ] Kapitel 2 Rest: sinnabschnitte, ganzer-text
-- [ ] Kapitel 3 fragen-und-woerter mit Wiederholungsseite
-- [ ] Kapitel 4 kernaussagen
-- [ ] Kapitel 5 sachtexte
-- [ ] Kapitel 6 diagramme mit DiagrammLeser und DiagrammAnzeige
+- [x] Kapitel 1 vor-dem-lesen (leseziel, lesetechniken, techniken-anwenden) mit Zuordnen und K-16-Hüllen
+- [x] Kapitel 2 Rest: sinnabschnitte, ganzer-text
+- [x] Kapitel 3 fragen-und-woerter mit Wiederholungsseite
+- [x] Kapitel 4 kernaussagen
+- [x] Kapitel 5 sachtexte
+- [x] Kapitel 6 diagramme mit DiagrammLeser und DiagrammAnzeige
 - [ ] Fakten aller Übungstexte und Worterklärungen an Quellen prüfen
 - [ ] Prüfer: Kind Klasse 5-6 und Fach Deutsch; danach Fable-Prüfer; Funde beheben
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
