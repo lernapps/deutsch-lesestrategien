@@ -73,7 +73,7 @@ Das Werkzeug dazu heißt **Marker**. Er liegt im Lese-Werkzeugkasten: Hier siehs
 „neu“ kommt auf dieser Seite dazu. Die **Schere** nutzt du auf der nächsten Seite. Das Fach „Nach dem Lesen“
 füllt sich später.
 
-Interaktiv: Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der Marker (wenige Wörter hervorheben) und die Schere (Text in Abschnitte teilen).
+Interaktiv: Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der Marker (wenige Wörter hervorheben), außerdem die Schere (Text in Abschnitte teilen).
 
 ### Übung
 
