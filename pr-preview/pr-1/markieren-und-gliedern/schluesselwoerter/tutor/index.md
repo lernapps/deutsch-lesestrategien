@@ -70,10 +70,10 @@ Nest. Die drei Wörter reichen. Willst du auch wissen, woraus, markierst du „H
 Alles bunt anzustreichen. Wenn fast jedes Wort markiert ist, ist keines mehr wichtig.
 
 Das Werkzeug dazu heißt **Marker**. Er liegt im Lese-Werkzeugkasten: Hier siehst du, was du bisher darin hast.
-„neu“ kommt auf dieser Seite dazu. Die **Schere** nutzt du auf der nächsten Seite. Das Fach „Nach dem Lesen“
+„neu“ kommt auf dieser Seite dazu. Das Fach „Nach dem Lesen“
 füllt sich später.
 
-Interaktiv: Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der Marker (wenige Wörter hervorheben), außerdem die Schere (Text in Abschnitte teilen).
+Interaktiv: Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der Marker (wenige Wörter hervorheben).
 
 ### Übung
 
@@ -87,7 +87,7 @@ Interaktiv: Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartun
 
 - Aufgabe `sw-markieren` (unten)
 
-Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du einen Text mit der Schere in Abschnitte.
+Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du einen Text in Abschnitte.
 
 ### Aufgabe sw-drei-markierungen
 
@@ -111,18 +111,16 @@ Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du e
   - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
 - Link zu Nummer n: `../?sw-werkzeug=n&via=tutor#sw-werkzeug`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
-  - Nr. 2: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
-  - Nr. 3: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
-  - Nr. 4: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
-  - Nr. 5: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
-  - Nr. 6: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
-  - Nr. 7: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
-  - Nr. 8: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
-  - Nr. 9: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
-  - Nr. 10: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
-  - Nr. 11: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
-  - Nr. 12: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
+  - Nr. 1: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Marker
+  - Nr. 2: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Leseziel
+  - Nr. 3: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Vorwissen
+  - Nr. 4: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Lesetechnik
+  - Nr. 5: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Marker
+  - Nr. 6: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Lesetechnik
+  - Nr. 7: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Leseziel
+  - Nr. 8: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Erwartung
+  - Nr. 9: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Erwartung
+  - Nr. 10: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Vorwissen
 
 ### Aufgabe sw-keine
 

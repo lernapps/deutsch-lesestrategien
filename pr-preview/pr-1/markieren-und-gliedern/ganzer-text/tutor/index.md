@@ -98,12 +98,12 @@ Du hast das Fach „Beim Lesen“ zur Hälfte gefüllt. Als Nächstes stellst du
   - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
 - Link zu Nummer n: `../?gt-werkzeug=n&via=tutor#gt-werkzeug`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
+  - Nr. 1: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
   - Nr. 2: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
-  - Nr. 3: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
-  - Nr. 4: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
-  - Nr. 5: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
-  - Nr. 6: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
+  - Nr. 3: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
+  - Nr. 4: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
+  - Nr. 5: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
+  - Nr. 6: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
   - Nr. 7: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
   - Nr. 8: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
   - Nr. 9: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
@@ -220,7 +220,7 @@ Du hast das Fach „Beim Lesen“ zur Hälfte gefüllt. Als Nächstes stellst du
 
 ### Aufgabe gt-offen
 
-- Aufgabe: Lies: „Frösche legen im Frühling Eier ins Wasser. Aus den Eiern schlüpfen Kaulquappen. Nach einigen Wochen wachsen ihnen Beine. Der erwachsene Frosch geht an Land. Er fängt mit seiner klebrigen Zunge Fliegen.“ Teile den Text in zwei Sinnabschnitte, gib jedem eine Überschrift und nenne je zwei Schlüsselwörter.
+- Aufgabe: Lies: „Frösche legen im Frühling Eier ins Wasser. Aus den Eiern schlüpfen Kaulquappen. Nach einigen Wochen wachsen ihnen Beine. Der erwachsene Frosch geht an Land. Er frisst Fliegen und andere Insekten.“ Teile den Text in zwei Sinnabschnitte, gib jedem eine Überschrift und nenne je zwei Schlüsselwörter.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Der Schnitt liegt dort, wo es nicht mehr um das Heranwachsen geht. Quelle: [/markieren-und-gliedern/sinnabschnitte/#regel](../../../markieren-und-gliedern/sinnabschnitte/#regel)
