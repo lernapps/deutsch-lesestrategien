@@ -154,7 +154,6 @@ function ueberschrift(k: number, wahl: string): void {
 }
 .tm-wort {
   min-height: 2.75rem;
-  min-width: 2.75rem;
   padding: 0 0.3rem;
   border: 2px solid transparent;
   border-radius: 0.3rem;

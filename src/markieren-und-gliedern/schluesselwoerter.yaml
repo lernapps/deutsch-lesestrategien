@@ -14,24 +14,25 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ich kann in einem Text die Wörter markieren, die den Sinn tragen. Fettgedruckt ist, was jemand markiert hat.
+          Ich kann in einem Text die Wörter markieren, die den Sinn tragen. Probiere es vorab: Jemand hat in diesem Satz
+          Wörter markiert. „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz herum.“
       - type: single-choice
         id: sw-drei-markierungen
-        text: Welche Markierung hilft dir morgen am besten, wenn du nur noch die fetten Wörter liest?
+        text: Welche Markierung hilft dir morgen am besten, wenn du nur noch die markierten Wörter liest?
         options:
-          - text: "**Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz herum.**"
+          - text: Die, Eule, jagt, nachts, und, dreht, dabei, ihren, Kopf, fast
             correct: false
-            info: Alles ist markiert. So fällt nichts mehr auf.
-          - text: "Die **Eule** jagt **nachts** und dreht dabei ihren **Kopf** fast ganz herum."
+            info: Fast alles ist markiert. So fällt nichts mehr auf.
+          - text: Eule, jagt, nachts, dreht, Kopf
             correct: true
-            info: "Die fetten Wörter sagen, wer handelt, wann und womit: genug, um dich zu erinnern."
-          - text: "Die Eule jagt nachts und dreht **dabei** ihren Kopf **fast** ganz herum."
+            info: "Diese Wörter sagen, wer etwas tut, wann und was: genug, um dich zu erinnern."
+          - text: dabei, ihren, fast, ganz
             correct: false
-            info: "„Dabei“ und „fast“ sagen allein nichts. Von der Eule erfährst du so nichts."
-          - text: "Die Eule jagt nachts und **dreht** dabei ihren Kopf fast ganz herum."
+            info: Diese Wörter sagen allein nichts. Von der Eule erfährst du so nichts.
+          - text: dreht
             correct: false
             info: Ein einzelnes Wort ist zu wenig. Wer dreht sich, und wann?
-        explanation: Gut markiert ist wenig und inhaltsreich. Die fetten Wörter allein sollen dich an den Sinn erinnern.
+        explanation: Gut markiert ist wenig und inhaltsreich. Die markierten Wörter allein sollen dich an den Sinn erinnern.
   - type: section
     id: regel
     title: So findest du Schlüsselwörter
