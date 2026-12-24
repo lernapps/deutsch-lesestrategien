@@ -23,7 +23,7 @@
   werkzeug: erwartung
   hinweis: Fragst du nach dem, was du weißt, oder nach dem, was der Text bringen wird?
 - id: technik-museum
-  auftrag: Du willst in einer langen Seite nur wissen, wann das Museum öffnet.
+  auftrag: Du willst auf einer langen Seite nur wissen, wann das Museum öffnet.
   werkzeug: technik
   hinweis: Musst du alles genau lesen, um eine einzelne Angabe zu finden?
 - id: technik-ueberblick

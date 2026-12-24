@@ -20,18 +20,18 @@ blocks:
         id: sw-drei-markierungen
         text: Welche Markierung hilft dir morgen am besten, wenn du nur noch die markierten Wörter liest?
         options:
-          - text: Die, Eule, jagt, nachts, und, dreht, dabei, ihren, Kopf, fast
+          - text: Die, Eule, jagt, nachts, und, dreht, ihren, Kopf
             correct: false
             info: Fast alles ist markiert. So fällt nichts mehr auf.
           - text: Eule, jagt, nachts, dreht, Kopf
             correct: true
             info: "Diese Wörter sagen, wer etwas tut, wann und was: genug, um dich zu erinnern."
-          - text: dabei, ihren, fast, ganz
+          - text: Eule, nachts, dabei, fast, ganz
             correct: false
-            info: Diese Wörter sagen allein nichts. Von der Eule erfährst du so nichts.
-          - text: dreht
+            info: "„Dabei“, „fast“ und „ganz“ sagen allein nichts, und was die Eule tut, fehlt."
+          - text: jagt, dreht, fast, herum
             correct: false
-            info: Ein einzelnes Wort ist zu wenig. Wer dreht sich, und wann?
+            info: Hier fehlt, wer das tut. Wer dreht was, und wann?
         explanation: Gut markiert ist wenig und inhaltsreich. Die markierten Wörter allein sollen dich an den Sinn erinnern.
   - type: section
     id: regel
@@ -39,11 +39,12 @@ blocks:
     blocks:
       - type: definition
         term: Schlüsselwort
-        explanation: Ein Wort, das den Sinn eines Satzes trägt. Ohne dieses Wort verstehst du nicht mehr, worum es geht.
+        explanation: Ein Wort, das zum Wichtigsten eines Satzes gehört. Ohne dieses Wort fehlt dir etwas Wichtiges.
       - type: text
         text: |
-          Markiere nur wenige Wörter. Bei jedem Wort hilft die **Streichprobe**: Streiche es in Gedanken. Sagt der Satz
-          noch dasselbe? Dann ist es kein Schlüsselwort.
+          Markiere nur wenige Wörter. Bei jedem Wort hilft die **Streichprobe**: Streiche es in Gedanken. Weißt du ohne
+          das Wort noch, was das Wichtige ist? Dann ist es kein Schlüsselwort. Ein „nicht“ oder „kein“ markierst du immer
+          mit, denn es dreht den Sinn um.
       - type: example
         title: Beispiel
         blocks:
@@ -90,22 +91,62 @@ blocks:
             - seed: 1
               answer: marker
       - type: single-choice
-        id: sw-streichprobe
-        text: "Satz: „Der Biber fällt mit seinen scharfen Zähnen sogar dicke Bäume.“ Welches Wort kannst du streichen, ohne dass der Sinn sich ändert?"
+        id: sw-keine
+        text: "„Igel halten keine Winterruhe, sondern Winterschlaf.“ Mia streicht „keine“, weil es so klein ist. Was stimmt?"
         options:
-          - text: Zähnen
+          - text: Mia hat recht, kleine Wörter sind nie Schlüsselwörter.
             correct: false
-            info: Ohne „Zähnen“ weißt du nicht mehr, womit der Biber die Bäume fällt.
-          - text: Bäume
-            correct: false
-            info: Ohne „Bäume“ weißt du nicht mehr, was er fällt.
-          - text: sogar
+            info: Die Länge eines Wortes zählt nicht. Es zählt, was fehlt, wenn du es streichst.
+          - text: Ohne „keine“ liest du, dass Igel Winterruhe halten.
             correct: true
-            info: "„Sogar“ zeigt nur Erstaunen. Der Biber fällt die Bäume auch ohne das Wort."
-          - text: fällt
+            info: "„Keine“ dreht den Sinn um: Ohne das Wort steht da das Gegenteil."
+          - text: Mia sollte lieber „Winterschlaf“ streichen.
             correct: false
-            info: Ohne „fällt“ fehlt, was der Biber tut.
-        explanation: "Die Streichprobe: Was du weglassen kannst, ohne dass der Sinn fehlt, markierst du nicht."
+            info: Ohne „Winterschlaf“ weißt du nicht, was Igel stattdessen tun.
+          - text: "„Keine“ und „sondern“ kann sie beide streichen."
+            correct: false
+            info: Ohne „keine“ steht nur noch da, dass Igel Winterruhe halten. Das ist falsch.
+        explanation: Verneinungen wie „nicht“ und „kein“ markierst du immer mit.
+      - type: multiple-choice
+        id: sw-wann
+        text: "„Im Herbst frisst der Igel viel, im Winter schläft er in seinem Laubnest.“ Ava will wissen, wann der Igel was tut. Welche Wörter markiert sie?"
+        options:
+          - text: Herbst
+            correct: true
+            info: Das sagt, wann.
+          - text: frisst
+            correct: true
+            info: Das sagt, was er im Herbst tut.
+          - text: Laubnest
+            correct: false
+            info: Das sagt, wo er schläft. Danach fragt Ava nicht.
+          - text: Winter
+            correct: true
+            info: Das sagt, wann.
+          - text: schläft
+            correct: true
+            info: Das sagt, was er im Winter tut.
+          - text: viel
+            correct: false
+            info: Ohne „viel“ weißt du trotzdem, wann er was tut.
+        explanation: Dein Leseziel entscheidet mit, welche Wörter wichtig sind.
+      - type: single-choice
+        id: sw-tim
+        text: "Satz: „Fledermäuse stoßen Rufe aus, die Menschen nicht hören.“ Tim markiert: Fledermäuse, Rufe, Menschen, hören. Morgen liest er nur diese Wörter. Was passiert?"
+        options:
+          - text: Er denkt, Menschen hören die Rufe.
+            correct: true
+            info: "Es fehlt „nicht“. Die markierten Wörter erzählen dann das Gegenteil."
+          - text: Er weiß nicht mehr, welches Tier ruft.
+            correct: false
+            info: "„Fledermäuse“ ist markiert, das Tier weiß er also noch."
+          - text: Er weiß alles, denn vier Wörter reichen.
+            correct: false
+            info: Lies die vier Wörter allein. Was behaupten sie über Menschen?
+          - text: Er denkt, die Menschen rufen die Fledermäuse.
+            correct: false
+            info: Er weiß noch, dass die Rufe zu den Fledermäusen gehören. Etwas anderes fehlt ihm.
+        explanation: Prüfe deine Markierungen, indem du sie allein liest. Stimmt das, was sie sagen?
       - type: vue-component
         id: sw-markieren
         component: TextMarker
@@ -133,29 +174,9 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: { woerter: ["0:4", "0:11", "1:4", "1:7", "2:4", "3:3"], schnitte: [], titel: [] }
+              answer: { woerter: ["0:4", "0:11", "1:4", "1:7", "2:4", "3:1", "3:3"], schnitte: [], titel: [] }
           rejected:
             - seed: 1
               answer: { woerter: ["0:0"], schnitte: [], titel: [] }
-      - type: multiple-choice
-        id: sw-welche
-        text: "Satz: „Im Winter frieren viele Teiche zu, und die Fische bleiben unten im tiefen Wasser.“ Welche Wörter tragen den Sinn?"
-        options:
-          - text: Teiche
-            correct: true
-            info: Sie sagen, worum es geht.
-          - text: und
-            correct: false
-            info: "„Und“ verbindet nur zwei Sätze."
-          - text: Fische
-            correct: true
-            info: Sie sind die Tiere, um die es geht.
-          - text: viele
-            correct: false
-            info: Ohne „viele“ bleibt der Sinn gleich.
-          - text: Wasser
-            correct: true
-            info: Dort bleiben die Fische.
-        explanation: Frag bei jedem Wort, ob du ohne es noch wüsstest, worum es geht.
       - type: text
         text: Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du einen Text mit der Schere in Abschnitte.

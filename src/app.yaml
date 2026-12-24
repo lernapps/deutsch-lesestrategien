@@ -13,8 +13,10 @@ sources:
     url: https://lernapps.net/apps/map/deutsch/
   - title: NABU, Der Igel im Porträt
     url: https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/der-igel-im-portraet
-  - title: NABU, Fledermäuse
-    url: https://www.nabu.de/tiere-und-pflanzen/saeugetiere/fledermaeuse/wissen/11385.html
+  - title: NABU, Winterschlaf (Körpertemperatur, Herzschlag)
+    url: https://www.nabu.de/tiere-und-pflanzen/saeugetiere/02722.html
+  - title: Bayerische Akademie für Naturschutz (ANL), Fledermäuse
+    url: https://www.anl.bayern.de/projekte/tierelive/doc/004_fledermaus_ges_ba.pdf
   - title: FU Berlin, R. Menzel, Zum Bienentanz (Biologie in unserer Zeit)
     url: https://www.bcp.fu-berlin.de/biologie/arbeitsgruppen/neurobiologie/ag_menzel/news/biuz7014_202410802_Menzel_Bienentanz_BF_m_A.pdf
 scope:

@@ -2,21 +2,21 @@
 - id: igel
   titel: Der Igel im Winter
   saetze:
-    - "Im Herbst ~frisst~ der *Igel* sehr viel und bildet eine ~dicke~ *Fettschicht*."
-    - "Dann baut er aus *Laub* ein ~dichtes~ *Nest*."
+    - "Im ~Herbst~ ~frisst~ der *Igel* sehr viel und bildet eine ~dicke~ *Fettschicht*."
+    - "Dann ~baut~ er aus *Laub* ein ~dichtes~ *Nest*."
     - "Dort hält er ~monatelang~ *Winterschlaf*."
-    - "Dabei ~sinkt~ seine *Körpertemperatur* stark, und sein ~Herz~ ~schlägt~ ganz ~langsam~."
+    - "Dabei *sinkt* seine *Körpertemperatur* stark, und sein ~Herz~ ~schlägt~ ganz ~langsam~."
 - id: fledermaus
   titel: Jäger in der Nacht
   saetze:
-    - "*Fledermäuse* sind *nachtaktiv*: Am Tag ~schlafen~ sie ~kopfüber~ in einem ~Versteck~."
-    - "Nachts ~jagen~ die Arten bei uns vor allem *Insekten*."
-    - "Dabei stoßen sie sehr ~hohe~ *Rufe* aus, die Menschen nicht ~hören~."
-    - "Aus dem *Echo* erkennen sie, wo ein ~Hindernis~ oder eine ~Beute~ ist."
+    - "*Fledermäuse* sind *nachtaktiv*: Am ~Tag~ ~schlafen~ sie ~kopfüber~ in einem ~Versteck~."
+    - "~Nachts~ ~jagen~ die Arten bei uns vor allem *Insekten*."
+    - "Dabei stoßen sie sehr ~hohe~ *Rufe* aus, die ~Menschen~ *nicht* *hören*."
+    - "Aus dem *Echo* ~erkennen~ sie, wo ein ~Hindernis~ oder eine ~Beute~ ist."
 - id: biene
   titel: Der Tanz der Bienen
   saetze:
-    - "*Honigbienen* zeigen einander mit einem *Tanz*, wo es ~gutes~ *Futter* gibt."
-    - "Die Tänzerin ~wackelt~ dabei ~heftig~ mit dem Hinterleib."
-    - "Die ~Haltung~ ihres Körpers verrät den anderen die *Richtung* zum Futter."
-    - "Je länger das Wackeln ~dauert~, desto *weiter* ist der Weg."
+    - "*Honigbienen* ~zeigen~ einander mit einem *Tanz*, wo es ~gutes~ *Futter* gibt."
+    - "Die ~Tänzerin~ ~wackelt~ dabei ~heftig~ mit dem ~Hinterleib~."
+    - "Die *Richtung*, in die sie beim ~Wackeln~ läuft, verrät den anderen den ~Weg~ zum Futter."
+    - "Je ~länger~ das *Wackeln* ~dauert~, desto *weiter* ist der ~Weg~."

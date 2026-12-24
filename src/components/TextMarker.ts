@@ -145,6 +145,9 @@ export function befund(text: Text, markiert: readonly string[]): Befund {
 /** Höchstens so viele Wörter außerhalb der Pflicht- und erlaubten Wörter gehen noch durch. */
 export const SPIELRAUM = 1;
 
+/** Mehr als so viele Markierungen hebt nichts mehr hervor, auch wenn jede für sich erlaubt ist. */
+export const obergrenze = (pflicht: number) => 2 * pflicht + SPIELRAUM;
+
 export function schnittePassen(text: Text, schnitte: readonly number[]): number | undefined {
   const sortiert = [...schnitte].sort((a, b) => a - b);
   const grenzen = text.grenzen ?? [];
@@ -181,7 +184,7 @@ export function check(task: Aufgabe, answer: Answer | undefined): boolean {
     const markiert = new Set(answer.woerter);
     if (!task.pflicht.every((w) => markiert.has(w))) return false;
     const unnoetig = [...markiert].filter((w) => !task.pflicht.includes(w) && !task.erlaubt.includes(w));
-    if (unnoetig.length > SPIELRAUM) return false;
+    if (unnoetig.length > SPIELRAUM || markiert.size > obergrenze(task.pflicht.length)) return false;
   }
   if (teile.gliedern) {
     const s = [...answer.schnitte].sort((a, b) => a - b);
@@ -214,7 +217,8 @@ export function reason(task: Aufgabe, answer: Answer | undefined, props: Props, 
   const m = props.meldungen;
   if (teile.woerter) {
     const { fehlend, unnoetig } = befund(text, answer.woerter);
-    if (unnoetig.length > Math.max(SPIELRAUM, 2)) return m.zuviel;
+    const pflicht = alleWoerter(text).filter((w) => w.art === "pflicht").length;
+    if (unnoetig.length > Math.max(SPIELRAUM, 2) || answer.woerter.length > obergrenze(pflicht)) return m.zuviel;
     const erstes = fehlend[0];
     if (erstes !== undefined) {
       return fuellen(m.fehlt, { n: fehlend.length, satz: Number(erstes.id.split(":")[0]) + 1 });

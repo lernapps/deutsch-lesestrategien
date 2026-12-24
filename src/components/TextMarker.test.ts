@@ -85,7 +85,9 @@ test("Markieren: erlaubte Wörter zählen nicht gegen die Lösung, ein weiteres 
   const erlaubt = alle.filter((w) => w.art === "erlaubt").map((w) => w.id);
   const sonst = alle.filter((w) => w.art === "").map((w) => w.id);
   const antwort = (woerter: string[]): Answer => ({ woerter, schnitte: [], titel: [] });
-  expect(check(task, antwort([...pflicht, ...erlaubt]))).toBe(true);
+  expect(check(task, antwort([...pflicht, ...erlaubt.slice(0, 3)]))).toBe(true);
+  // alles Erlaubte auf einmal ist zu viel: dann hebt nichts mehr hervor
+  expect(check(task, antwort([...pflicht, ...erlaubt, ...sonst]))).toBe(false);
   expect(check(task, antwort([...pflicht, sonst[0]!]))).toBe(true);
   expect(check(task, antwort([...pflicht, sonst[0]!, sonst[1]!]))).toBe(false);
   expect(reason(task, antwort([...pflicht, sonst[0]!, sonst[1]!]), p)).toContain("UNNOETIG");
