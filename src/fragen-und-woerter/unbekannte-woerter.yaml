@@ -6,6 +6,10 @@ scope: |
   Die Kinder klären unbekannte Wörter auf drei Wegen: aus dem Satz drum herum, aus den Wortbausteinen und mit
   dem Wörterbuch. Wortbausteine können täuschen, dann hilft nur das Nachschlagen.
 blocks:
+  - type: text
+    text: |
+      Manche Fragen kannst du nicht beantworten, weil ein Wort im Weg steht: in einer Spielanleitung, auf einem Zettel der
+      Sportlehrerin, in deinem Sachbuch. Wer es überliest, versteht vielleicht den ganzen Satz falsch.
   - type: section
     id: einstieg
     title: "Ein Wort, das du nicht kennst"
@@ -34,62 +38,21 @@ blocks:
     id: regel
     title: "Drei Wege zur Bedeutung"
     blocks:
-      - type: note
-        title: "In dieser Reihenfolge"
-        blocks:
-          - type: text
-            text: |
-              **Erstens:** Lies den Satz und den nächsten: Erklärt er das Wort? **Zweitens:** Zerlege das Wort
-              und prüfe, ob die Bedeutung in den Satz passt. **Drittens:** Hilft beides nicht, schlag im
-              Wörterbuch nach.
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: |
-              **Satz:** „Er schnürte seinen Tornister, den Ranzen für den Rücken.“ **Wortbausteine:**
-              „nachtaktiv“ ist „Nacht“ und „aktiv“: nachts wach. **Wörterbuch:** „Biotop“ bedeutet Lebensraum.
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Den Bausteinen blind zu trauen. „Löwenzahn“ ist kein Zahn eines Löwen. Prüfe: Passt die Bedeutung
-              in den Satz?
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 6
-          neu: neu
-          hilft: Hilft dir,
-          diese: "woerterbuch"
-        nojs: |
-          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Fragezeichen, Wörterbuch.
+      - type: text
+        text: |
+          Beim Kokon hat dir der Satz selbst geholfen: Man spinnt sich hinein und kommt wieder heraus. Schau deshalb
+          zuerst in den Satz und in den nächsten. Verrät er nichts, zerlege das Wort: „nachtaktiv“ ist „Nacht“ und „aktiv“,
+          also nachts wach. Doch Teile können täuschen, „Löwenzahn“ ist kein Zahn eines Löwen. Prüfe jede Vermutung darum
+          am Satz. Hilft beides nicht, etwa bei „Biotop“ (Lebensraum), schlägst du im Wörterbuch nach.
+
+          **Merke: Erst der Satz, dann die Wortteile, dann das Wörterbuch.**
+      - type: text
+        text: |
+          Das **Wörterbuch** ist das vierte Werkzeug im Fach „Beim Lesen“.
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: uw-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 6
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: woerterbuch
-          rejected:
-            - seed: 1
-              answer: nicht-woerterbuch
       - type: vue-component
         id: uw-sortieren
         component: Sortieren
@@ -132,7 +95,7 @@ blocks:
           - left: "Vorratslager"
             right: "hier liegt, was man erst später braucht"
           - left: "Saugnapf"
-            right: "eine runde Stelle, die am Glas kleben bleibt"
+            right: "eine runde Stelle, die sich am Glas festhält"
         explanation: "Die Teile eines Wortes verraten oft, was es meint."
       - type: single-choice
         id: uw-buch
@@ -153,15 +116,15 @@ blocks:
         explanation: "Wenn Satz und Bausteine nicht reichen, schlag nach."
       - type: text
         text: |
-          Lies: „Am Strand bauten wir eine Burg. Dann kamen die **Gezeiten**: Das Wasser stieg langsam, und am
-          Nachmittag stand die Burg unter Wasser.“
+          Lies: „Am Strand bauten wir eine Burg. Dann merkten wir die **Gezeiten**: Mittags stieg das Wasser und schwemmte
+          die Burg weg, am Abend war der Strand wieder breit und trocken.“
       - type: single-choice
         id: uw-gezeiten
         text: "Was bedeutet „Gezeiten“ hier? Suche den Hinweis im Text."
         options:
           - text: "das regelmäßige Steigen und Fallen des Meeres"
             correct: true
-            info: "„Das Wasser stieg“ erklärt das Wort."
+            info: "Das Wasser stieg, und später war der Strand wieder trocken."
           - text: "die Uhrzeiten, zu denen der Strand öffnet"
             correct: false
             info: "Der Text spricht vom Wasser, nicht von Öffnungszeiten."
@@ -172,23 +135,6 @@ blocks:
             correct: false
             info: "Die Pausen kommen nicht vor."
         explanation: "Der Satz danach verrät oft die Bedeutung."
-      - type: single-choice
-        id: uw-frage
-        text: "Zum Strandtext: Warum stand die Burg am Nachmittag unter Wasser?"
-        options:
-          - text: "Weil es stark geregnet hat"
-            correct: false
-            info: "Regen kommt im Text nicht vor."
-          - text: "Weil das Meer mit der Flut gestiegen ist"
-            correct: true
-            info: "Die Gezeiten lassen das Wasser steigen."
-          - text: "Weil die Kinder Wasser hineingeschüttet haben"
-            correct: false
-            info: "Davon steht nichts da."
-          - text: "Weil der Sand nach unten gesunken ist"
-            correct: false
-            info: "Der Text sagt, dass das Wasser stieg."
-        explanation: "Erst wenn du das Wort kennst, verstehst du den Grund."
       - type: single-choice
         id: uw-taeuscht
         text: "„Der Ohrwurm, den ich seit dem Frühstück habe, geht mir nicht aus dem Kopf.“ Was ist hier gemeint?"
@@ -206,23 +152,69 @@ blocks:
             correct: false
             info: "Der Satz spricht nicht von Schmerzen."
         explanation: "Wortbausteine prüfst du immer am Satz."
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
+      - type: vue-component
+        id: uw-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 6
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: woerterbuch
+          rejected:
+            - seed: 1
+              answer: nicht-woerterbuch
+  - type: section
+    id: selbst
+    title: "Die Schatzsuche"
+    blocks:
+      - type: example
+        title: "Einladung (ausgedacht)"
+        blocks:
+          - type: text
+            text: |
+              **Schatzsuche im Schulgarten.** Treffpunkt ist die Zisterne, der große Behälter, in dem Regenwasser
+              gesammelt wird. Zieht wetterfeste Schuhe an. Proviant bringt jedes Kind selbst mit. Los geht es um 15 Uhr.
       - type: open-task
         id: uw-offen
         task: |
-          Ein Text erzählt: „Der Igel baut sich ein winterfestes Nest.“ Erkläre „winterfest“ mit eigenen Worten, sage, wie du
-          darauf kommst, und stelle eine Frage an den Text.
+          Dein kleiner Bruder Timo liest die Einladung und fragt: „Was ist eine Zisterne? Was heißt Proviant? Und wann sind
+          wir fertig?“
+
+          Antworte auf alle drei Fragen. Sage bei jeder, woher du es weißt. Wenn dir für ein Wort der Satz und die Wortteile
+          nicht reichen, schlage es im Wörterbuch nach oder frage jemanden.
         points:
-          - text: "Die Erklärung passt: so gebaut, dass es den Winter aushält."
+          - text: "Zisterne: ein Behälter für Regenwasser. Das erklärt der Satz selbst."
             source: /fragen-und-woerter/unbekannte-woerter/#regel
-          - text: "Du nennst den Weg (Bausteine oder Satz)."
+          - text: "Proviant: Essen für unterwegs. Satz und Wortteile verraten es nicht, das steht im Wörterbuch."
             source: /fragen-und-woerter/unbekannte-woerter/#regel
-          - text: "Deine Frage beginnt mit einem W-Wort."
+          - text: "Ende: Das steht nicht in der Einladung. Ich habe keine Uhrzeit geraten, 15 Uhr ist der Anfang."
             source: /fragen-und-woerter/fragen-an-den-text/#regel
-          - text: "Ganze Sätze."
-            kind: form
         solution: |
-          „Winterfest“ heißt: so gebaut, dass es den Winter aushält. Ich komme darauf durch die Bausteine
-          „Winter“ und „fest“. Meine Frage: Woraus baut der Igel sein Nest?
+          „Eine Zisterne ist ein großer Behälter für Regenwasser, das steht gleich im Satz. Proviant ist Essen für
+          unterwegs, das habe ich im Wörterbuch nachgeschlagen. Wann wir fertig sind, steht nicht in der Einladung. 15 Uhr
+          ist nur der Start, wir müssen nachfragen.“
       - type: text
         text: |
-          Das Fach „Beim Lesen“ ist voll. Im nächsten Kapitel sagst du, was drinsteht.
+          Das Fach „Beim Lesen“ ist voll. Im nächsten Kapitel sagst du, was in einem Text steht.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 6
+          neu: neu
+          hilft: Hilft dir,
+          diese: "fragezeichen,woerterbuch"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Fragezeichen, Wörterbuch.

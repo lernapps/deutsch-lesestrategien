@@ -176,12 +176,18 @@ export function generate(seed: number, props: Props): Task {
   const passt = (i: number) => Math.abs((d.werte[i] as number) - (d.werte[a] as number)) >= abstand;
   const c = reihe.find(passt) ?? b;
   const [hoch, tief] = (d.werte[a] as number) > (d.werte[c] as number) ? [a, c] : [c, a];
+  // Derselbe Vergleich mal mit „mehr“, mal mit „weniger“, damit die Satzform die Antwort nicht verrät.
+  const andersherum = next() < 0.5;
+  const vergleich = (x: number, y: number) =>
+    andersherum
+      ? `Bei „${kat(y)}“ sind es weniger als bei „${kat(x)}“.`
+      : `Bei „${kat(x)}“ sind es mehr als bei „${kat(y)}“.`;
   const satz =
     wahl === 2
       ? (thema.nichts[Math.floor(next() * thema.nichts.length)] as string)
       : wahl === 0
-        ? `Bei „${kat(hoch)}“ sind es mehr als bei „${kat(tief)}“.`
-        : `Bei „${kat(tief)}“ sind es mehr als bei „${kat(hoch)}“.`;
+        ? vergleich(hoch, tief)
+        : vergleich(tief, hoch);
   return {
     ...basis,
     text: fuellen(t.aussage, { a: satz, b: "", zaehlt: d.zaehlt }),

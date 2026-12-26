@@ -6,13 +6,14 @@ scope: |
   Die Kinder lesen Zahlen aus einer Tabelle ab, vergleichen sie und erkennen, was die Tabelle nicht sagt. Alle
   Zahlen sind ausgedacht.
 blocks:
+  - type: text
+    text: |
+      In Sachtexten stehen oft Zahlen. Mitten in Sätzen sucht man sie lange. Wenn deine Klasse zählt, wie viele Bücher sie
+      in jedem Monat gelesen hat, gehören die Zahlen in eine Tabelle.
   - type: section
     id: einstieg
     title: "Zahlen auf einen Blick"
     blocks:
-      - type: text
-        text: |
-          In einer Tabelle steht in jeder Zeile eine Gruppe, daneben ihre Zahl.
       - type: table
         caption: Gelesene Bücher der Murmelklasse (ausgedacht)
         header: [Monat, Bücher]
@@ -41,56 +42,25 @@ blocks:
     id: regel
     title: "Zeile, Spalte, Zahl"
     blocks:
+      - type: text
+        text: |
+          Du musstest keinen Satz lesen, ein Blick in die rechte Spalte hat gereicht. Jede Zeile gehört zu einer Sache,
+          hier zu einem Monat, und jede Spalte sagt, was die Zahlen darin bedeuten. Deshalb liest du zuerst die Überschrift
+          und die Spaltennamen, sonst hast du eine Zahl, aber weißt nicht, wovon. Bleib dann in deiner Zeile. Unterschiede
+          rechnest du selbst: Zwischen Juni und Juli sind es 14 minus 6, also 8 Bücher. Warum im Juni mehr gelesen wurde,
+          sagt die Tabelle nicht.
+
+          **Merke: Erst Überschrift und Spaltennamen, dann die Zahl in der richtigen Zeile.**
       - type: definition
         term: Tabelle
         explanation: "Zahlen oder Angaben in Zeilen und Spalten."
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: |
-              Zeile „Juni“, Spalte „Bücher“: 14. Unterschied zwischen Juni und Juli: 14 minus 6 ist 8.
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              In die Nachbarzeile zu rutschen. Halte den Finger auf der Zeile. Und: Die Tabelle sagt nicht,
-              **warum** im Juni mehr gelesen wurde.
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 9
-          neu: neu
-          hilft: Hilft dir,
-          diese: "diagramm"
-        nojs: |
-          Der Lese-Werkzeugkasten, eigene Werkzeuge: Bauplan und Diagramm-Leser.
+      - type: text
+        text: |
+          Dein zweites eigenes Werkzeug ist der **Diagramm-Leser**. Er hilft bei Tabellen und Diagrammen.
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: tb-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 9
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: diagramm
-          rejected:
-            - seed: 1
-              answer: nicht-diagramm
       - type: vue-component
         id: tb-lesen
         component: DiagrammLeser
@@ -127,6 +97,41 @@ blocks:
           rejected:
             - seed: 1
               answer: "5"
+      - type: table
+        caption: Besuche im Tierpark Kleinwiesental (ausgedacht)
+        header: [Gehege, Mai, Juni]
+        rows:
+          - [Ziegen, "40", "70"]
+          - [Eulen, "55", "45"]
+          - [Otter, "60", "90"]
+      - type: number
+        id: tb-zwei
+        text: "Wie viele Besuche hatte das Gehege der Otter im Juni mehr als im Mai?"
+        answer: 30
+        tolerance: 0
+        mistakes:
+          - answer: 90
+            message: Das ist die Zahl im Juni. Gefragt ist der Unterschied zum Mai.
+          - answer: 150
+            message: Du hast zusammengezählt. Gefragt ist der Unterschied.
+        explanation: "Zeile Otter, Spalten Mai und Juni: 90 minus 60 ist 30."
+      - type: single-choice
+        id: tb-spalte
+        text: "Welches Gehege hatte laut Tabelle im Mai mehr Besuche als im Juni?"
+        options:
+          - text: "die Ziegen"
+            correct: false
+            info: "Im Juni waren es mehr als im Mai."
+          - text: "die Eulen"
+            correct: true
+            info: "Im Mai 55, im Juni 45."
+          - text: "die Otter"
+            correct: false
+            info: "Im Juni waren es mehr als im Mai."
+          - text: "keines"
+            correct: false
+            info: "Vergleiche in jeder Zeile beide Spalten."
+        explanation: "Zeile wählen, dann zwei Spalten vergleichen."
       - type: vue-component
         id: tb-aussage
         component: DiagrammLeser
@@ -163,41 +168,6 @@ blocks:
           rejected:
             - seed: 1
               answer: falsch
-      - type: table
-        caption: Besuche im Tierpark Kleinwiesental (ausgedacht)
-        header: [Gehege, Mai, Juni]
-        rows:
-          - [Ziegen, "40", "70"]
-          - [Eulen, "55", "45"]
-          - [Otter, "60", "90"]
-      - type: number
-        id: tb-zwei
-        text: "Wie viele Besuche hatte das Gehege der Otter im Juni mehr als im Mai?"
-        answer: 30
-        tolerance: 0
-        mistakes:
-          - answer: 90
-            message: Das ist die Zahl im Juni. Gefragt ist der Unterschied zum Mai.
-          - answer: 150
-            message: Du hast zusammengezählt. Gefragt ist der Unterschied.
-        explanation: "Zeile Otter, Spalten Mai und Juni: 90 minus 60 ist 30."
-      - type: single-choice
-        id: tb-spalte
-        text: "Welches Gehege hatte laut Tabelle im Mai mehr Besuche als im Juni?"
-        options:
-          - text: "die Ziegen"
-            correct: false
-            info: "Im Juni waren es mehr als im Mai."
-          - text: "die Eulen"
-            correct: true
-            info: "Im Mai 55, im Juni 45."
-          - text: "die Otter"
-            correct: false
-            info: "Im Juni waren es mehr als im Mai."
-          - text: "keines"
-            correct: false
-            info: "Vergleiche in jeder Zeile beide Spalten."
-        explanation: "Zeile wählen, dann zwei Spalten vergleichen."
       - type: text
         text: |
-          Du liest Tabellen. Als Nächstes zeichnen Säulen und Balken die Zahlen.
+          Du liest Tabellen. Wer auf einen Blick vergleichen will, zeichnet die Zahlen.

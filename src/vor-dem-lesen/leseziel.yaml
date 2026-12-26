@@ -1,103 +1,72 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Vor dem Lesen: Ziel, Wissen, Erwartung"
-description: "Vor dem ersten Satz klärst du, was du willst, was du schon weißt und was du vermutest."
+description: "Ein Leseziel setzen, Vorwissen sammeln und eine Erwartung vermuten, bevor du liest."
 competencies: [lesen-vorbereiten]
 scope: |
   Die Kinder lernen, vor dem Lesen ein Leseziel zu nennen, Vorwissen zu sammeln und eine Erwartung zu vermuten.
   Das Leseziel sagt, wofür man liest. Vorwissen ist, was man schon weiß. Eine Erwartung ist eine Vermutung über
   den Text. Sie darf falsch sein.
 blocks:
+  - type: text
+    text: |
+      Stell dir vor, du sollst für ein Plakat nachlesen, wie Kraken sich tarnen. Du liest eine ganze Seite, und am Ende
+      weißt du nicht, was davon aufs Plakat gehört. Das liegt oft nicht am Text, sondern an dem, was du vor dem ersten
+      Satz getan hast.
   - type: section
     id: einstieg
-    title: "Bevor du anfängst"
+    title: "Zwei Kinder, ein Text"
     blocks:
       - type: text
         text: |
-          Auf dieser Seite lernst du, dich auf einen Text vorzubereiten. Probiere es vorab: Du siehst nur die
-          Überschrift „Wie Kraken ihre Farbe wechseln“.
+          Ida und Noah lesen denselben Text über Kraken. Bevor Ida anfängt, denkt sie kurz: „Auf mein Plakat soll, womit
+          Kraken sich tarnen.“ Noah liest einfach los. Danach zeigt Ida auf zwei Sätze. Noah sagt: „Irgendwas mit dem
+          Meer.“
       - type: single-choice
         id: lz-einstieg
-        text: "Du willst nachher ein Plakat über Kraken machen. Was sagt dir vor dem Lesen am besten, worauf du achten
-          musst?"
+        text: "Was hat Ida vor dem Lesen getan, das Noah nicht getan hat?"
         options:
-          - text: "Mir überlegen, was auf das Plakat soll"
+          - text: "Sie hat festgelegt, was sie nachher wissen will."
             correct: true
-            info: "So weißt du, worauf du beim Lesen achten musst."
-          - text: "Mir überlegen, was ich über Kraken schon weiß"
+            info: "So wusste sie beim Lesen, welche Sätze für sie zählen."
+          - text: "Sie hat den Text viel langsamer gelesen als Noah."
             correct: false
-            info: "Das ist nützlich, sagt dir aber noch nicht, was du für das Plakat brauchst."
-          - text: "Mir überlegen, wie lang der Text wohl ist"
+            info: "Von ihrem Tempo steht oben nichts. Lies noch einmal, was vor dem Lesen geschah."
+          - text: "Sie hat schon vorher alles über Kraken gewusst."
             correct: false
-            info: "Die Länge sagt nichts darüber, was du suchst."
-          - text: "Mir überlegen, wie der Text ausgehen könnte"
+            info: "Dann hätte sie nicht nachlesen müssen."
+          - text: "Sie hat sich einen kürzeren Text als Noah gesucht."
             correct: false
-            info: "Eine Vermutung hilft, ersetzt aber dein Ziel nicht."
-        explanation: "Wer vorher weiß, wozu er liest, merkt sich das Passende."
+            info: "Beide lesen denselben Text."
+        explanation: "Wer vorher weiß, wozu er liest, findet das Passende."
   - type: section
     id: regel
-    title: "Drei Fragen vor dem Lesen"
+    title: "Was du vor dem ersten Satz tust"
     blocks:
+      - type: text
+        text: |
+          Ida hat sich ein **Leseziel** gesetzt. Damit hat ihr Kopf beim Lesen einen Suchauftrag: Sätze über das Tarnen
+          fallen ihr auf, andere darf sie schneller nehmen. Zwei weitere Dinge helfen. Wenn du kurz sammelst, was du schon
+          weißt, findet Neues leichter einen Platz. Und wenn du vermutest, was wohl kommt, liest du wie jemand, der
+          nachprüft, ob er recht hatte. Die Vermutung darf falsch sein. Auseinanderhalten kannst du die drei mit einer
+          Frage: Will ich es herausfinden, weiß ich es schon, oder vermute ich es nur?
+
+          Vorwissen, Erwartung und Leseziel sind die ersten Werkzeuge in deinem Lese-Werkzeugkasten, im Fach „Vor dem
+          Lesen“.
+
+          **Merke: Kläre zuerst, wozu du liest. Dann fang an.**
       - type: definition
         term: Leseziel
         explanation: "Das, wofür du liest: Was willst du nachher wissen oder tun?"
       - type: definition
         term: Vorwissen
-        explanation: "Das, was du schon über das Thema weißt."
+        explanation: "Das, was du über das Thema schon weißt."
       - type: definition
         term: Erwartung
-        explanation: "Deine Vermutung, was im Text stehen wird. Sie muss nicht stimmen."
-      - type: example
-        title: "Beispiel: ein Text über Vulkane"
-        blocks:
-          - type: text
-            text: |
-              Leseziel: „Ich will wissen, wie ein Ausbruch entsteht.“ Vorwissen: „Lava ist sehr heiß.“
-              Erwartung: „Der Text erklärt wohl, was im Berg passiert.“
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Vorwissen und Erwartung zu vertauschen. Frag dich: Weiß ich das schon (Vorwissen), oder vermute
-              ich nur, dass es im Text steht (Erwartung)? „Ich will den Text lesen“ ist kein Leseziel: Es sagt
-              nicht, wozu.
-      - type: text
-        text: |
-          Alle drei sind Werkzeuge im Lese-Werkzeugkasten, im Fach „Vor dem Lesen“.
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 1
-          neu: neu
-          hilft: Hilft dir,
-          diese: "leseziel,vorwissen,erwartung"
-        nojs: |
-          Der Lese-Werkzeugkasten, Fach „Vor dem Lesen“: Leseziel, Vorwissen, Erwartung.
+        explanation: "Deine Vermutung darüber, was im Text stehen wird."
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: lz-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 1
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: erwartung
-          rejected:
-            - seed: 1
-              answer: nicht-erwartung
       - type: vue-component
         id: lz-sortieren
         component: Sortieren
@@ -142,10 +111,21 @@ blocks:
           - text: "Ich merke mir alles, was es über das Meer gibt."
             correct: false
             info: "Das ist viel zu weit und hat mit Tarnen wenig zu tun."
-          - text: "Ich finde heraus, wie schwer ein Krake werden kann."
+          - text: "Ich finde heraus, welche anderen Tiere sich tarnen."
             correct: false
-            info: "Das hilft dir beim Erklären der Tarnung nicht."
+            info: "Du sollst erklären, wie Kraken das tun, nicht wer es sonst noch tut."
         explanation: "Ein gutes Leseziel passt zu dem, was du danach damit tun willst."
+      - type: matching
+        id: lz-paare
+        text: "Welche Frage nimmst du bei welchem Vorhaben mit in den Text?"
+        pairs:
+          - { left: "Am Samstag willst du schwimmen gehen.", right: "Ab wann kann ich hinein?" }
+          - {
+              left: "Du sollst der Klasse den Igel vorstellen.",
+              right: "Was muss ich über sein Leben erzählen können?",
+            }
+          - { left: "Du überlegst, ob du ein Buch ausleihst.", right: "Würde mich diese Geschichte fesseln?" }
+        explanation: "Aus dem, was du vorhast, wird die Frage, mit der du liest."
       - type: single-choice
         id: lz-falsch
         text: "Sofie hat erwartet, dass im Text etwas über Nahrung steht. Es steht nichts darin. Was stimmt?"
@@ -163,26 +143,6 @@ blocks:
             correct: false
             info: "Ein Text muss nicht jede Vermutung bedienen."
         explanation: "Vergleiche beim Lesen: Stimmt meine Vermutung?"
-      - type: open-task
-        id: lz-offen
-        task: |
-          Du sollst einen Text über den Biber lesen. Schreibe je einen Satz: dein Leseziel, dein Vorwissen und
-          deine Erwartung.
-        points:
-          - text: "Das Leseziel sagt, wofür du liest."
-            source: /vor-dem-lesen/leseziel/#regel
-          - text: "Das Vorwissen nennt etwas, das du wirklich schon weißt."
-            source: /vor-dem-lesen/leseziel/#regel
-          - text: "Die Erwartung ist als Vermutung formuliert (vielleicht, wohl, ich vermute)."
-            source: /vor-dem-lesen/leseziel/#regel
-          - text: "Drei ganze Sätze."
-            kind: form
-        solution: |
-          Leseziel: „Ich will herausfinden, wie der Biber seine Burg baut.“
-
-          Vorwissen: „Biber leben am Wasser und nagen Bäume an.“
-
-          Erwartung: „Vielleicht steht auch drin, was Biber fressen.“
       - type: text
         text: |
-          Du kannst dich jetzt vorbereiten. Als Nächstes wählst du, wie genau du liest.
+          Du weißt jetzt, wozu du liest. Davon hängt auch ab, wie genau du lesen musst.

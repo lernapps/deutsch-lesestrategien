@@ -6,13 +6,17 @@ scope: |
   Die Kinder geben die Kernaussage eines Textes mit eigenen Worten wieder. Sie decken den Text zu, sagen ihn
   kurz und prüfen: stimmt, kurz und eigene Worte.
 blocks:
+  - type: text
+    text: |
+      Die Kernaussage findest du jetzt. Wenn du sie aber Wort für Wort abschreibst, merkst du nicht, ob du sie verstanden
+      hast, und beim Erzählen klingt es wie vorgelesen.
   - type: section
     id: einstieg
     title: "Nicht abschreiben"
     blocks:
       - type: text
         text: |
-          Lies: „Im Herbst verstecken Eichhörnchen viele Nüsse.“
+          Ein Kind soll erzählen, was in einem Satz steht, ohne ihn vorzulesen.
       - type: single-choice
         id: ew-einstieg
         text: "Im Satz steht: „Im Herbst verstecken Eichhörnchen viele Nüsse.“ Welcher Satz sagt dasselbe mit anderen
@@ -33,64 +37,21 @@ blocks:
         explanation: "Eigene Worte heißen: neu gesagt, aber nichts verändert."
   - type: section
     id: regel
-    title: "Zudecken und erzählen"
+    title: "Zudecken, sagen, vergleichen"
     blocks:
-      - type: example
-        title: "So geht es"
-        blocks:
-          - type: text
-            text: |
-              1. Lies den Text. 2. Decke ihn zu. 3. Sage laut, was drinstand. 4. Schau nach: Stimmt es, ist es
-              kurz und hast du eigene Worte benutzt?
-      - type: example
-        title: "Beispiel und Gegenbeispiel"
-        blocks:
-          - type: text
-            text: |
-              Text: „Regenwürmer graben Gänge, durch die Luft in den Boden kommt.“ Eigene Worte: „Durch die
-              Wurmgänge wird die Erde belüftet.“ Gegenbeispiel: „Regenwürmer graben Gänge, durch die Luft
-              kommt.“ Das ist fast abgeschrieben.
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Wörter aus dem Text aneinanderzureihen. Wer abschreibt, hat noch nicht geprüft, ob er es versteht.
-              Fachwörter wie „Regenwurm“ darfst du übernehmen.
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 7
-          neu: neu
-          hilft: Hilft dir,
-          diese: "kernaussage"
-        nojs: |
-          Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
+      - type: text
+        text: |
+          Die gute Antwort hat neue Wörter und denselben Sinn. Das gelingt leichter, wenn der Text nicht vor deinen Augen
+          liegt. Decke ihn zu und sage laut, was drinstand. Dann decke ihn auf und vergleiche: Stimmt alles? Ist aus
+          „viele“ nicht „alle“ geworden? Ist es kurz? Namen wie „Regenwurm“ darfst du übernehmen, ganze Satzstücke
+          nicht. Aus „Regenwürmer graben Gänge, durch die Luft in den Boden kommt“ wird zum Beispiel: „Die Wurmgänge lüften
+          die Erde.“
+
+          **Merke: Deine Worte, aber der Sinn des Textes.**
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: ew-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 7
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: kernaussage
-          rejected:
-            - seed: 1
-              answer: nicht-kernaussage
       - type: vue-component
         id: ew-sortieren
         component: Sortieren
@@ -122,66 +83,106 @@ blocks:
                 o1: eigen
                 v2: falsch
                 o2: eigen
-      - type: ordering
-        id: ew-reihe
-        text: "Ordne die Schritte zum Wiedergeben."
-        items:
-          - "Den Text einmal ganz lesen"
-          - "Schlüsselwörter markieren"
-          - "Den Text zudecken"
-          - "Das Wichtigste in eigenen Worten sagen"
-          - "Mit dem Text vergleichen"
-        explanation: "Erst verstehen, dann ohne Text sagen, dann prüfen."
       - type: single-choice
         id: ew-pruefen
-        text: "Jamal hat gesagt: „Eichhörnchen mögen Winter.“ Im Text steht, dass sie Nüsse verstecken und im Winter
-          finden. Was stimmt?"
+        text: "Im Text steht: „Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jule sagt: „Eichhörnchen finden ihre Nüsse, weil sie sich jede Stelle merken.“ Was stimmt?"
         options:
-          - text: "Alles richtig, es sind eigene Worte."
+          - text: "Jule hat den Grund verändert: Laut Text hilft die Nase."
+            correct: true
+            info: "Vom Merken steht nichts im Text, er nennt den Geruchssinn."
+          - text: "Alles stimmt, denn es sind Jules eigene Worte."
             correct: false
             info: "Eigene Worte reichen nicht, der Sinn muss stimmen."
-          - text: "Er hat etwas behauptet, das nicht im Text steht."
-            correct: true
-            info: "Über Vorlieben sagt der Text nichts."
-          - text: "Er hätte besser den ganzen Satz aus dem Text abgeschrieben."
+          - text: "Falsch ist nur, dass Jule das Wort „Nüsse“ benutzt."
+            correct: false
+            info: "Ein Wort aus dem Text darfst du übernehmen."
+          - text: "Jule hätte den Satz aus dem Text abschreiben müssen."
             correct: false
             info: "Abschreiben ist nicht das Ziel."
-          - text: "Er muss einen längeren Satz sagen."
-            correct: false
-            info: "Länge hilft nicht, wenn der Sinn nicht stimmt."
         explanation: "Prüfe: stimmt, kurz, eigene Worte."
-      - type: ordering
+      - type: single-choice
         id: ew-zusammen
-        text: "Ein Text über den Regenwurm hat die Zwischenüberschriften „Atmen“, „Graben“ und „Düngen“. Ordne die drei
-          Sätze zur Zusammenfassung in dieser Reihenfolge."
-        items:
-          - "Der Regenwurm atmet durch seine feuchte Haut."
-          - "Er lockert die Erde, indem er Gänge anlegt."
-          - "Aus verrottetem Laub macht er Nährstoffe für Pflanzen."
-        explanation: "Die Zwischenüberschriften geben den Weg der Zusammenfassung vor."
+        text: "Text: „Regenwürmer ziehen altes Laub in den Boden und fressen es.“ Welche Wiedergabe ist kurz, stimmt und ist nicht abgeschrieben?"
+        options:
+          - text: "Würmer holen welke Blätter nach unten und verzehren sie."
+            correct: true
+            info: "Neue Wörter, gleicher Sinn."
+          - text: "Regenwürmer ziehen altes Laub in den Boden und fressen es."
+            correct: false
+            info: "Das ist Wort für Wort abgeschrieben."
+          - text: "Würmer holen welke Blätter nach unten und bauen ein Nest."
+            correct: false
+            info: "Von einem Nest steht nichts im Text."
+          - text: "Alle Tiere im Boden räumen im Herbst die Blätter weg."
+            correct: false
+            info: "Im Text geht es um Regenwürmer, und vom Herbst steht nichts da."
+        explanation: "Prüfe jede Fassung dreimal: stimmt sie, ist sie kurz, sind es eigene Worte?"
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
+      - type: vue-component
+        id: ew-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 7
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: kernaussage
+          rejected:
+            - seed: 1
+              answer: nicht-kernaussage
+  - type: section
+    id: selbst
+    title: "Für die Klassenzeitung"
+    blocks:
+      - type: example
+        title: "Bericht (ausgedacht)"
+        blocks:
+          - type: text
+            text: |
+              Jeden Donnerstag treffen sich Kinder der Waldschule mit Herrn Brandt in der Reparaturwerkstatt. Sie flicken
+              Fahrradschläuche, leimen Stuhlbeine und nähen Knöpfe an. Wer etwas Kaputtes mitbringt, repariert es selbst
+              und bekommt dabei Hilfe. So landet weniger im Müll.
       - type: open-task
         id: ew-offen
         task: |
-          Lies den Text und bearbeite ihn mit deinem Werkzeugkasten durch: „Das Amselmännchen ist schwarz und hat
-          einen gelben Schnabel. Das Weibchen ist braun. / Amseln fressen Regenwürmer und Insekten. Im Herbst
-          picken sie Beeren. / Im Frühling baut das Weibchen ein Nest. Beide Eltern füttern die Küken.“
-          Schreibe: dein Leseziel, je Abschnitt eine Überschrift und die Kernaussage in zwei Sätzen.
+          Die Klassenzeitung schreibt dir (ausgedacht): „Wir haben nur Platz für zwei Sätze über die Werkstatt. Jona
+          schlägt vor: ‚In der Reparaturwerkstatt gibt es Fahrradschläuche.‘ Was meinst du?“
+
+          Antworte der Redaktion: Schreibe deine zwei Sätze in eigenen Worten und erkläre in einem dritten Satz, warum Jonas
+          Vorschlag nicht passt.
         points:
-          - text: "Dein Leseziel sagt, wofür du den Text liest."
-            source: /vor-dem-lesen/leseziel/#regel
-          - text: "Drei Überschriften, die zum ganzen Abschnitt passen."
-            source: /markieren-und-gliedern/sinnabschnitte/#regel
-          - text: "Die Kernaussage nennt das Wichtigste, nicht jede Einzelheit."
+          - text: "Meine Sätze sagen: Kinder reparieren in der Werkstatt ihre Sachen selbst und bekommen Hilfe."
             source: /kernaussagen/kernaussage-waehlen/#regel
-          - text: "Du hast eigene Worte benutzt."
+          - text: "Der Nutzen kommt vor: Es wird weniger weggeworfen."
+            source: /kernaussagen/kernaussage-waehlen/#regel
+          - text: "Ich habe keine ganzen Sätze aus dem Bericht abgeschrieben."
             source: /kernaussagen/eigene-worte/#regel
+          - text: "Jonas Satz ist zu eng: Er nennt nur Schläuche und sagt nicht, dass dort repariert wird."
+            source: /kernaussagen/kernaussage-waehlen/#regel
         solution: |
-          Leseziel: „Ich will wissen, wie Amseln leben.“
-
-          Überschriften: „Aussehen“, „Nahrung“, „Nachwuchs“.
-
-          Kernaussage: Amseln sehen je nach Geschlecht verschieden aus und fressen vieles. Ihre Jungen ziehen
-          beide Eltern groß.
+          „In der Werkstatt der Waldschule bringen Kinder Kaputtes mit und richten es mit etwas Hilfe selbst wieder her.
+          Dadurch wird weniger weggeworfen. Jonas Satz passt nicht, weil er nur von Schläuchen spricht und das Reparieren
+          fehlt.“
       - type: text
         text: |
-          Du hast alle drei Fächer gefüllt. Als Nächstes schaust du dir an, wie Sachtexte gebaut sind.
+          Du hast alle drei Fächer gefüllt. Sachtexte und Zahlen haben eine Besonderheit, dafür bekommst du noch zwei Werkzeuge.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 7
+          neu: neu
+          hilft: Hilft dir,
+          diese: "kernaussage"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.

@@ -22,10 +22,18 @@ Einheiten-App `subject: deutsch`. Stränge: `lesen` (Kapitel 1–4), `texte-medi
 
 ## Content structure
 
-- Jede Lernseite: `einstieg` (Ziel in Ich-Form, eine erste Aufgabe), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (von leicht zu schwer, mindestens vier Übungen, mindestens zwei Arten, mindestens eine eingebaute Frage). Schlusssatz mit dem Nächsten.
-- Das Modell ist der Lese-Werkzeugkasten mit den Fächern „Vor dem Lesen“, „Beim Lesen“, „Nach dem Lesen“ und zwei eigenen Werkzeugen (Bauplan, Diagramm-Leser). Jede Übungsrunde enthält `Werkzeugkasten` (Leseauftrag → Werkzeug), meist als erste Aufgabe. Jede Lernseite hat eine Selbsteinschätzung nur, wenn ihre Aufgaben ohne die Seite verständlich sind (`selfAssessment` je Kapitel).
-- Jedes Kapitel endet mit einer `open-task` (Checkliste, Musterlösung). `scope` auf jeder Seite (die App hat offene Aufgaben).
-- Höchstens 350 Wörter Lesetext je Seite. Keine Rahmengeschichte.
+Jede Lernseite (Nachtrag 7 der Regeln des Epics):
+
+1. Erster Block `text` ohne Abschnitt: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben, wozu (nie „Auf dieser Seite lernst du“).
+2. `einstieg`: ein Fund oder Rätsel, an dem das Kind selbst etwas bemerkt (abgedrucktes Material, eine Frage).
+3. `regel`: ein Fließtext, der genau diesen Fund erklärt, mit höchstens einem `**Merke: …**`; `definition` nur für neue Fachwörter. Keine zweite Box mit demselben Inhalt (kein „Beispiel“-, kein „Typischer Fehler“-Kasten). Ein neues Werkzeug wird hier in einem Satz benannt.
+4. `uebung`: anwenden und begründen, mindestens vier Aufgaben, mindestens zwei Arten ohne die Komponenten, von leicht zu schwer. Schlusssatz führt zur nächsten Seite.
+5. Letzte Seite eines Kapitels: `werkzeug` (gemischte Wahl mit `Werkzeugkasten`), Abschnitt `selbst` mit Material und `open-task`, danach Schlusssatz und `WerkzeugkastenAnzeige` mit den Werkzeugen des Kapitels.
+
+Offene Aufgaben stehen am Kapitelende; `fragen-an-den-text` hat zusätzlich eine zum Biber-Text derselben Seite. Jede: eine Person als Adressat, Material auf der Seite abgedruckt (ausgedacht, so gekennzeichnet), verlangt Transfer oder Urteil; die Checkliste nennt Inhalt an diesem Material (nie „ganze Sätze“, „du begründest“), die Musterlösung erfüllt genau diese Punkte.
+
+- Das Modell ist der Lese-Werkzeugkasten mit den Fächern „Vor dem Lesen“, „Beim Lesen“, „Nach dem Lesen“ und zwei eigenen Werkzeugen (Bauplan, Diagramm-Leser). Selbsteinschätzung nur mit Aufgaben, die ohne ihre Seite verständlich sind (also nicht `bt-sortieren`: es braucht die Igel-Seite) (`selfAssessment` je Kapitel).
+- `scope` auf jeder Seite (die App hat offene Aufgaben). Höchstens 350 Wörter Lesetext je Seite, höchstens vier Textblöcke hintereinander. Keine Rahmengeschichte.
 
 ## Terminology
 
@@ -41,6 +49,7 @@ Komponenten in `src/components/` (Herkunft im Dateikopf). `Werkzeugkasten` und `
 - Zuordnen: `Sortieren` (Daten `src/data/sortieren.yaml`, Runde je Übung).
 - Zahlen in Tabellen mit zwei Spalten: `table`-Block mit `number`- und `single-choice`-Frage (tabellen). `art: beides` zeigt Tabelle und Säulen derselben Daten.
 - Diagramme: `DiagrammLeser` mit `DiagrammAnsicht` (Zeichnung), Daten `src/data/diagramm-themen.yaml` (ausgedacht, so gekennzeichnet).
+- Ein Diagramm, von dem der Text oder eine Aufgabe spricht, wird gezeichnet, nicht nur beschrieben: `DiagrammAnsicht` als `vue-component`-Block (`art`, `titel`, `zaehlt`, `kategorie`, `kategorien`, `werte`, `nojs`). Nach einem neuen Komponenten-Einsatz den Entwicklungsserver neu starten.
 - Feste Fragen: Ablenker aus demselben Text oder Satz, etwa gleich lang, immer gleich viele Optionen. Die Runtime mischt `single-choice` fest nach der `id`; `src/components/Zufall.test.ts` prüft, dass die richtige Option an allen Plätzen steht.
 - Rückmeldung sagt warum (Probe oder Fehlertyp) und verrät die Lösung nicht.
 
@@ -64,3 +73,6 @@ Lernlandkarte, Bauauftrag #1487, Regeln #488, Konzept K-16 (`docs/konzepte/` in 
 - Kernaussagen nur aus dem, was im Text steht; nichts hinzudeuten.
 - Lesetexte in src/texts: eine Zeile je Absatz (sonst bricht es bei 360 px doppelt um), Zwischenüberschriften in Großbuchstaben (TextReader kennt keine Schriftauszeichnung).
 - YAML mit `: ` in einem Wert immer in Anführungszeichen.
+- Karten dürfen sich nicht an gleichen Satzanfängen („Ich will“, „Ich vermute“) oder an der Form (Einzelwort gegen Satz) lösen lassen.
+- Fächer einer Zuordnung liegen auf einer Ebene und überlappen nicht; Fragen zu einer abgedruckten Seite sind sauberer als „Wozu dient das Bauteil?“.
+- Nach Änderungen an `sortieren.yaml` die `examples` der betroffenen Übung neu bestimmen (Karten hängen vom Startwert ab) und `node_modules/.vite` leeren.

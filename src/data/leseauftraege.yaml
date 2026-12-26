@@ -3,7 +3,7 @@
   werkzeug: leseziel
   hinweis: Klärst du hier, was du wissen willst, oder was du schon weißt?
 - id: ziel-kochen
-  auftrag: "Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind?"
+  auftrag: "Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst."
   werkzeug: leseziel
   hinweis: Geht es darum, wofür du liest, oder darum, was im Text stehen könnte?
 - id: wissen-wale
@@ -23,21 +23,21 @@
   werkzeug: erwartung
   hinweis: Fragst du nach dem, was du weißt, oder nach dem, was der Text bringen wird?
 - id: technik-museum
-  auftrag: Du willst auf einer langen Seite nur wissen, wann das Museum öffnet.
+  auftrag: "Dein Ziel steht fest: die Öffnungszeit des Museums. Jetzt überlegst du, wie du mit der langen Seite umgehst."
   werkzeug: technik
   hinweis: Musst du alles genau lesen, um eine einzelne Angabe zu finden?
 - id: technik-ueberblick
-  auftrag: Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt.
+  auftrag: Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten?
   werkzeug: technik
   hinweis: Brauchst du jedes Wort, um das Thema zu erkennen?
 - id: marker-absatz
-  auftrag: In einem Absatz sollen die Wörter auffallen, die du dir merken willst.
+  auftrag: "Du liest einen Absatz und merkst: Zwei, drei Angaben darin brauchst du später noch."
   werkzeug: marker
-  hinweis: Willst du einzelne Wörter hervorheben oder den Text in Teile zerlegen?
+  hinweis: "Geht es um einzelne Angaben oder um die Teile des Textes?"
 - id: marker-wiederfinden
-  auftrag: Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst.
+  auftrag: "Morgen willst du in zehn Sekunden sehen, worum es in diesem Absatz ging."
   werkzeug: marker
-  hinweis: Was hilft dir, die wichtigsten Wörter sofort wiederzufinden?
+  hinweis: "Was hilft dir, beim Wiederlesen nicht alles lesen zu müssen?"
 - id: schere-lang
   auftrag: Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt.
   werkzeug: schere
@@ -55,9 +55,9 @@
   werkzeug: fragezeichen
   hinweis: Willst du hier etwas vom Text wissen oder ein Wort nachschlagen?
 - id: woerter-gezeiten
-  auftrag: Im Text steht „Gezeiten“. Der Satz hilft dir nicht weiter.
+  auftrag: "Im Text steht „Gezeiten“. Auch nach dem nächsten Satz weißt du nicht, was gemeint ist."
   werkzeug: woerterbuch
-  hinweis: Wo erfährst du, was ein Wort bedeutet, wenn der Text es nicht verrät?
+  hinweis: "Fehlt dir der Sinn eines Satzes oder eines einzelnen Wortes?"
 - id: woerter-bedeutung
   auftrag: Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast.
   werkzeug: woerterbuch
@@ -71,17 +71,17 @@
   werkzeug: kernaussage
   hinweis: Suchst du eine Zahl, oder fasst du das Ganze zusammen?
 - id: bauplan-suchen
-  auftrag: Eine Sachbuchseite hat viele Teile. Du willst verstehen, wie sie aufgebaut ist.
+  auftrag: "Du schlägst eine volle Sachbuchseite auf und fragst dich, wo du überhaupt anfangen sollst."
   werkzeug: bauplan
-  hinweis: Welche Teile eines Sachtextes zeigen dir, wo etwas steht?
+  hinweis: "Geht es um ein Wort, einen Gedanken oder darum, wo auf der Seite was steht?"
 - id: bauplan-bild
   auftrag: Neben einem Foto steht ein kurzer Satz. Du willst wissen, was solche Teile dir verraten.
   werkzeug: bauplan
   hinweis: Geht es um den Inhalt oder um den Aufbau der Seite?
 - id: diagramm-saeule
-  auftrag: In einem Bild mit Säulen willst du herausfinden, welche Gruppe die meisten Stimmen hat.
+  auftrag: "Ein Poster zeigt, wie die Klasse abgestimmt hat, ganz ohne Sätze. Du willst wissen, was gewonnen hat."
   werkzeug: diagramm
-  hinweis: Liest du hier Sätze oder Zahlen aus einer Zeichnung?
+  hinweis: "Liest du hier Sätze oder Größen und Zahlen?"
 - id: diagramm-tabelle
   auftrag: Eine Tabelle zeigt, wie viele Bücher jede Klasse gelesen hat. Du suchst den Unterschied zweier Zahlen.
   werkzeug: diagramm

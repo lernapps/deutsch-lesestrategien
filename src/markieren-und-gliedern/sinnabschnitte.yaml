@@ -7,14 +7,17 @@ scope: |
   geben. Ein Sinnabschnitt behandelt einen Gedanken. Die Überschrift passt zum ganzen Abschnitt, nicht nur zu
   einer Einzelheit.
 blocks:
+  - type: text
+    text: |
+      Marker helfen dir Satz für Satz. Wenn du aber in einem langen Text für ein Referat eine Stelle wiederfinden willst,
+      musst du auf einen Blick sehen, wo was steht. Dafür teilst du ihn.
   - type: section
     id: einstieg
     title: "Wo beginnt etwas Neues?"
     blocks:
       - type: text
         text: |
-          Auf dieser Seite teilst du Texte mit der Schere. Probiere es vorab: „Der Hund heißt Bruno. Er hat ein
-          braunes Fell. Am liebsten frisst er Karotten. Auch Äpfel mag er.“
+          Lies: „Der Hund heißt Bruno. Er hat ein braunes Fell. Am liebsten frisst er Karotten. Auch Äpfel mag er.“
       - type: single-choice
         id: sa-einstieg
         text: "Wo setzt du den Schnitt?"
@@ -36,60 +39,27 @@ blocks:
     id: regel
     title: "Gedanken finden und benennen"
     blocks:
+      - type: text
+        text: |
+          Die ersten beiden Sätze stellen Bruno vor, die letzten beiden handeln davon, was er frisst. Dort, wo der neue
+          Gedanke beginnt, setzt du den Schnitt, auch wenn der Text keinen Absatz hat. Danach bekommt jeder Teil einen
+          Namen. Er muss zu allen Sätzen des Teils passen: Für den zweiten Teil wäre „Karotten“ zu eng, weil die Äpfel
+          fehlen, und „Bruno“ zu weit, weil das auch für den ersten Teil gilt. „Was Bruno frisst“ passt.
+
+          **Merke: Neuer Gedanke, neuer Abschnitt, und eine Überschrift, die zu allen seinen Sätzen passt.**
       - type: definition
         term: Sinnabschnitt
         explanation: "Ein Teil eines Textes, in dem es um denselben Gedanken geht."
       - type: definition
         term: Zwischenüberschrift
-        explanation: "Ein kurzer Titel, der zum ganzen Sinnabschnitt passt."
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: |
-              Aussehen: „Er hat ein braunes Fell.“ Fressen: „Am liebsten frisst er Karotten. Auch Äpfel mag er.“
-              Passende Überschrift: „Was Bruno frisst“. Zu eng wäre „Karotten“.
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Nach jedem Satz zu schneiden oder eine Überschrift zu wählen, die nur zu einem Satz passt. Prüfe:
-              Passt sie zu **allen** Sätzen des Abschnitts?
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 4
-          neu: neu
-          hilft: Hilft dir,
-          diese: "schere"
-        nojs: |
-          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker und Schere.
+        explanation: "Ein kurzer Titel, der zu einem ganzen Sinnabschnitt passt."
+      - type: text
+        text: |
+          Das Werkzeug dazu heißt **Schere**. Sie liegt neben dem Marker im Fach „Beim Lesen“.
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: sa-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 4
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: schere
-          rejected:
-            - seed: 1
-              answer: nicht-schere
       - type: single-choice
         id: sa-titel
         text: "Sätze: „Igel suchen nachts Käfer. Sie verspeisen auch Würmer.“ Welche Überschrift passt zum ganzen
@@ -108,6 +78,31 @@ blocks:
             correct: false
             info: "Das passt zu jedem Teil eines Textes über Igel."
         explanation: "Nicht zu eng, nicht zu weit."
+      - type: matching
+        id: sa-paare
+        text: "Jeder Abschnitt braucht eine Überschrift. Welche passt zu welchem?"
+        pairs:
+          - { left: "„Wir packen Zelte ein. Jeder bringt eine Taschenlampe mit.“", right: "Vorbereitung" }
+          - { left: "„Der Bus fährt um acht ab. Zwei Stunden später sind wir da.“", right: "Anreise" }
+          - { left: "„Wir kochen über dem Feuer. Abends erzählt jemand Geschichten.“", right: "Leben im Lager" }
+        explanation: "Die Überschrift fasst beide Sätze eines Abschnitts zusammen."
+      - type: single-choice
+        id: sa-grenze
+        text: "„Die Schule beginnt um acht. Davor treffen wir uns am Tor. Dort erzählen wir vom Wochenende. In der Pause spielen wir Fangen. Auch Verstecken ist beliebt.“ Vor welchem Satz setzt du die Schere an?"
+        options:
+          - text: "Vor „Davor treffen wir uns …“"
+            correct: false
+            info: "Das Treffen vor acht gehört noch zum Beginn des Schultags."
+          - text: "Vor „Dort erzählen wir …“"
+            correct: false
+            info: "„Dort“ meint das Tor: Es geht noch um die Zeit vor dem Unterricht."
+          - text: "Vor „In der Pause spielen …“"
+            correct: true
+            info: "Jetzt geht es um die Pause und die Spiele."
+          - text: "Vor „Auch Verstecken ist …“"
+            correct: false
+            info: "Verstecken ist wie Fangen ein Pausenspiel."
+        explanation: "Ein neues Wort ist noch kein neuer Gedanke."
       - type: vue-component
         id: sa-gliedern
         component: TextMarker
@@ -156,33 +151,6 @@ blocks:
                   - Alles über Vögel
                   - Wo sie wohnt
                   - Das Nest
-      - type: single-choice
-        id: sa-grenze
-        text: "„Die Schule beginnt um acht. Alle kommen zu Fuß oder mit dem Rad. In der Pause spielen wir Fangen.“ Was
-          gehört nicht zum selben Sinnabschnitt wie der erste Satz?"
-        options:
-          - text: "Der zweite Satz"
-            correct: false
-            info: "Er handelt vom Weg zur Schule, also noch vom Anfang des Schultags."
-          - text: "Der dritte Satz"
-            correct: true
-            info: "Jetzt geht es um die Pause: ein neuer Gedanke."
-          - text: "Auch schon der zweite Satz"
-            correct: false
-            info: "Sie gehören zusammen."
-          - text: "Keiner, alles ist Schule"
-            correct: false
-            info: "Das Thema ist Schule, die Gedanken sind verschieden."
-        explanation: "Ein Thema kann mehrere Gedanken enthalten."
-      - type: ordering
-        id: sa-reihe
-        text: "Vier Absätze eines Textes über eine Klassenfahrt beginnen so. Ordne sie."
-        items:
-          - "„Schon Wochen vorher schrieben wir Packlisten.“"
-          - "„Endlich am Morgen: Der Bus stand vor der Schule.“"
-          - "„Am dritten Tag stiegen wir auf den Berg.“"
-          - "„Wieder zu Hause, erzählten wir, was uns am besten gefallen hatte.“"
-        explanation: "Wörter wie „vorher“, „am Morgen“ und „wieder zu Hause“ zeigen den Gang des Textes."
       - type: text
         text: |
-          Du kannst jetzt gliedern. Als Nächstes setzt du Marker und Schere zusammen ein.
+          Du kannst jetzt gliedern. Als Nächstes nimmst du Marker und Schere zusammen an einen Text.

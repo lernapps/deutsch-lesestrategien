@@ -8,14 +8,18 @@ scope: |
   fast alles markiert, hebt nichts mehr hervor. Nur die Wörter markieren, die eine Frage nach dem Inhalt beantworten
   (Wer? Was? Wie? Wann? Wo?).
 blocks:
+  - type: text
+    text: |
+      Du kannst jetzt genau lesen. Nur: Wenn du morgen im Unterricht erzählen sollst, was im Text stand, willst du nicht
+      alles noch einmal lesen müssen. Dafür hinterlässt du beim Lesen Spuren.
   - type: section
     id: einstieg
-    title: Welche Markierung hilft?
+    title: Welche Spur hilft?
     blocks:
       - type: text
         text: |
-          Auf dieser Seite lernst du, in einem Text die wichtigsten Wörter zu markieren. Probiere es vorab: Jemand hat in
-          diesem Satz Wörter markiert. „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz herum.“
+          Vier Kinder haben im selben Satz Wörter markiert: „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz
+          herum.“
       - type: single-choice
         id: sw-drei-markierungen
         text: Welche Markierung hilft dir morgen am besten, wenn du nur noch die markierten Wörter liest?
@@ -37,71 +41,29 @@ blocks:
     id: regel
     title: So findest du Schlüsselwörter
     blocks:
+      - type: text
+        text: |
+          Die hilfreiche Spur ist kurz und erzählt trotzdem den Satz: Eule, jagt, nachts, dreht, Kopf. Solche Wörter
+          beantworten die Fragen **Wer oder was?** und **Was passiert?**, dazu **wann** oder **wo**, wenn du das behalten
+          willst. „Die“, „und“ oder „dabei“ fehlen dir morgen nicht. Ob ein Wort dazugehört, zeigt die **Streichprobe**:
+          Streiche es in Gedanken. Fehlt dann etwas, das du dir merken willst? Zwei kleine Wörter bestehen die Probe
+          fast immer: „nicht“ und „kein“. Sie drehen den Sinn um: „Der Igel schläft nicht“ sagt ohne „nicht“ das Gegenteil.
+
+          **Merke: Markiere so wenig, dass die markierten Wörter allein den Satz noch erzählen.**
       - type: definition
         term: Schlüsselwort
         explanation: Ein Wort, das du brauchst, um später noch zu wissen, worum es in dem Satz ging.
       - type: text
         text: |
-          Ein Schlüsselwort beantwortet meist eine dieser Fragen: **Wer oder was? Was passiert?** Wörter zu **wann** oder
-          **wo** markierst du dazu, wenn du sie dir merken willst. Markiere nur wenige Wörter. Bei jedem hilft die
-          **Streichprobe**: Streiche es in Gedanken. Fehlt dann etwas, das du dir merken willst? Wenn nein, ist es kein
-          Schlüsselwort. Ein „nicht“ oder „kein“ markierst du immer mit, denn es dreht den Sinn um.
-      - type: example
-        title: Beispiel
-        blocks:
-          - type: text
-            text: |
-              „Im Frühling **baut** die **Amsel** ein **Nest** aus Halmen.“ Wer? Die Amsel. Was passiert? Sie baut ein
-              Nest. Die drei Wörter reichen. Willst du auch wissen, woraus, markierst du „Halmen“ dazu. „Im“, „die“ und
-              „ein“ kannst du streichen: Der Sinn bleibt.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: Alles bunt anzustreichen. Wenn fast jedes Wort markiert ist, ist keines mehr wichtig.
-      - type: text
-        text: |
-          Das Werkzeug dazu heißt **Marker**. Er liegt im Lese-Werkzeugkasten: Hier siehst du, was du bisher darin hast.
-          „neu“ kommt auf dieser Seite dazu. Das Fach „Nach dem Lesen“
-          füllt sich später.
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 3
-          neu: neu
-          hilft: Hilft dir,
-          diese: marker
-        nojs: |
-          Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der
-          Marker (wenige Wörter hervorheben).
+          Das Werkzeug dazu heißt **Marker**. Er ist das erste Werkzeug im Fach „Beim Lesen“.
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: sw-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 3
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: marker
-          rejected:
-            - seed: 1
-              answer: nicht-marker
       - type: single-choice
         id: sw-keine
-        text: "„Igel halten keine Winterruhe, sondern Winterschlaf.“ Mia streicht „keine“, weil es so klein ist. Was
+        text:
+          "„Igel halten keine Winterruhe, sondern Winterschlaf.“ (Winterruhe: viel schlafen, aber oft aufwachen und fressen. Winterschlaf: tief und lange schlafen.) Mia streicht „keine“, weil es so klein ist. Was
           stimmt?"
         options:
           - text: Mia hat recht, kleine Wörter sind nie Schlüsselwörter.
@@ -195,4 +157,4 @@ blocks:
             - seed: 1
               answer: { woerter: ["0:0"], schnitte: [], titel: [] }
       - type: text
-        text: Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du einen Text in Abschnitte.
+        text: Marker helfen dir Satz für Satz. Bei einem langen Text brauchst du außerdem den Überblick über seine Teile.

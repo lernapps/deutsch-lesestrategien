@@ -6,81 +6,51 @@ scope: |
   Die Kinder arbeiten einen ganzen kurzen Sachtext durch: erst gliedern, dann Schlüsselwörter markieren und
   Überschriften wählen. Daraus entsteht die Grundlage, den Inhalt kurz wiederzugeben.
 blocks:
+  - type: text
+    text: |
+      Schlüsselwörter und Abschnitte kennst du. Wenn du einen ganzen Text für eine Arbeit oder ein Referat vorbereitest,
+      brauchst du beides, und es kommt auf die Reihenfolge an.
   - type: section
     id: einstieg
-    title: "Beides auf einmal"
+    title: "Zwei Blätter"
     blocks:
       - type: text
         text: |
-          Auf dieser Seite nutzt du Marker und Schere an einem ganzen Text.
+          Kim und Bo bereiten denselben Text vor. Kim markiert vom ersten Wort an, und am Ende ist fast die ganze Seite
+          gelb. Bo liest erst den ganzen Text und markiert danach: Auf dem Blatt leuchten nur wenige Wörter.
       - type: single-choice
         id: gt-einstieg
-        text: "Was machst du zuerst, wenn du Marker und Schere an einem Text nutzen willst?"
+        text: "Warum ist bei Kim fast alles gelb?"
         options:
-          - text: "Alle Wörter der ersten Zeile markieren"
-            correct: false
-            info: "Ohne Überblick weißt du nicht, was wichtig ist."
-          - text: "Den Text einmal ganz lesen und das Thema erfassen"
+          - text: "Kim wusste beim Markieren noch nicht, worum es geht."
             correct: true
-            info: "Erst der Überblick zeigt, was wichtig ist und wo ein neuer Gedanke beginnt."
-          - text: "Zwischen alle Sätze Schnitte setzen"
+            info: "Ohne Überblick sieht jeder Satz wichtig aus."
+          - text: "Kim hatte vermutlich eine längere Fassung des Textes."
             correct: false
-            info: "Dann hat jeder Satz einen eigenen Abschnitt."
-          - text: "Zuerst eine Überschrift erfinden, ohne den Text zu lesen"
+            info: "Beide bereiten denselben Text vor."
+          - text: "Kim hat den Text zweimal ganz durchgelesen, Bo nur einmal."
             correct: false
-            info: "Eine Überschrift braucht den Inhalt."
-        explanation: "Überblick, dann Gliederung, dann Markierungen."
+            info: "Gerade Kim hat vor dem Markieren nicht ganz gelesen."
+          - text: "Kim wollte sich später mehr merken als Bo und hat recht."
+            correct: false
+            info: "Wenn alles gelb ist, fällt nichts mehr auf."
+        explanation: "Erst der Überblick zeigt, was wichtig ist."
   - type: section
     id: regel
     title: "Der Weg durch den Text"
     blocks:
-      - type: example
-        title: "Reihenfolge"
-        blocks:
-          - type: text
-            text: |
-              1. Lies den Text ganz. 2. Frag dich, wo ein neuer Gedanke beginnt. 3. Markiere je Abschnitt wenige
-              Wörter. 4. Wähle eine Überschrift, die zu allen Sätzen passt.
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Beim ersten Lesen schon alles zu markieren. Dann weißt du noch nicht, was wichtig ist.
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 4
-          neu: neu
-          hilft: Hilft dir,
-          diese: "marker,schere"
-        nojs: |
-          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker und Schere.
+      - type: text
+        text: |
+          Ob ein Wort wichtig ist, hängt davon ab, worum es im Ganzen geht. Deshalb liest du zuerst alles. Dann schneidest
+          du den Text in seine Gedanken, denn in einem kurzen Abschnitt erkennst du das Wichtige leichter als auf einer
+          ganzen Seite. Erst jetzt kommt der Marker, wenige Wörter je Abschnitt. Die Überschrift schreibst du zum Schluss:
+          Sie fasst zusammen, was du markiert hast.
+
+          **Merke: Erst lesen und gliedern, dann markieren und überschreiben.**
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: gt-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 4
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: schere
-          rejected:
-            - seed: 1
-              answer: nicht-schere
       - type: vue-component
         id: gt-krake
         component: TextMarker
@@ -100,7 +70,7 @@ blocks:
           beschriftung:
             woerter: Markiere die Schlüsselwörter.
             gliedern: "Teile den Text in Sinnabschnitte (Zahl der Schnitte: {m}) und wähle zu jedem eine Überschrift."
-            alles: "Markiere die Schlüsselwörter, teile den Text (Zahl der Schnitte: {m}) und wähle die Überschriften."
+            alles: "Lies alles. Teile dann den Text (Zahl der Schnitte: {m}), markiere die Schlüsselwörter und wähle die Überschriften."
             schnitt: Nach Satz {satz} schneiden
             abschnitt: Überschrift für Abschnitt {k}
             loesungWoerter: "Schlüsselwörter:"
@@ -117,6 +87,7 @@ blocks:
                   - 1:2
                   - 1:3
                   - 2:3
+                  - 3:3
                   - 3:4
                   - 4:1
                   - 4:5
@@ -151,16 +122,16 @@ blocks:
         text: "Ein Abschnitt erzählt, dass Eichhörnchen im Herbst Nüsse verstecken, sie mit der Nase wiederfinden und
           manche vergessen. Welche Überschrift passt?"
         options:
-          - text: "Nüsse"
+          - text: "Nüsse im feuchten Laub"
             correct: false
             info: "Zu eng: Verstecken, Finden und Vergessen fehlen."
           - text: "Der Vorrat für den Winter"
             correct: true
             info: "Alle drei Aussagen handeln vom Vorrat."
-          - text: "Tiere im Wald"
+          - text: "Wie Waldtiere überwintern"
             correct: false
             info: "Zu weit: Es geht um Eichhörnchen und ihre Verstecke."
-          - text: "Die Nase"
+          - text: "Die feine Spürnase"
             correct: false
             info: "Das ist nur ein Teil eines Satzes."
         explanation: "Die Überschrift nennt, was alle Sätze verbindet."
@@ -183,7 +154,7 @@ blocks:
           beschriftung:
             woerter: Markiere die Schlüsselwörter.
             gliedern: "Teile den Text in Sinnabschnitte (Zahl der Schnitte: {m}) und wähle zu jedem eine Überschrift."
-            alles: "Markiere die Schlüsselwörter, teile den Text (Zahl der Schnitte: {m}) und wähle die Überschriften."
+            alles: "Lies alles. Teile dann den Text (Zahl der Schnitte: {m}), markiere die Schlüsselwörter und wähle die Überschriften."
             schnitt: Nach Satz {satz} schneiden
             abschnitt: Überschrift für Abschnitt {k}
             loesungWoerter: "Schlüsselwörter:"
@@ -229,26 +200,71 @@ blocks:
                 titel:
                   - So atmet er
                   - Was er für den Boden tut
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
+      - type: vue-component
+        id: gt-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 4
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: schere
+          rejected:
+            - seed: 1
+              answer: nicht-schere
+  - type: section
+    id: selbst
+    title: "Ein Zettel für Paula"
+    blocks:
+      - type: example
+        title: "Paulas Zettel (ausgedacht), ganz angestrichen"
+        blocks:
+          - type: text
+            text: |
+              **Die Theaterprobe am Montag findet nicht in der Aula statt. Wir treffen uns um 15 Uhr im Musikraum. Bringt
+              euer Textheft mit, aber keine Kostüme. Die Aufführung ist am Freitag in der Aula. Eure Familien dürfen ab 18
+              Uhr kommen. Karten gibt es kostenlos im Sekretariat.**
       - type: open-task
         id: gt-offen
         task: |
-          Lies: „Frösche legen im Frühling Eier ins Wasser. Aus den Eiern schlüpfen Kaulquappen. Nach einigen
-          Wochen wachsen ihnen Beine. Der erwachsene Frosch geht an Land. Er frisst Fliegen und andere Insekten.“ Teile den Text in zwei Sinnabschnitte, gib jedem eine Überschrift und nenne je zwei
-          Schlüsselwörter.
+          Paula schreibt dir (ausgedacht): „Ich habe alles angestrichen und finde jetzt nichts wieder. Hilfst du mir?“
+
+          Schreibe Paula: Teile den Zettel in zwei Abschnitte, gib jedem eine Überschrift und nenne je Abschnitt höchstens
+          acht Schlüsselwörter. Erkläre ihr, welche zwei kleinen Wörter sie auf keinen Fall weglassen darf.
         points:
-          - text: "Der Schnitt liegt dort, wo es nicht mehr um das Heranwachsen geht."
+          - text: "Der Schnitt liegt nach dem dritten Satz: erst die Probe am Montag, dann die Aufführung am Freitag."
             source: /markieren-und-gliedern/sinnabschnitte/#regel
-          - text: "Jede Überschrift passt zum ganzen Abschnitt."
+          - text: "Die Überschriften passen zu allen Sätzen, etwa „Probe am Montag“ und „Aufführung am Freitag“."
             source: /markieren-und-gliedern/sinnabschnitte/#regel
-          - text: "Je Abschnitt nur wenige Schlüsselwörter."
+          - text: "Je Abschnitt höchstens acht Wörter: Probe etwa nicht Aula, 15 Uhr, Musikraum, Textheft, keine Kostüme; Aufführung etwa Freitag, Aula, 18 Uhr, Karten."
+            source: /markieren-und-gliedern/schluesselwoerter/#regel
+          - text: "„Nicht“ und „keine“: Ohne sie geht Paula in die Aula und bringt ein Kostüm mit."
             source: /markieren-und-gliedern/schluesselwoerter/#regel
         solution: |
-          Schnitt nach dem dritten Satz (auch nach dem vierten ist er begründbar, wenn die Überschrift dazu
-          passt).
-
-          Abschnitt 1: „Vom Ei zur Kaulquappe mit Beinen“ (Eier, Kaulquappen).
-
-          Abschnitt 2: „Das Leben als Frosch“ (Land, Fliegen).
+          „Paula, schneide nach dem Satz mit den Kostümen. Der erste Teil heißt ‚Probe am Montag‘: nicht Aula, 15 Uhr,
+          Musikraum, Textheft, keine Kostüme. Der zweite Teil heißt ‚Aufführung am Freitag‘: Freitag, Aula, 18 Uhr, Karten.
+          Lass ‚nicht‘ und ‚keine‘ nie weg, sonst stehst du am Montag im Kostüm in der Aula.“
       - type: text
         text: |
-          Du hast das Fach „Beim Lesen“ zur Hälfte gefüllt. Als Nächstes stellst du Fragen an den Text.
+          Das Fach „Beim Lesen“ hat jetzt Marker und Schere. Im nächsten Kapitel prüfst du, ob du einen Text verstanden hast, und klärst Wörter.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 4
+          neu: neu
+          hilft: Hilft dir,
+          diese: "marker,schere"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker und Schere.

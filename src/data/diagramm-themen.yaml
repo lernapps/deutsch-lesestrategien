@@ -5,8 +5,8 @@
   zaehlt: Zwerge
   kategorien: [Kohlrabi, Erbsen, Rote Bete, Möhren]
   nichts:
-    - "Kohlrabi ist gesünder als die anderen Gemüse."
-    - "Die Zwerge essen ihr Lieblingsgemüse jeden Tag."
+    - "Kohlrabi ist gesünder als Erbsen."
+    - "Möhren wachsen schneller als Rote Bete."
 - id: buecher
   spalte: Buchsorte
   titel: Ausgeliehene Bücher der Bücherei Sonnental (ausgedacht)
@@ -17,12 +17,12 @@
     - "Die Sachbücher sind länger als die Krimis."
 - id: haustiere
   spalte: Haustier
-  titel: Haustiere der Klasse 1 im Land der Murmeln (ausgedacht)
+  titel: Haustiere der Murmelklasse (ausgedacht)
   zaehlt: Tiere
   kategorien: [Hunde, Katzen, Fische, Hamster]
   nichts:
     - "Katzen sind ruhiger als Hunde."
-    - "Die Kinder kümmern sich gut um ihre Tiere."
+    - "Hunde brauchen mehr Pflege als Fische."
 - id: ausflug
   spalte: Ziel
   titel: Stimmen für das Ausflugsziel der Waldschule (ausgedacht)
@@ -30,7 +30,7 @@
   kategorien: [Zoo, Museum, Burg, See]
   nichts:
     - "Am See kostet der Eintritt weniger als im Zoo."
-    - "Die Kinder waren schon einmal im Museum."
+    - "Den Kindern hat das Museum früher besser gefallen als die Burg."
 - id: saft
   spalte: Getränk
   titel: Verkaufte Becher am Saftstand beim Schulfest (ausgedacht)

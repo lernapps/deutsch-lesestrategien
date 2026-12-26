@@ -19,7 +19,7 @@
     - "*Honigbienen* ~zeigen~ einander mit einem *Tanz*, wo es ~gutes~ *Futter* gibt."
     - "Die ~Tänzerin~ ~wackelt~ dabei ~heftig~ mit dem ~Hinterleib~."
     - "Die *Richtung*, in die sie beim ~Wackeln~ läuft, ~verrät~ den anderen den ~Weg~ zum Futter."
-    - "Je *länger* das ~Wackeln~ ~dauert~, desto *weiter* ist der ~Weg~."
+    - "Je *länger* das *Wackeln* ~dauert~, desto *weiter* ist der ~Weg~."
 # Zum Gliedern und für den ganzen Text. Fakten: NABU (Amsel, Biber, Eichhörnchen, Regenwurm), Greenpeace, Spektrum (Krake).
 - id: amsel
   titel: Die Amsel
@@ -77,9 +77,9 @@
   titel: Der Krake
   saetze:
     - "Der *Krake* hat ~acht~ *Arme* mit vielen *Saugnäpfen*."
-    - "Er hat *keine* *Knochen* und ~zwängt~ sich durch ~enge~ Spalten."
+    - "Er hat *keine* *Knochen* und ~zwängt~ sich durch ~enge~ ~Spalten~."
     - "Mit seinem harten *Schnabel* ~knackt~ er die ~Schalen~ von ~Krebsen~ und ~Muscheln~."
-    - "Außerdem hat er ~drei~ *Herzen*."
+    - "Außerdem hat er *drei* *Herzen*."
     - "Seine *Haut* kann in ~Sekunden~ *Farbe* und ~Muster~ *wechseln*."
     - "So *tarnt* er sich vor ~Feinden~ zwischen Steinen und Algen."
   grenzen:
@@ -112,7 +112,7 @@
     - titel: Was er für den Boden tut
       falsch:
         - { text: Sein Kot, hinweis: "Nennt das nur den letzten Satz oder alles?" }
-        - { text: Tiere im Garten, hinweis: "Kommt ein Feind vor?" }
+        - { text: Tiere im Garten, hinweis: "Geht es um mehrere Tiere oder um eines?" }
 - id: schulgarten
   titel: Unser Schulgarten
   saetze:

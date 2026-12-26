@@ -6,13 +6,24 @@ scope: |
   Die Kinder lesen aus Kreisdiagrammen Anteile: die Hälfte, ein Viertel, mehr als die Hälfte, weniger als ein
   Viertel. Alle Zahlen sind ausgedacht.
 blocks:
+  - type: text
+    text: |
+      Säulen zeigen, wie viel. Oft willst du aber wissen, welcher Teil vom Ganzen etwas ist, zum Beispiel ob bei einer
+      Abstimmung in der Klasse mehr als die Hälfte für etwas ist.
   - type: section
     id: einstieg
-    title: "Ein Kuchen aus Stücken"
+    title: "Ein Kreis aus Stücken"
     blocks:
-      - type: text
-        text: |
-          Ein Kreis zeigt das Ganze. Jedes Stück ist ein Anteil davon.
+      - type: vue-component
+        component: DiagrammAnsicht
+        props:
+          art: kreis
+          titel: "Ein Kreis mit drei Stücken"
+          zaehlt: Teile
+          kategorie: Stück
+          kategorien: [Erstes Stück, Zweites Stück, Drittes Stück]
+          werte: [2, 1, 1]
+        nojs: "Ein Kreis mit drei Stücken: eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß."
       - type: single-choice
         id: kd-einstieg
         text: "Ein Kreis hat drei Stücke: Eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß.
@@ -33,60 +44,25 @@ blocks:
         explanation: "Alle Stücke zusammen ergeben den ganzen Kreis."
   - type: section
     id: regel
-    title: "Halb und Viertel erkennen"
+    title: "Halb, Viertel, mehr als halb"
     blocks:
+      - type: text
+        text: |
+          Weil der ganze Kreis alles ist, verraten dir die Stücke ihren Anteil schon durch ihre Form. Ein halber Kreis ist
+          die Hälfte, ein rechter Winkel in der Mitte ein Viertel. „Mehr als die Hälfte“ ist erst ein Stück, das größer ist
+          als ein halber Kreis. Das größte Stück zu sein, reicht dafür noch nicht.
+
+          **Merke: Ein Stück zeigt den Anteil, nicht die Anzahl.**
       - type: definition
         term: Kreisdiagramm
         explanation: "Ein Kreis, dessen Stücke Anteile an einem Ganzen zeigen."
-      - type: example
-        title: "So erkennst du"
-        blocks:
-          - type: text
-            text: |
-              Halber Kreis: die Hälfte. Rechter Winkel am Mittelpunkt: ein Viertel. Größer als halb: mehr als
-              die Hälfte. Manchmal stehen Anteile in **Prozent**, das heißt „von hundert“: 50 Prozent sind die
-              Hälfte, 25 Prozent ein Viertel.
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Die Stücke mit der Anzahl zu verwechseln. Ein Kreis zeigt Anteile, nicht, wie viele Kinder es
-              sind.
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 9
-          neu: neu
-          hilft: Hilft dir,
-          diese: "diagramm"
-        nojs: |
-          Der Lese-Werkzeugkasten, eigene Werkzeuge: Bauplan und Diagramm-Leser.
+      - type: text
+        text: |
+          Auch dafür nimmst du den **Diagramm-Leser**.
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: kd-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 9
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: diagramm
-          rejected:
-            - seed: 1
-              answer: nicht-diagramm
       - type: vue-component
         id: kd-anteil
         component: DiagrammLeser
@@ -161,40 +137,94 @@ blocks:
               answer: stimmt
       - type: single-choice
         id: kd-grenze
-        text: "Ein Kreis zeigt: die Hälfte der Kinder mag Hunde. Weißt du, wie viele Kinder das sind?"
+        text: "In der Igelgruppe sind 20 Kinder, in der Fuchsgruppe 28. In beiden Kreisen ist das Stück „Hunde“ genau die Hälfte. Wo mögen mehr Kinder Hunde?"
         options:
-          - text: "Ja, es sind immer 50."
-            correct: false
-            info: "Die Hälfte ist ein Anteil, keine feste Zahl."
-          - text: "Nein, dafür brauchst du die Zahl aller Kinder."
+          - text: "In der Fuchsgruppe, und zwar 4 Kinder mehr."
             correct: true
-            info: "Die Hälfte von 20 ist etwas anderes als die Hälfte von 100."
-          - text: "Ja, es sind zwei Kinder."
+            info: "Die Hälfte von 28 ist 14, die Hälfte von 20 ist 10."
+          - text: "In beiden gleich viele, die Stücke sind gleich."
             correct: false
-            info: "Das kann niemand aus einem Anteil ablesen."
-          - text: "Nein, weil ein Kreis keine Kinder zeigen kann."
+            info: "Gleich große Stücke heißen gleicher Anteil, nicht gleiche Anzahl."
+          - text: "In der Fuchsgruppe, und zwar 8 Kinder mehr."
             correct: false
-            info: "Er zeigt Anteile von Kindern."
-        explanation: "Anteile sagen nichts über die Anzahl."
+            info: "8 ist der Unterschied aller Kinder, nicht der Hälften."
+          - text: "Das kann man trotz beider Zahlen nicht sagen."
+            correct: false
+            info: "Mit dem Anteil und der Zahl aller Kinder kannst du es ausrechnen."
+        explanation: "Ein Anteil wird erst mit der Gesamtzahl zur Anzahl."
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
+      - type: vue-component
+        id: kd-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 9
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: diagramm
+          rejected:
+            - seed: 1
+              answer: nicht-diagramm
+  - type: section
+    id: selbst
+    title: "Wohin geht der Ausflug?"
+    blocks:
+      - type: table
+        caption: Abstimmung der Klasse über den Ausflug, jedes Kind eine Stimme (ausgedacht)
+        header: [Ziel, Stimmen]
+        rows:
+          - [Schwimmbad, "12"]
+          - [Wandern, "8"]
+          - [Museum, "4"]
+      - type: vue-component
+        component: DiagrammAnsicht
+        props:
+          art: kreis
+          titel: "Dieselbe Abstimmung als Kreisdiagramm (ausgedacht)"
+          zaehlt: Stimmen
+          kategorie: Ziel
+          kategorien: [Schwimmbad, Wandern, Museum]
+          werte: [12, 8, 4]
+        nojs: "Kreisdiagramm: Schwimmbad 12, Wandern 8, Museum 4 Stimmen."
       - type: open-task
         id: kd-offen
         task: |
-          Erfinde eine kleine Umfrage mit drei Antworten (Zahlen ausdenken). Schreibe eine Tabelle, nenne zwei
-          Dinge, die man daraus lesen kann, und eines, das man nicht daraus lesen kann.
+          Euer Klassensprecher schreibt in den Klassenchat (ausgedacht): „Mehr als die Hälfte will ins Schwimmbad, das ist klar!
+          Und wer Wandern gewählt hat, mag eben kein Wasser.“
+
+          Antworte ihm freundlich. Prüfe beide Behauptungen an der Tabelle und sage, wie groß der Anteil fürs Schwimmbad
+          ist.
         points:
-          - text: "Drei Antworten mit Zahlen, die als ausgedacht gekennzeichnet sind."
-            source: /diagramme/tabellen/#regel
-          - text: "Zwei Aussagen, die man an den Zahlen prüfen kann."
-            source: /diagramme/saeulen-und-balken/#regel
-          - text: "Eine Frage, die die Zahlen nicht beantworten, etwa nach dem Grund."
+          - text: "Das Schwimmbad hat die meisten Stimmen: 12 von 24, also genau die Hälfte."
+            source: /diagramme/kreisdiagramme/#regel
+          - text: "Nicht mehr als die Hälfte: Wandern und Museum haben zusammen auch 12. Dafür bräuchte es 13."
+            source: /diagramme/kreisdiagramme/#regel
+          - text: "Warum jemand Wandern gewählt hat, zeigt die Tabelle nicht."
             source: /diagramme/tabellen/#regel
         solution: |
-          Umfrage (ausgedacht): Lieblingsfach Sport 10, Kunst 6, Mathe 4.
-
-          Man liest: Sport mögen die meisten; Kunst hat 2 Stimmen mehr als Mathe.
-
-          Man liest nicht, warum sie Sport mögen.
+          „Es haben 24 Kinder abgestimmt, 12 davon für das Schwimmbad. Das sind die meisten Stimmen, aber genau die Hälfte, nicht mehr,
+          denn Wandern und Museum haben zusammen auch 12. Ab 13 Stimmen wäre es mehr. Warum acht Kinder wandern wollen,
+          sehen wir in der Tabelle nicht. Frag sie doch.“
       - type: text
         text: |
-          Damit ist dein Lese-Werkzeugkasten voll: Vor, beim und nach dem Lesen, dazu Bauplan und
-          Diagramm-Leser.
+          Damit ist dein Lese-Werkzeugkasten voll: die drei Fächer, dazu Bauplan und Diagramm-Leser.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 9
+          neu: neu
+          hilft: Hilft dir,
+          diese: "diagramm"
+        nojs: |
+          Der Lese-Werkzeugkasten, eigene Werkzeuge: Bauplan und Diagramm-Leser.

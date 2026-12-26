@@ -6,16 +6,17 @@ scope: |
   Die Kinder stellen Fragen an einen kurzen Text und erkennen, ob die Antwort an einer Stelle, an mehreren
   Stellen oder gar nicht im Text steht. Diese Fragen heißen auch W-Fragen: wer, was, wann, wo, warum, wie.
 blocks:
+  - type: text
+    text: |
+      Markiert und gegliedert ist ein Text schnell. Ob du ihn verstanden hast, zeigt das noch nicht. Oft merkst du es erst,
+      wenn jemand nachfragt und dir nichts einfällt. Diese Frage kannst du dir selbst stellen.
   - type: section
     id: einstieg
-    title: "Verstanden oder nur gelesen?"
+    title: "„Alles verstanden“"
     blocks:
       - type: text
         text: |
-          Auf dieser Seite fragst du den Text. Lies zuerst.
-      - type: text
-        text: |
-          Du darfst im Text markieren, musst aber nicht.
+          Lies den Text.
       - type: vue-component
         id: fr-lesen
         component: TextReader
@@ -30,76 +31,46 @@ blocks:
         nojs: { file: biber }
       - type: single-choice
         id: fr-einstieg
-        text: "Was zeigt dir am besten, dass du den Absatz verstanden hast?"
+        text:
+          "Lena liest den Text und sagt: „Alles verstanden.“ Ihr Bruder fragt: „Warum baut der Biber Dämme?“ Lena stockt.
+          Was zeigt das?"
         options:
-          - text: "Du kannst jeden Satz des Absatzes auswendig aufsagen."
-            correct: false
-            info: "Auswendig wissen heißt noch nicht verstehen."
-          - text: "Du kannst eine Frage zum Inhalt stellen und beantworten."
+          - text: "Gelesen zu haben heißt noch nicht, verstanden zu haben."
             correct: true
-            info: "Wer fragen und antworten kann, hat den Gedanken erfasst."
-          - text: "Du hast ihn schnell zu Ende gelesen."
+            info: "Die Antwort steht im Text, aber Lena hat sie nicht bemerkt."
+          - text: "Die Antwort auf diese Frage steht gar nicht im Text."
             correct: false
-            info: "Tempo sagt nichts über das Verstehen."
-          - text: "Du kennst die Anzahl der Sätze."
+            info: "Lies den letzten Absatz noch einmal."
+          - text: "Lena hätte den ganzen Text auswendig lernen müssen."
             correct: false
-            info: "Das sagt nichts über den Inhalt."
-        explanation: "Eigene Fragen sind eine Probe aufs Verstehen."
+            info: "Auswendig aufsagen kann man auch, was man nicht versteht."
+          - text: "Der Bruder hat eine Frage gestellt, die nicht zählt."
+            correct: false
+            info: "Die Frage passt genau zum Text."
+        explanation: "Eine eigene Frage ist eine Probe aufs Verstehen."
   - type: section
     id: regel
-    title: "Drei Arten von Antworten"
+    title: "Frag den Text"
     blocks:
+      - type: text
+        text: |
+          Lena hätte sich die Frage selbst stellen können, dann hätte sie die Lücke bemerkt. Nach jedem Absatz fragst du
+          deshalb: Wer, was, wo, wann, warum, wie? Beim Suchen der Antwort erlebst du drei Fälle. Manchmal steht sie in
+          einem Satz („Welche Farbe haben die Zähne?“). Manchmal sammelst du sie aus mehreren („Was erfährst du über sein
+          Zuhause?“). Und manchmal steht sie gar nicht da („Wann kommen die Jungen zur Welt?“). Dann rätst du nicht, sondern
+          sagst: Das sagt der Text nicht.
+
+          **Merke: Eine Antwort gilt erst, wenn du die Stelle im Text zeigen kannst.**
       - type: definition
         term: W-Frage
-        explanation: "Eine Frage, die mit Wer, Was, Wann, Wo, Warum, Wie, Womit oder Woraus beginnt."
-      - type: example
-        title: "Beispiel: der Biber-Text"
-        blocks:
-          - type: text
-            text: |
-              An **einer** Stelle: „Wo wohnt er?“ (ein Satz nennt es). An **mehreren** Stellen: „Wie sieht er
-              aus?“ (Schwanz und Fell in einem Satz, Zähne im nächsten). **Nicht** im Text: „Wann kommen die
-              Jungen zur Welt?“
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Eine Antwort zu raten, weil ein Wort passt. Prüfe: Steht die Antwort wirklich da?
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 5
-          neu: neu
-          hilft: Hilft dir,
-          diese: "fragezeichen"
-        nojs: |
-          Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Fragezeichen.
+        explanation: "Eine Frage, die mit einem Fragewort wie Wer, Was, Wann, Wo, Warum oder Wie beginnt."
+      - type: text
+        text: |
+          Dein Werkzeug dafür ist das **Fragezeichen** im Fach „Beim Lesen“.
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: fr-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 5
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: fragezeichen
-          rejected:
-            - seed: 1
-              answer: nicht-fragezeichen
       - type: vue-component
         id: fr-sortieren
         component: Sortieren
@@ -140,12 +111,12 @@ blocks:
           tasks:
             - task: "Frage: Wo liegt der Eingang? Markiere die Stelle mit der Antwort."
               category: Antwort
-              share: 0.4
+              share: 0.3
               passages:
                 - "Der Eingang liegt unter Wasser"
             - task: "Frage: Womit staut der Biber das Wasser? Markiere die Stelle mit der Antwort."
               category: Antwort
-              share: 0.4
+              share: 0.1
               passages:
                 - mit Dämmen
         examples:
@@ -176,6 +147,22 @@ blocks:
             correct: false
             info: "Darauf antwortet „aus Ästen und Schlamm“."
         explanation: "Das Fragewort verrät, welche Art Antwort du suchst."
+      - type: open-task
+        id: fr-offen
+        task: |
+          Deine Banknachbarin hat den Biber-Text gelesen und sagt (ausgedacht): „Alles klar, hab ich.“ Schreib ihr drei
+          Fragen, mit denen sie das prüfen kann: eine, deren Antwort in einem Satz steht, eine, für die man mehrere Sätze
+          braucht, und eine, die der Text nicht beantwortet. Schreib zu jeder die Antwort dazu.
+        points:
+          - text: "Frage eins hat ihre Antwort in genau einem Satz, etwa zu den Zähnen, zum Eingang oder zum Futter im Winter."
+            source: /fragen-und-woerter/fragen-an-den-text/#regel
+          - text: "Frage zwei braucht mehrere Sätze, etwa zum Körper oder zum Zuhause des Bibers."
+            source: /fragen-und-woerter/fragen-an-den-text/#regel
+          - text: "Frage drei beantwortet der Text nicht, und ich habe dort „steht nicht da“ geschrieben."
+            source: /fragen-und-woerter/fragen-an-den-text/#regel
+        solution: |
+          „Wo liegt der Eingang der Burg? Unter Wasser. Wie wohnt der Biber? In einer Burg aus Ästen und Schlamm, mit dem
+          Eingang unter Wasser, und bei flachem Wasser staut er es. Wie viele Junge bekommt er? Das steht nicht da.“
       - type: text
         text: |
-          Du kannst jetzt fragen. Als Nächstes klärst du Wörter, die du nicht kennst.
+          Manchmal findest du keine Antwort, weil du ein Wort nicht kennst. Solche Wörter klärst du als Nächstes.
