@@ -12,6 +12,9 @@ blocks:
     blocks:
       - type: text
         text: |
+          In diesem Kapitel prüfst du, ob du einen Text wirklich verstanden hast, und klärst Wörter, die du nicht kennst.
+          Für manche Wörter brauchst du dabei das Wörterbuch. Das kannst du hier auffrischen.
+
           Ich kann die Schreibung eines Wortes im Wörterbuch und mit einer digitalen Rechtschreibhilfe (ein Programm, das Fehler anzeigt)
           nachschlagen.
 

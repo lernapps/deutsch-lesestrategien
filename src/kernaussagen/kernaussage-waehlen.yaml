@@ -6,14 +6,18 @@ scope: |
   Die Kinder unterscheiden die Kernaussage eines kurzen Textes von zu engen (nur eine Einzelheit) und zu weiten
   (zu allgemeinen) Sätzen.
 blocks:
+  - type: text
+    text: |
+      Du hast einen Text verstanden. Dann fragt jemand beim Abendessen: „Worum ging's denn?“ Alles nacherzählen will
+      niemand hören. Ein Satz, der das Wichtigste trifft, reicht.
   - type: section
     id: einstieg
-    title: "Was bleibt?"
+    title: "Welcher Satz trifft es?"
     blocks:
       - type: text
         text: |
-          Lies: „Fledermäuse jagen nachts Insekten. Sie orientieren sich mit Rufen, deren Echo ihnen zeigt, wo
-          die Beute ist.“
+          Lies: „Fledermäuse jagen nachts Insekten. Sie orientieren sich mit Rufen, deren Echo ihnen zeigt, wo die Beute
+          ist.“
       - type: single-choice
         id: kw-einstieg
         text: "Welcher Satz sagt das Wichtigste?"
@@ -33,59 +37,26 @@ blocks:
         explanation: "Die Kernaussage passt zum ganzen Text."
   - type: section
     id: regel
-    title: "Die Probe"
+    title: "Nicht zu eng, nicht zu weit"
     blocks:
+      - type: text
+        text: |
+          „Fledermäuse stoßen beim Fliegen laute Rufe aus“ stimmt, erzählt aber nur ein Stück: Die Jagd fehlt. Der Satz ist
+          zu eng. „Fledermäuse sind Tiere“ stimmt auch, passt aber auf jeden Text über Fledermäuse. Er ist zu weit. Gesucht
+          ist der Satz, unter dem alles Wichtige aus diesem Text Platz hat. Das ist nicht immer der erste Satz, deshalb
+          schreibst du ihn nicht einfach ab, sondern prüfst deinen Vorschlag an jedem Satz des Textes.
+
+          **Merke: Eine Kernaussage deckt den ganzen Text ab und sagt etwas, das nur zu ihm passt.**
       - type: definition
         term: Kernaussage
         explanation: "Das Wichtigste eines Textes in einem Satz."
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: |
-              Zu eng: „Fledermäuse rufen.“ Zu weit: „Tiere jagen.“ Passend: „Fledermäuse finden mit Echos ihre
-              Beute.“
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Den ersten Satz abzuschreiben. Er ist nicht immer das Wichtigste. Prüfe: Deckt mein Satz den
-              ganzen Text?
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 7
-          neu: neu
-          hilft: Hilft dir,
-          diese: "kernaussage"
-        nojs: |
-          Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
+      - type: text
+        text: |
+          Die **Kernaussage** ist das Werkzeug im dritten Fach, „Nach dem Lesen“.
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: kw-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 7
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: kernaussage
-          rejected:
-            - seed: 1
-              answer: nicht-kernaussage
       - type: vue-component
         id: kw-sortieren
         component: Sortieren
@@ -135,23 +106,6 @@ blocks:
             correct: false
             info: "Zu eng: Nahrung und Burg fehlen."
         explanation: "Prüfe an jedem Teil des Textes."
-      - type: single-choice
-        id: kw-probe
-        text: "Woran erkennst du, dass deine Kernaussage zu eng ist?"
-        options:
-          - text: "Sie ist sehr kurz."
-            correct: false
-            info: "Kurz kann gerade richtig sein."
-          - text: "Ein großer Teil des Textes passt nicht dazu."
-            correct: true
-            info: "Dann nennt sie nur eine Einzelheit."
-          - text: "Sie nennt kein Tier."
-            correct: false
-            info: "Das hängt vom Text ab."
-          - text: "Sie beginnt nicht mit der Überschrift des Textes."
-            correct: false
-            info: "Der Anfang spielt keine Rolle."
-        explanation: "Die Kernaussage muss den ganzen Text tragen."
       - type: matching
         id: kw-paare
         text: "Jeder kurze Text hat eine Kernaussage. Ordne zu."
@@ -165,4 +119,4 @@ blocks:
         explanation: "Die Kernaussage fasst alle Sätze eines Textes zusammen."
       - type: text
         text: |
-          Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.
+          Du findest jetzt die Kernaussage. Als Nächstes sagst du sie mit deinen eigenen Worten.

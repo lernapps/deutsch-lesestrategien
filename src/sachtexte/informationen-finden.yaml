@@ -6,16 +6,17 @@ scope: |
   Die Kinder finden in einem gegliederten Sachtext Informationen: Sie wählen über die Zwischenüberschrift den
   Abschnitt und lesen dort genau.
 blocks:
+  - type: text
+    text: |
+      Die Teile einer Sachtext-Seite kennst du. Jetzt nutzt du sie wie im Alltag: mit einer Frage im Kopf und wenig Zeit,
+      etwa wenn du für morgen nur wissen musst, wo ein Eichhörnchen wohnt.
   - type: section
     id: einstieg
     title: "Erst der Wegweiser"
     blocks:
       - type: text
         text: |
-          Lies den Sachtext. Du musst noch nichts behalten.
-      - type: text
-        text: |
-          Du darfst im Text markieren, musst aber nicht.
+          Lies den Sachtext einmal durch. Behalten musst du noch nichts.
       - type: vue-component
         id: if-lesen
         component: TextReader
@@ -48,56 +49,21 @@ blocks:
         explanation: "Manchmal nennt die Überschrift das Wort aus deiner Frage nicht."
   - type: section
     id: regel
-    title: "So findest du"
+    title: "Von der Frage zur Stelle"
     blocks:
-      - type: example
-        title: "Vorgehen"
-        blocks:
-          - type: text
-            text: |
-              1. Frage klären. 2. Zwischenüberschriften ansehen. 3. Im passenden Abschnitt genau lesen. 4.
-              Antwort mit dem Text prüfen.
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Beim ersten passenden Wort aufzuhören. Lies den Satz zu Ende: „keinen Winterschlaf, sondern
-              Winterruhe“ hat zwei Hälften.
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 8
-          neu: neu
-          hilft: Hilft dir,
-          diese: "bauplan"
-        nojs: |
-          Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
+      - type: text
+        text: |
+          Im Januar ist Winter, deshalb führt dich „Durch den Winter“ hin, obwohl deine Frage das Wort nicht enthält. So
+          gehst du immer vor: Du klärst deine Frage, überlegst, welche Zwischenüberschrift dazu gehört, und liest dort
+          genau. Lies den Satz bis zum Ende. „Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe“ hat zwei Hälften,
+          und wer bei „Winterschlaf“ aufhört, behauptet das Gegenteil. Steht unter der Überschrift nichts, schau in
+          Bildunterschrift und Kasten.
+
+          **Merke: Die Überschrift führt dich zum Abschnitt, der ganze Satz gibt die Antwort.**
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: if-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 8
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: bauplan
-          rejected:
-            - seed: 1
-              answer: nicht-bauplan
       - type: vue-component
         id: if-belege
         component: MarkingExercise
@@ -126,15 +92,6 @@ blocks:
               answer:
                 - from: 0
                   to: 0
-      - type: ordering
-        id: if-reihe
-        text: "Du willst wissen, ob Eichhörnchen Winterschlaf halten. Ordne."
-        items:
-          - "Die Frage klären"
-          - "Die Zwischenüberschriften ansehen"
-          - "„Durch den Winter“ genau lesen"
-          - "Die Antwort mit dem Satz vergleichen"
-        explanation: "Vom Wegweiser zum Satz."
       - type: single-choice
         id: if-kasten
         text: "Wo im Text erfährst du, was aus einem vergessenen Nussversteck werden kann?"
@@ -187,23 +144,80 @@ blocks:
             correct: false
             info: "Im Text steht „viele“, nicht „alle“."
         explanation: "„Viele“ ist etwas anderes als „alle“."
+      - type: vue-component
+        id: if-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 8
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: bauplan
+          rejected:
+            - seed: 1
+              answer: nicht-bauplan
+  - type: section
+    id: selbst
+    title: "Fragen von Mira"
+    blocks:
+      - type: note
+        title: "Der Wochenmarkt in Kleinwiesental (ausgedacht)"
+        blocks:
+          - type: text
+            text: |
+              Auf dem Markt trifft sich das halbe Dorf.
+
+              **Wann und wo**
+
+              Jeden Mittwoch und Samstag von 8 bis 13 Uhr auf dem Rathausplatz.
+
+              **Was es gibt**
+
+              Obst, Gemüse, Brot und Käse.
+
+              [Hier steht ein Foto.]
+
+              *Am Stand mit der grünen Plane gibt es den Käse.*
+
+              **Gut zu wissen:** Wer eine eigene Tasche mitbringt, bekommt beim Bäckerstand ein Brötchen geschenkt.
       - type: open-task
         id: if-offen
         task: |
-          Schreibe zwei Fragen zum Eichhörnchen-Text, die man nur mit verschiedenen Zwischenüberschriften
-          beantworten kann. Nenne zu jeder die Überschrift und die Antwort.
+          Mira ist neu in eurer Klasse und schreibt dir (ausgedacht): „Kann ich am Freitag auf den Markt gehen? Wo gibt es
+          Käse? Lohnt es sich, eine Tasche mitzunehmen? Und kann man dort mit Karte zahlen?“
+
+          Antworte auf alle vier Fragen und sage bei jeder, wo auf der Seite du nachgesehen hast.
         points:
-          - text: "Zwei Fragen, deren Antworten im Text stehen."
+          - text: "Freitag: Nein, nur Mittwoch und Samstag („Wann und wo“)."
             source: /sachtexte/informationen-finden/#regel
-          - text: "Du nennst zu jeder Frage die passende Zwischenüberschrift."
+          - text: "Käse: am Stand mit der grünen Plane (Bildunterschrift)."
             source: /sachtexte/bauteile/#regel
-          - text: "Die Antworten stimmen mit dem Text."
+          - text: "Tasche: Ja, beim Bäckerstand gibt es dafür ein Brötchen („Gut zu wissen“, der Kasten)."
+            source: /sachtexte/bauteile/#regel
+          - text: "Karte: Das steht nicht auf der Seite. Ich habe nichts erfunden."
             source: /sachtexte/informationen-finden/#regel
-          - text: "Ganze Sätze."
-            kind: form
         solution: |
-          Wo wohnt das Eichhörnchen? („Wo es wohnt“: in Wäldern, Parks und Gärten.) Was frisst es? („Was es
-          frisst“: Samen, Nüsse und Kastanien.)
+          „Am Freitag ist kein Markt, nur mittwochs und samstags, das steht unter ‚Wann und wo‘. Den Käse findest du am
+          Stand mit der grünen Plane, das sagt die Bildunterschrift. Nimm eine Tasche mit, laut Kasten bekommst du dann beim
+          Bäckerstand ein Brötchen. Ob man mit Karte zahlen kann, steht nicht da.“
       - type: text
         text: |
           Du findest dich in Sachtexten zurecht. Als Nächstes liest du Zahlen aus Tabellen und Diagrammen.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 8
+          neu: neu
+          hilft: Hilft dir,
+          diese: "bauplan"
+        nojs: |
+          Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.

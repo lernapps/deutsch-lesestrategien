@@ -6,17 +6,17 @@ scope: |
   Die Kinder wenden die drei Lesetechniken an einem kurzen ausgedachten Text an. Erst überfliegen (Worum geht
   es?), dann gezielt suchen oder genau lesen. Die Frage entscheidet die Technik.
 blocks:
+  - type: text
+    text: |
+      Drei Techniken kennst du jetzt. In der Bücherei zum Beispiel willst du erst wissen, ob ein Text dir hilft, dann eine
+      Uhrzeit, dann eine Regel ganz genau. Dafür wechselst du beim Lesen die Technik.
   - type: section
     id: einstieg
     title: "Ein Text, zwei Fragen"
     blocks:
       - type: text
         text: |
-          Lies unten den Text. Die erste Frage kannst du durch Überfliegen beantworten, die zweite nur, wenn du
-          genau liest.
-      - type: text
-        text: |
-          Du darfst im Text markieren, musst aber nicht.
+          Lies den Text. Achte darauf, wie genau du für jede der beiden Fragen lesen musst.
       - type: vue-component
         id: ta-lesen
         component: TextReader
@@ -64,6 +64,18 @@ blocks:
             info: "Sie steht im dritten Absatz."
         explanation: "Bei Regeln liest du genau."
   - type: section
+    id: regel
+    title: "Erst grob, dann genau"
+    blocks:
+      - type: text
+        text: |
+          Bei der ersten Frage hat dir ein Blick auf die Absätze gereicht. Bei Mila nicht: Für Bücher steht im Text eine
+          andere Frist als für Hörbücher, und wer nur die erste Zahl sieht, antwortet falsch. Geübte Leser gehen deshalb in
+          Stufen vor. Sie überfliegen, bis sie den richtigen Absatz haben. Darin suchen sie die Stelle. Und den Satz, auf
+          den es ankommt, lesen sie genau, mit Wörtern wie „nur“ oder „ab“.
+
+          **Merke: Erst den Ort finden, dann genau lesen.**
+  - type: section
     id: uebung
     title: "Übung"
     blocks:
@@ -95,15 +107,6 @@ blocks:
               answer:
                 - from: 0
                   to: 0
-      - type: ordering
-        id: ta-reihe
-        text: "Du willst wissen, ob du das Hörbuch heute noch zurückgeben musst. Ordne deine Schritte."
-        items:
-          - "Leseziel klären: Wie lange darf ich es behalten?"
-          - "Den Text überfliegen und den Absatz zur Ausleihe finden"
-          - "Diesen Absatz genau lesen"
-          - "Mit dem Ausleihtag vergleichen"
-        explanation: "Erst wissen, was du suchst, dann den Ort finden, dann genau lesen."
       - type: vue-component
         id: ta-werkzeug
         component: Werkzeugkasten
@@ -123,26 +126,53 @@ blocks:
           rejected:
             - seed: 1
               answer: nicht-technik
+  - type: section
+    id: selbst
+    title: "Eine Nachricht von Alex"
+    blocks:
+      - type: example
+        title: "Aushang am Forsthaus (ausgedacht)"
+        blocks:
+          - type: text
+            text: |
+              **Waldfest in Kleinwiesental, Samstag von 14 bis 18 Uhr.** Am Stockbrotfeuer kann jeder ohne Anmeldung
+              mitmachen. Schnitzen dürfen Kinder ab acht Jahren. Wer schnitzen will, meldet sich bis Mittwoch im Forsthaus
+              an. Die Schnitzmesser werden dort ausgegeben, eigene Messer sind nicht erlaubt.
       - type: open-task
         id: ta-offen
         task: |
-          Du willst nach einer Anleitung ein Vogelhaus bauen. Schreibe dein Leseziel, dein Vorwissen und eine
-          Erwartung. Nenne dann, welche Lesetechniken du nacheinander brauchst, und warum.
-        points:
-          - text: "Leseziel, Vorwissen und Erwartung passen zum Vogelhaus."
-            source: /vor-dem-lesen/leseziel/#regel
-          - text: "Du nennst mindestens zwei Lesetechniken in sinnvoller Reihenfolge."
-            source: /vor-dem-lesen/lesetechniken/#regel
-          - text: "Du begründest jede Technik (weil …)."
-            source: /vor-dem-lesen/lesetechniken/#regel
-          - text: "Ganze Sätze."
-            kind: form
-        solution: |
-          Leseziel: „Ich will das Haus selbst bauen.“ Vorwissen: „Ich habe schon einmal genagelt.“ Erwartung:
-          „Vermutlich gibt es eine Materialliste.“
+          Am Donnerstag schreibt Alex dir (ausgedacht): „Hast du den Aushang? Ich bin 9 und will am Samstag mit meinem
+          Bruder schnitzen, er ist 7. Mein Taschenmesser bringe ich mit. Geht das?“
 
-          Zuerst überfliege ich, weil ich wissen will, was die Anleitung enthält. Dann suche ich die
-          Materialliste gezielt. Schließlich lese ich die Schritte genau, weil sonst etwas falsch zusammenkommt.
+          Antworte Alex in drei bis fünf Sätzen: Was geht nicht und warum, und was könnt ihr stattdessen tun? Sage zum
+          Schluss, warum du hier nicht nur überfliegen durftest.
+        points:
+          - text: "Bruder: Er ist erst 7, schnitzen darf man ab acht."
+            source: /vor-dem-lesen/techniken-anwenden/#regel
+          - text: "Anmeldung: Sie ging nur bis Mittwoch, heute ist Donnerstag. Auch Alex kann nicht mehr schnitzen."
+            source: /vor-dem-lesen/techniken-anwenden/#regel
+          - text: "Messer: Das eigene Taschenmesser ist nicht erlaubt."
+            source: /vor-dem-lesen/techniken-anwenden/#regel
+          - text: "Stattdessen: Stockbrot geht für beide ohne Anmeldung."
+            source: /vor-dem-lesen/techniken-anwenden/#regel
+          - text: "Technik: Die Bedingungen wie „ab acht“ und „bis Mittwoch“ sieht man nur beim genauen Lesen."
+            source: /vor-dem-lesen/lesetechniken/#regel
+        solution: |
+          „Hallo Alex, schnitzen klappt leider nicht. Dein Bruder ist erst 7, das geht erst ab acht. Die Anmeldung war nur
+          bis Mittwoch möglich, also kannst auch du nicht mehr mitmachen, und dein Taschenmesser wäre sowieso nicht erlaubt.
+          Aber am Stockbrotfeuer dürfen wir ohne Anmeldung mitmachen. Überfliegen hätte nicht gereicht, weil an ‚ab acht‘
+          und ‚bis Mittwoch‘ alles hängt.“
       - type: text
         text: |
           Damit ist das Fach „Vor dem Lesen“ voll. Im nächsten Kapitel arbeitest du beim Lesen mit dem Text.
+      - type: vue-component
+        component: WerkzeugkastenAnzeige
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          stand: 2
+          neu: neu
+          hilft: Hilft dir,
+          diese: "leseziel,vorwissen,erwartung,technik"
+        nojs: |
+          Der Lese-Werkzeugkasten, Fach „Vor dem Lesen“: Leseziel, Vorwissen, Erwartung, Lesetechnik.

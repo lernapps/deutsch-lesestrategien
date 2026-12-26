@@ -1,96 +1,71 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Überfliegen, suchen oder genau lesen"
-description: "Die Lesetechnik richtet sich nach dem Leseziel."
+description: "Überfliegen, gezielt suchen oder genau lesen: Dein Leseziel entscheidet."
 competencies: [lesetechniken]
 scope: |
   Die Kinder lernen drei Lesetechniken: Überfliegen (ein Überblick), gezielt suchen (eine bestimmte Angabe) und
   genau lesen (jedes Wort zählt). Welche passt, hängt vom Leseziel ab, nicht vom Text.
 blocks:
+  - type: text
+    text: |
+      Du kannst jetzt ein Leseziel setzen. Es entscheidet auch, wie du liest: Wer am Bahnhof jede Zeile des Fahrplans
+      liest, obwohl er nur eine Uhrzeit braucht, verpasst vielleicht den Bus.
   - type: section
     id: einstieg
-    title: "Alles oder nur das Nötige?"
+    title: "Ein Zettel, vier Leser"
+    blocks:
+      - type: example
+        title: "Aushang (ausgedacht)"
+        blocks:
+          - type: text
+            text: |
+              Am Samstag ist Schulfest, von 14 bis 18 Uhr im Hof. Es gibt Kuchen, Torwandschießen und einen Flohmarkt. Beim
+              Flohmarkt darf nur verkaufen, wer sich bis Mittwoch im Sekretariat anmeldet.
+      - type: single-choice
+        id: lt-einstieg
+        text: "Vier Kinder lesen den Aushang. Wer muss einen Satz Wort für Wort lesen?"
+        options:
+          - text: "Emil will nur wissen, wann das Fest anfängt."
+            correct: false
+            info: "Emil braucht nur eine Uhrzeit. Die findet er, ohne jedes Wort zu lesen."
+          - text: "Lea will verkaufen und dabei nichts falsch machen."
+            correct: true
+            info: "An „nur“ und „bis Mittwoch“ hängt, ob sie verkaufen darf."
+          - text: "Jana will wissen, ob der Zettel sie etwas angeht."
+            correct: false
+            info: "Dafür reicht ein Blick auf Anfang und Thema."
+          - text: "Ben will nachsehen, ob es Torwandschießen gibt."
+            correct: false
+            info: "Ben sucht ein einzelnes Wort."
+        explanation: "Derselbe Zettel, aber jedes Kind braucht etwas anderes."
+  - type: section
+    id: regel
+    title: "Dein Ziel wählt die Technik"
     blocks:
       - type: text
         text: |
-          Auf dieser Seite wählst du, wie du liest.
-      - type: single-choice
-        id: lt-einstieg
-        text: "Am Bahnhof hängt ein langer Fahrplan. Du willst wissen, wann der Bus zur Schule fährt. Was tust du?"
-        options:
-          - text: "Den ganzen Fahrplan von oben bis unten genau lesen"
-            correct: false
-            info: "Du brauchst nur eine Angabe. Das dauert unnötig lang."
-          - text: "Mit den Augen nach Haltestelle und Uhrzeit suchen"
-            correct: true
-            info: "Du weißt, wonach du suchst, und springst direkt dorthin."
-          - text: "Die Überschriften ansehen, um einen Überblick zu bekommen"
-            correct: false
-            info: "Ein Überblick nennt dir noch keine Uhrzeit."
-          - text: "Zuerst die erste Spalte ganz auswendig lernen"
-            correct: false
-            info: "Du brauchst nur eine Zeile."
-        explanation: "Nicht jeder Text will ganz gelesen werden. Dein Ziel entscheidet."
-  - type: section
-    id: regel
-    title: "Drei Lesetechniken"
-    blocks:
+          Der Aushang ist für alle vier gleich. Trotzdem lesen sie ihn verschieden. Jana überfliegt ihn, weil sie nur das
+          Thema braucht. Emil und Ben suchen gezielt: Ihre Augen springen über die Wörter, bis eine Uhrzeit oder
+          „Torwandschießen“ auftaucht. Lea liest den Satz über den Flohmarkt genau, denn ein überlesenes „nur“ würde alles
+          ändern. Dass ein Text kurz ist, heißt also noch nicht, dass Überfliegen reicht.
+
+          **Merke: Nicht der Text bestimmt, wie du liest, sondern dein Leseziel.**
       - type: definition
         term: Überfliegen
         explanation: "Schnell über Überschriften und erste Sätze gehen, um zu wissen, worum es geht."
       - type: definition
         term: Gezielt suchen
-        explanation: "Die Augen wandern, bis sie die eine Angabe finden, etwa eine Zahl oder einen Namen."
+        explanation: "Die Augen wandern, bis sie eine bestimmte Angabe finden, etwa eine Zahl oder einen Namen."
       - type: definition
         term: Genau lesen
         explanation: "Jeden Satz verstehen, weil jedes Wort zählen kann."
-      - type: example
-        title: "Beispiel: ein Spiel"
-        blocks:
-          - type: text
-            text: |
-              Ob das Spiel dir gefällt, erkennst du beim **Überfliegen**. Wie viele mitspielen, **suchst** du
-              **gezielt**. Die Regeln **liest** du **genau**.
-      - type: note
-        title: "Typischer Fehler"
-        blocks:
-          - type: text
-            text: |
-              Eine Anleitung nur zu überfliegen. Dann fehlt ein Schritt. Der zweite Fehler: alles genau zu
-              lesen, obwohl du nur eine Zahl suchst.
-      - type: vue-component
-        component: WerkzeugkastenAnzeige
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          stand: 2
-          neu: neu
-          hilft: Hilft dir,
-          diese: "technik"
-        nojs: |
-          Der Lese-Werkzeugkasten, Fach „Vor dem Lesen“: Leseziel, Vorwissen, Erwartung, Lesetechnik.
+      - type: text
+        text: |
+          Die **Lesetechnik** ist das vierte Werkzeug im Fach „Vor dem Lesen“: Du wählst sie, bevor du anfängst.
   - type: section
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: lt-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 2
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: technik
-          rejected:
-            - seed: 1
-              answer: nicht-technik
       - type: vue-component
         id: lt-sortieren
         component: Sortieren
@@ -122,19 +97,23 @@ blocks:
                 g4: genau
                 t6: genau
                 t3: suchen
-      - type: matching
-        id: lt-paare
-        text: "Was tust du bei welchem Ziel?"
-        pairs:
-          - left: "Ich will ein Thema für mein Referat finden."
-            right: "Kapitelüberschriften und erste Sätze ansehen"
-          - left: "Ich will wissen, was der Eintritt ins Museum kostet."
-            right: "Nach Zahlen und dem Zeichen € Ausschau halten"
-          - left: "Ich will ein Regal zusammenbauen."
-            right: "Satz für Satz lesen und jeden Schritt verstehen"
-          - left: "Ich will wissen, wie oft „Amsel“ im Text steht."
-            right: "Mit den Augen nur nach diesem einen Wort springen"
-        explanation: "Jedes Ziel verlangt eine andere Art zu lesen."
+      - type: single-choice
+        id: lt-rezept
+        text: "Tarik überfliegt das Rezept, und der Kuchen misslingt. Welche Begründung trifft?"
+        options:
+          - text: "Bei einem Rezept zählt jeder Schritt, das zeigt nur genaues Lesen."
+            correct: true
+            info: "Wer nachbacken will, braucht Mengen, Reihenfolge und Zeiten."
+          - text: "Rezepte sind so kurz, dass man sie niemals überfliegen darf."
+            correct: false
+            info: "Die Länge entscheidet nicht. Wer nur wissen will, ob Nüsse darin sind, darf suchen."
+          - text: "Er hätte das Rezept besser zweimal schnell hintereinander gelesen."
+            correct: false
+            info: "Zweimal überfliegen lässt dieselben Einzelheiten aus."
+          - text: "Er hätte nur die Überschrift und das Bild ansehen sollen."
+            correct: false
+            info: "Daraus erfährt er keine Mengen und keine Schritte."
+        explanation: "Die Technik muss zu dem passen, was du danach tun willst."
       - type: single-choice
         id: lt-nur
         text: "Wann ist gezieltes Suchen die falsche Technik?"
@@ -154,4 +133,4 @@ blocks:
         explanation: "Suchen geht nur, wenn du vorher weißt, was du suchst."
       - type: text
         text: |
-          Du kennst jetzt drei Techniken. Als Nächstes setzt du sie an einem Text ein.
+          Du kennst jetzt drei Techniken. Oft braucht man sie nacheinander an einem einzigen Text.
