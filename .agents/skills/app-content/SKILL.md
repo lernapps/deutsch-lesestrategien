@@ -22,10 +22,18 @@ Einheiten-App `subject: deutsch`. Stränge: `lesen` (Kapitel 1–4), `texte-medi
 
 ## Content structure
 
-- Jede Lernseite: `einstieg` (Ziel in Ich-Form, eine erste Aufgabe), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (von leicht zu schwer, mindestens vier Übungen, mindestens zwei Arten, mindestens eine eingebaute Frage). Schlusssatz mit dem Nächsten.
-- Das Modell ist der Lese-Werkzeugkasten mit den Fächern „Vor dem Lesen“, „Beim Lesen“, „Nach dem Lesen“ und zwei eigenen Werkzeugen (Bauplan, Diagramm-Leser). Jede Übungsrunde enthält `Werkzeugkasten` (Leseauftrag → Werkzeug), meist als erste Aufgabe. Jede Lernseite hat eine Selbsteinschätzung nur, wenn ihre Aufgaben ohne die Seite verständlich sind (`selfAssessment` je Kapitel).
-- Jedes Kapitel endet mit einer `open-task` (Checkliste, Musterlösung). `scope` auf jeder Seite (die App hat offene Aufgaben).
-- Höchstens 350 Wörter Lesetext je Seite. Keine Rahmengeschichte.
+Jede Lernseite (Nachtrag 7 der Regeln des Epics):
+
+1. Erster Block `text` ohne Abschnitt: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben, wozu (nie „Auf dieser Seite lernst du“).
+2. `einstieg`: ein Fund oder Rätsel, an dem das Kind selbst etwas bemerkt (abgedrucktes Material, eine Frage).
+3. `regel`: ein Fließtext, der genau diesen Fund erklärt, mit höchstens einem `**Merke: …**`; `definition` nur für neue Fachwörter. Keine zweite Box mit demselben Inhalt (kein „Beispiel“-, kein „Typischer Fehler“-Kasten). Ein neues Werkzeug wird hier in einem Satz benannt.
+4. `uebung`: anwenden und begründen, mindestens vier Aufgaben, mindestens zwei Arten ohne die Komponenten, von leicht zu schwer. Schlusssatz führt zur nächsten Seite.
+5. Letzte Seite eines Kapitels: `werkzeug` (gemischte Wahl mit `Werkzeugkasten`), Abschnitt `selbst` mit Material und `open-task`, danach Schlusssatz und `WerkzeugkastenAnzeige` mit den Werkzeugen des Kapitels.
+
+Offene Aufgabe: eine Person als Adressat, Material auf der Seite abgedruckt (ausgedacht, so gekennzeichnet), verlangt Transfer oder Urteil; die Checkliste nennt Inhalt an diesem Material (nie „ganze Sätze“, „du begründest“), die Musterlösung erfüllt genau diese Punkte.
+
+- Das Modell ist der Lese-Werkzeugkasten mit den Fächern „Vor dem Lesen“, „Beim Lesen“, „Nach dem Lesen“ und zwei eigenen Werkzeugen (Bauplan, Diagramm-Leser). Selbsteinschätzung nur mit Aufgaben, die ohne ihre Seite verständlich sind (`selfAssessment` je Kapitel).
+- `scope` auf jeder Seite (die App hat offene Aufgaben). Höchstens 350 Wörter Lesetext je Seite, höchstens vier Textblöcke hintereinander. Keine Rahmengeschichte.
 
 ## Terminology
 
@@ -64,3 +72,6 @@ Lernlandkarte, Bauauftrag #1487, Regeln #488, Konzept K-16 (`docs/konzepte/` in 
 - Kernaussagen nur aus dem, was im Text steht; nichts hinzudeuten.
 - Lesetexte in src/texts: eine Zeile je Absatz (sonst bricht es bei 360 px doppelt um), Zwischenüberschriften in Großbuchstaben (TextReader kennt keine Schriftauszeichnung).
 - YAML mit `: ` in einem Wert immer in Anführungszeichen.
+- Karten dürfen sich nicht an gleichen Satzanfängen („Ich will“, „Ich vermute“) oder an der Form (Einzelwort gegen Satz) lösen lassen.
+- Fächer einer Zuordnung liegen auf einer Ebene und überlappen nicht; Fragen zu einer abgedruckten Seite sind sauberer als „Wozu dient das Bauteil?“.
+- Nach Änderungen an `sortieren.yaml` die `examples` der betroffenen Übung neu bestimmen (Karten hängen vom Startwert ab) und `node_modules/.vite` leeren.
