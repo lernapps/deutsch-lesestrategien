@@ -118,7 +118,7 @@ blocks:
         explanation: "Eine Antwort kann aus zwei Teilen der Seite stammen."
       - type: single-choice
         id: bt-kasten
-        text: "Auf der Seite über den Igel wird der Kasten weggeschnitten. Was passiert?"
+        text: "Auf einer Sachbuchseite über den Igel wird der Kasten weggeschnitten. Was passiert?"
         options:
           - text: "Der Haupttext bleibt verständlich, ein Zusatz fehlt."
             correct: true

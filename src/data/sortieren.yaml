@@ -284,7 +284,7 @@
       hinweis: "Was ist anders als im Text? Reicht das?"
       grenzfall: "Nur die Reihenfolge ist neu. Alle Wörter stehen so im Text, der Satz ist abgeschrieben."
 - id: bauteile
-  auftrag: Du liest die Seite „Der Igel“ oben. An welcher Stelle findest du die Antwort?
+  auftrag: Du liest die Seite „Der Igel“ aus „Eine Seite über den Igel“. An welcher Stelle findest du die Antwort?
   faecher:
     - { id: nahrung, name: Abschnitt „Nahrung“ }
     - { id: zuhause, name: Abschnitt „Zu Hause“ }

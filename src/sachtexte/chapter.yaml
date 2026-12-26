@@ -5,8 +5,6 @@ pages: [bauteile, informationen-finden]
 selfAssessment:
   pages:
     - exercises:
-        - /sachtexte/bauteile/#bt-sortieren
-        - /sachtexte/bauteile/#bt-sortieren
-    - exercises:
+        - /sachtexte/bauteile/#bt-einstieg
         - /sachtexte/bauteile/#bt-kasten
         - /sachtexte/bauteile/#bt-titel
