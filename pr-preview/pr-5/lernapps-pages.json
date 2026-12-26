@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "vor-dem-lesen/leseziel/",
+      "title": "Vor dem Lesen: Ziel, Wissen, Erwartung",
+      "competencies": [
+        "lesen-vorbereiten"
+      ]
+    },
+    {
+      "path": "vor-dem-lesen/lesetechniken/",
+      "title": "Überfliegen, suchen oder genau lesen",
+      "competencies": [
+        "lesetechniken"
+      ]
+    },
+    {
+      "path": "vor-dem-lesen/techniken-anwenden/",
+      "title": "Lesetechniken anwenden",
+      "competencies": [
+        "lesetechniken"
+      ]
+    },
+    {
+      "path": "markieren-und-gliedern/schluesselwoerter/",
+      "title": "Schlüsselwörter markieren",
+      "competencies": [
+        "markieren-und-gliedern"
+      ]
+    },
+    {
+      "path": "markieren-und-gliedern/sinnabschnitte/",
+      "title": "Sinnabschnitte bilden",
+      "competencies": [
+        "markieren-und-gliedern"
+      ]
+    },
+    {
+      "path": "markieren-und-gliedern/ganzer-text/",
+      "title": "Ein ganzer Text mit Marker und Schere",
+      "competencies": [
+        "markieren-und-gliedern"
+      ]
+    },
+    {
+      "path": "fragen-und-woerter/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/im-woerterbuch-nachschlagen"
+    },
+    {
+      "path": "fragen-und-woerter/fragen-an-den-text/",
+      "title": "Fragen an den Text stellen",
+      "competencies": [
+        "fragen-an-den-text"
+      ]
+    },
+    {
+      "path": "fragen-und-woerter/unbekannte-woerter/",
+      "title": "Unbekannte Wörter klären",
+      "competencies": [
+        "unbekannte-woerter-klaeren"
+      ]
+    },
+    {
+      "path": "kernaussagen/kernaussage-waehlen/",
+      "title": "Die Kernaussage finden",
+      "competencies": [
+        "kernaussagen-wiedergeben"
+      ]
+    },
+    {
+      "path": "kernaussagen/eigene-worte/",
+      "title": "In eigenen Worten wiedergeben",
+      "competencies": [
+        "kernaussagen-wiedergeben"
+      ]
+    },
+    {
+      "path": "sachtexte/bauteile/",
+      "title": "Die Bauteile eines Sachtextes",
+      "competencies": [
+        "sachtext-aufbau"
+      ]
+    },
+    {
+      "path": "sachtexte/informationen-finden/",
+      "title": "Informationen finden",
+      "competencies": [
+        "sachtext-aufbau"
+      ]
+    },
+    {
+      "path": "diagramme/tabellen/",
+      "title": "Tabellen lesen",
+      "competencies": [
+        "diagramme-lesen"
+      ]
+    },
+    {
+      "path": "diagramme/saeulen-und-balken/",
+      "title": "Säulen- und Balkendiagramme",
+      "competencies": [
+        "diagramme-lesen"
+      ]
+    },
+    {
+      "path": "diagramme/kreisdiagramme/",
+      "title": "Kreisdiagramme",
+      "competencies": [
+        "diagramme-lesen"
+      ]
+    }
+  ]
+}
