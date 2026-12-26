@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?sw-werkzeug=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?sw-markieren=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/markieren-und-gliedern/schluesselwoerter/?sw-werkzeug=12&via=tutor#sw-werkzeug`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/markieren-und-gliedern/schluesselwoerter/?sw-markieren=12&via=tutor#sw-markieren`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,41 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die wenigen Wörter hervorheben, die den Sinn eines Absatzes tragen.
 
-### Welche Markierung hilft?
+Du kannst jetzt genau lesen. Nur: Wenn du morgen im Unterricht erzählen sollst, was im Text stand, willst du nicht
+alles noch einmal lesen müssen. Dafür hinterlässt du beim Lesen Spuren.
 
-Auf dieser Seite lernst du, in einem Text die wichtigsten Wörter zu markieren. Probiere es vorab: Jemand hat in
-diesem Satz Wörter markiert. „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz herum.“
+### Welche Spur hilft?
+
+Vier Kinder haben im selben Satz Wörter markiert: „Die Eule jagt nachts und dreht dabei ihren Kopf fast ganz
+herum.“
 
 - Aufgabe `sw-drei-markierungen` (unten)
 
 ### So findest du Schlüsselwörter
 
+Die hilfreiche Spur ist kurz und erzählt trotzdem den Satz: Eule, jagt, nachts, dreht, Kopf. Solche Wörter
+beantworten die Fragen **Wer oder was?** und **Was passiert?**, dazu **wann** oder **wo**, wenn du das behalten
+willst. „Die“, „und“ oder „dabei“ fehlen dir morgen nicht. Ob ein Wort dazugehört, zeigt die **Streichprobe**:
+Streiche es in Gedanken. Fehlt dann etwas, das du dir merken willst? Zwei kleine Wörter bestehen die Probe
+fast immer: „nicht“ und „kein“. Sie drehen den Sinn um: „Der Igel schläft nicht“ sagt ohne „nicht“ das Gegenteil.
+
+**Merke: Markiere so wenig, dass die markierten Wörter allein den Satz noch erzählen.**
+
 - **Schlüsselwort**: Ein Wort, das du brauchst, um später noch zu wissen, worum es in dem Satz ging.
 
-Ein Schlüsselwort beantwortet meist eine dieser Fragen: **Wer oder was? Was passiert?** Wörter zu **wann** oder
-**wo** markierst du dazu, wenn du sie dir merken willst. Markiere nur wenige Wörter. Bei jedem hilft die
-**Streichprobe**: Streiche es in Gedanken. Fehlt dann etwas, das du dir merken willst? Wenn nein, ist es kein
-Schlüsselwort. Ein „nicht“ oder „kein“ markierst du immer mit, denn es dreht den Sinn um.
-
-**Beispiel: Beispiel**
-
-„Im Frühling **baut** die **Amsel** ein **Nest** aus Halmen.“ Wer? Die Amsel. Was passiert? Sie baut ein
-Nest. Die drei Wörter reichen. Willst du auch wissen, woraus, markierst du „Halmen“ dazu. „Im“, „die“ und
-„ein“ kannst du streichen: Der Sinn bleibt.
-
-**Merke: Typischer Fehler**
-
-Alles bunt anzustreichen. Wenn fast jedes Wort markiert ist, ist keines mehr wichtig.
-
-Das Werkzeug dazu heißt **Marker**. Er liegt im Lese-Werkzeugkasten: Hier siehst du, was du bisher darin hast.
-„neu“ kommt auf dieser Seite dazu. Das Fach „Nach dem Lesen“
-füllt sich später.
-
-Interaktiv: Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartung und Lesetechnik. Beim Lesen neu der Marker (wenige Wörter hervorheben).
+Das Werkzeug dazu heißt **Marker**. Er ist das erste Werkzeug im Fach „Beim Lesen“.
 
 ### Übung
-
-- Aufgabe `sw-werkzeug` (unten)
 
 - Aufgabe `sw-keine` (unten)
 
@@ -87,7 +77,7 @@ Interaktiv: Der Lese-Werkzeugkasten: Vor dem Lesen Leseziel, Vorwissen, Erwartun
 
 - Aufgabe `sw-markieren` (unten)
 
-Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du einen Text in Abschnitte.
+Marker helfen dir Satz für Satz. Bei einem langen Text brauchst du außerdem den Überblick über seine Teile.
 
 ### Aufgabe sw-drei-markierungen
 
@@ -102,29 +92,9 @@ Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du e
 - Erklärung: Gut markiert ist wenig und inhaltsreich. Die markierten Wörter allein sollen dich an den Sinn erinnern.
 - Link: [../?via=tutor#sw-drei-markierungen](../?via=tutor#sw-drei-markierungen)
 
-### Aufgabe sw-werkzeug
-
-- Was zu tun ist: Ein Leseauftrag steht da. Darunter liegt der Lese-Werkzeugkasten mit Werkzeugen in Fächern. Das Kind wählt das Werkzeug, das zum Auftrag passt, und drückt „Prüfen“.
-- Antwortformat: Ein Werkzeug aus dem Kasten.
-- Was als richtig zählt: Richtig, wenn das Werkzeug zum Leseauftrag passt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
-- Link zu Nummer n: `../?sw-werkzeug=n&via=tutor#sw-werkzeug`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Marker
-  - Nr. 2: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Leseziel
-  - Nr. 3: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Vorwissen
-  - Nr. 4: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Lesetechnik
-  - Nr. 5: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Marker
-  - Nr. 6: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Lesetechnik
-  - Nr. 7: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Leseziel
-  - Nr. 8: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Erwartung
-  - Nr. 9: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Erwartung
-  - Nr. 10: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker → Lösung: Vorwissen
-
 ### Aufgabe sw-keine
 
-- Aufgabe: „Igel halten keine Winterruhe, sondern Winterschlaf.“ Mia streicht „keine“, weil es so klein ist. Was stimmt?
+- Aufgabe: „Igel halten keine Winterruhe, sondern Winterschlaf.“ (Winterruhe: viel schlafen, aber oft aufwachen und fressen. Winterschlaf: tief und lange schlafen.) Mia streicht „keine“, weil es so klein ist. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Mia hat recht, kleine Wörter sind nie Schlüsselwörter. – Die Länge eines Wortes zählt nicht. Es zählt, was fehlt, wenn du es streichst.
@@ -176,4 +146,4 @@ Du kannst jetzt Schlüsselwörter markieren. Auf der nächsten Seite teilst du e
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Markiere die Schlüsselwörter. **Der Igel im Winter** 1. Im Herbst frisst der Igel sehr viel und bildet eine dicke Fettschicht. 2. Dann baut er aus Laub ein dichtes Nest. 3. Dort hält er monatelang Winterschlaf. 4. Dabei sinkt seine Körpertemperatur stark, und sein Herz schlägt ganz langsam. → Lösung: Schlüsselwörter: Igel, Fettschicht, Nest, Winterschlaf, sinkt, Körpertemperatur
   - Nr. 2: Markiere die Schlüsselwörter. **Jäger in der Nacht** 1. Fledermäuse sind nachtaktiv: Am Tag schlafen sie kopfüber in einem Versteck. 2. Nachts jagen sie bei uns vor allem Insekten. 3. Dabei stoßen sie sehr hohe Rufe aus, die Menschen nicht hören. 4. Aus dem Echo erkennen sie, wo ein Hindernis oder eine Beute ist. → Lösung: Schlüsselwörter: Fledermäuse, nachtaktiv, Insekten, Rufe, Menschen, nicht, hören, Echo
-  - Nr. 3: Markiere die Schlüsselwörter. **Der Tanz der Bienen** 1. Honigbienen zeigen einander mit einem Tanz, wo es gutes Futter gibt. 2. Die Tänzerin wackelt dabei heftig mit dem Hinterleib. 3. Die Richtung, in die sie beim Wackeln läuft, verrät den anderen den Weg zum Futter. 4. Je länger das Wackeln dauert, desto weiter ist der Weg. → Lösung: Schlüsselwörter: Honigbienen, Tanz, Futter, Richtung, länger, weiter
+  - Nr. 3: Markiere die Schlüsselwörter. **Der Tanz der Bienen** 1. Honigbienen zeigen einander mit einem Tanz, wo es gutes Futter gibt. 2. Die Tänzerin wackelt dabei heftig mit dem Hinterleib. 3. Die Richtung, in die sie beim Wackeln läuft, verrät den anderen den Weg zum Futter. 4. Je länger das Wackeln dauert, desto weiter ist der Weg. → Lösung: Schlüsselwörter: Honigbienen, Tanz, Futter, Richtung, länger, Wackeln, weiter

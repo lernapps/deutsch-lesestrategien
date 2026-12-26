@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?sa-werkzeug=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?sa-gliedern=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/markieren-und-gliedern/sinnabschnitte/?sa-werkzeug=12&via=tutor#sa-werkzeug`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/markieren-und-gliedern/sinnabschnitte/?sa-gliedern=12&via=tutor#sa-gliedern`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,44 +43,41 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Den Text dort teilen, wo ein neuer Gedanke beginnt, und jedem Teil eine Überschrift geben.
 
+Marker helfen dir Satz für Satz. Wenn du aber in einem langen Text für ein Referat eine Stelle wiederfinden willst,
+musst du auf einen Blick sehen, wo was steht. Dafür teilst du ihn.
+
 ### Wo beginnt etwas Neues?
 
-Auf dieser Seite teilst du Texte mit der Schere. Probiere es vorab: „Der Hund heißt Bruno. Er hat ein
-braunes Fell. Am liebsten frisst er Karotten. Auch Äpfel mag er.“
+Lies: „Der Hund heißt Bruno. Er hat ein braunes Fell. Am liebsten frisst er Karotten. Auch Äpfel mag er.“
 
 - Aufgabe `sa-einstieg` (unten)
 
 ### Gedanken finden und benennen
 
+Die ersten beiden Sätze stellen Bruno vor, die letzten beiden handeln davon, was er frisst. Dort, wo der neue
+Gedanke beginnt, setzt du den Schnitt, auch wenn der Text keinen Absatz hat. Danach bekommt jeder Teil einen
+Namen. Er muss zu allen Sätzen des Teils passen: Für den zweiten Teil wäre „Karotten“ zu eng, weil die Äpfel
+fehlen, und „Bruno“ zu weit, weil das auch für den ersten Teil gilt. „Was Bruno frisst“ passt.
+
+**Merke: Neuer Gedanke, neuer Abschnitt, und eine Überschrift, die zu allen seinen Sätzen passt.**
+
 - **Sinnabschnitt**: Ein Teil eines Textes, in dem es um denselben Gedanken geht.
 
-- **Zwischenüberschrift**: Ein kurzer Titel, der zum ganzen Sinnabschnitt passt.
+- **Zwischenüberschrift**: Ein kurzer Titel, der zu einem ganzen Sinnabschnitt passt.
 
-**Beispiel: Beispiel**
-
-Aussehen: „Er hat ein braunes Fell.“ Fressen: „Am liebsten frisst er Karotten. Auch Äpfel mag er.“
-Passende Überschrift: „Was Bruno frisst“. Zu eng wäre „Karotten“.
-
-**Merke: Typischer Fehler**
-
-Nach jedem Satz zu schneiden oder eine Überschrift zu wählen, die nur zu einem Satz passt. Prüfe:
-Passt sie zu **allen** Sätzen des Abschnitts?
-
-Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker und Schere.
+Das Werkzeug dazu heißt **Schere**. Sie liegt neben dem Marker im Fach „Beim Lesen“.
 
 ### Übung
 
-- Aufgabe `sa-werkzeug` (unten)
-
 - Aufgabe `sa-titel` (unten)
 
-- Aufgabe `sa-gliedern` (unten)
+- Aufgabe `sa-paare` (unten)
 
 - Aufgabe `sa-grenze` (unten)
 
-- Aufgabe `sa-reihe` (unten)
+- Aufgabe `sa-gliedern` (unten)
 
-Du kannst jetzt gliedern. Als Nächstes setzt du Marker und Schere zusammen ein.
+Du kannst jetzt gliedern. Als Nächstes nimmst du Marker und Schere zusammen an einen Text.
 
 ### Aufgabe sa-einstieg
 
@@ -95,28 +92,6 @@ Du kannst jetzt gliedern. Als Nächstes setzt du Marker und Schere zusammen ein.
 - Erklärung: Ein Schnitt steht dort, wo ein neuer Gedanke beginnt.
 - Link: [../?via=tutor#sa-einstieg](../?via=tutor#sa-einstieg)
 
-### Aufgabe sa-werkzeug
-
-- Was zu tun ist: Ein Leseauftrag steht da. Darunter liegt der Lese-Werkzeugkasten mit Werkzeugen in Fächern. Das Kind wählt das Werkzeug, das zum Auftrag passt, und drückt „Prüfen“.
-- Antwortformat: Ein Werkzeug aus dem Kasten.
-- Was als richtig zählt: Richtig, wenn das Werkzeug zum Leseauftrag passt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
-- Link zu Nummer n: `../?sa-werkzeug=n&via=tutor#sa-werkzeug`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
-  - Nr. 2: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
-  - Nr. 3: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
-  - Nr. 4: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
-  - Nr. 5: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
-  - Nr. 6: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
-  - Nr. 7: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
-  - Nr. 8: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
-  - Nr. 9: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
-  - Nr. 10: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
-  - Nr. 11: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
-  - Nr. 12: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
-
 ### Aufgabe sa-titel
 
 - Aufgabe: Sätze: „Igel suchen nachts Käfer. Sie verspeisen auch Würmer.“ Welche Überschrift passt zum ganzen Abschnitt?
@@ -129,6 +104,27 @@ Du kannst jetzt gliedern. Als Nächstes setzt du Marker und Schere zusammen ein.
 - Lösung: Was Igel fressen
 - Erklärung: Nicht zu eng, nicht zu weit.
 - Link: [../?via=tutor#sa-titel](../?via=tutor#sa-titel)
+
+### Aufgabe sa-paare
+
+- Aufgabe: Jeder Abschnitt braucht eine Überschrift. Welche passt zu welchem?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Wir packen Zelte ein. Jeder bringt eine Taschenlampe mit.“ – Vorbereitung; „Der Bus fährt um acht ab. Zwei Stunden später sind wir da.“ – Anreise; „Wir kochen über dem Feuer. Abends erzählt jemand Geschichten.“ – Leben im Lager
+- Erklärung: Die Überschrift fasst beide Sätze eines Abschnitts zusammen.
+- Link: [../?via=tutor#sa-paare](../?via=tutor#sa-paare)
+
+### Aufgabe sa-grenze
+
+- Aufgabe: „Die Schule beginnt um acht. Davor treffen wir uns am Tor. Dort erzählen wir vom Wochenende. In der Pause spielen wir Fangen. Auch Verstecken ist beliebt.“ Vor welchem Satz setzt du die Schere an?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Vor „Davor treffen wir uns …“ – Das Treffen vor acht gehört noch zum Beginn des Schultags.
+  - ✗ Vor „Dort erzählen wir …“ – „Dort“ meint das Tor: Es geht noch um die Zeit vor dem Unterricht.
+  - ✓ Vor „In der Pause spielen …“ – Jetzt geht es um die Pause und die Spiele.
+  - ✗ Vor „Auch Verstecken ist …“ – Verstecken ist wie Fangen ein Pausenspiel.
+- Lösung: Vor „In der Pause spielen …“
+- Erklärung: Ein neues Wort ist noch kein neuer Gedanke.
+- Link: [../?via=tutor#sa-grenze](../?via=tutor#sa-grenze)
 
 ### Aufgabe sa-gliedern
 
@@ -208,24 +204,3 @@ Du kannst jetzt gliedern. Als Nächstes setzt du Marker und Schere zusammen ein.
   - Nr. 65: Teile den Text in Sinnabschnitte (Zahl der Schnitte: 2) und wähle zu jedem eine Überschrift. **Unser Schulgarten** 1. Hinter der Turnhalle liegt unser Schulgarten. 2. Dort wachsen Möhren, Salat und Erdbeeren. 3. In einer Ecke blühen Sonnenblumen. 4. Jeden Montag gießt die Gartengruppe die Beete. 5. Sie zupft auch das Unkraut heraus. 6. Im Sommer verkaufen wir die Ernte beim Schulfest. 7. Vom Geld kaufen wir neue Samen. → Lösung: Schnitte nach den Sätzen: 3, 5 Überschriften: Unser Garten und was dort wächst · Die Pflege der Beete · Was mit der Ernte passiert
   - Nr. 66: Teile den Text in Sinnabschnitte (Zahl der Schnitte: 2) und wähle zu jedem eine Überschrift. **Die Amsel** 1. Das Amselmännchen ist schwarz und hat einen gelben Schnabel. 2. Das Weibchen ist braun und fällt weniger auf. 3. Amseln fressen Regenwürmer, Insekten und Schnecken. 4. Im Herbst picken sie auch gern Beeren. 5. Im Frühling baut das Weibchen ein Nest und legt meist vier oder fünf Eier. 6. Nach etwa zwei Wochen schlüpfen die Jungen. 7. Beide Eltern füttern die Küken, auch noch nach dem Ausfliegen. → Lösung: Schnitte nach den Sätzen: 2, 4 Überschriften: So sieht sie aus · Was sie frisst · Nachwuchs
   - Nr. 67: Teile den Text in Sinnabschnitte (Zahl der Schnitte: 2) und wähle zu jedem eine Überschrift. **Der Biber** 1. Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell. 2. Seine großen Nagezähne sind orange und wachsen immer weiter. 3. Er frisst nur Pflanzen. 4. Im Winter nagt er vor allem die Rinde von Bäumen. 5. Oft wohnt er in einer Burg aus Ästen und Schlamm. 6. Der Eingang liegt unter Wasser. 7. Ist das Wasser zu flach, staut er es mit Dämmen, damit der Eingang unter Wasser bleibt. → Lösung: Schnitte nach den Sätzen: 2, 4 Überschriften: Körper und Zähne · Nahrung · Wohnen und Bauen
-
-### Aufgabe sa-grenze
-
-- Aufgabe: „Die Schule beginnt um acht. Alle kommen zu Fuß oder mit dem Rad. In der Pause spielen wir Fangen.“ Was gehört nicht zum selben Sinnabschnitt wie der erste Satz?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der zweite Satz – Er handelt vom Weg zur Schule, also noch vom Anfang des Schultags.
-  - ✓ Der dritte Satz – Jetzt geht es um die Pause: ein neuer Gedanke.
-  - ✗ Auch schon der zweite Satz – Sie gehören zusammen.
-  - ✗ Keiner, alles ist Schule – Das Thema ist Schule, die Gedanken sind verschieden.
-- Lösung: Der dritte Satz
-- Erklärung: Ein Thema kann mehrere Gedanken enthalten.
-- Link: [../?via=tutor#sa-grenze](../?via=tutor#sa-grenze)
-
-### Aufgabe sa-reihe
-
-- Aufgabe: Vier Absätze eines Textes über eine Klassenfahrt beginnen so. Ordne sie.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. „Schon Wochen vorher schrieben wir Packlisten.“, 2. „Endlich am Morgen: Der Bus stand vor der Schule.“, 3. „Am dritten Tag stiegen wir auf den Berg.“, 4. „Wieder zu Hause, erzählten wir, was uns am besten gefallen hatte.“
-- Erklärung: Wörter wie „vorher“, „am Morgen“ und „wieder zu Hause“ zeigen den Gang des Textes.
-- Link: [../?via=tutor#sa-reihe](../?via=tutor#sa-reihe)

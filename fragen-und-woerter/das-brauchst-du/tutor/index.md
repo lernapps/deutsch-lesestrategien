@@ -45,8 +45,9 @@ Kurz wiederholt: ein Wort im Wörterbuch nachschlagen.
 
 ### Kannst du das schon?
 
-Ich kann die Schreibung eines Wortes im Wörterbuch und mit einer digitalen Rechtschreibhilfe (ein Programm, das Fehler anzeigt)
-nachschlagen.
+In diesem Kapitel prüfst du, ob du einen Text wirklich verstanden hast, und klärst Wörter, die du nicht kennst.
+Für manche Wörter brauchst du dabei das Wörterbuch. Damit du ihre Bedeutung findest, musst du wissen, wo du
+suchst.
 
 So geht es: Ein Wörterbuch ist nach dem **Alphabet** geordnet. Bei gleichen ersten Buchstaben
 entscheidet der nächste. Du suchst die **Grundform**: bei „sie nagte“ suchst du „nagen“, bei „die

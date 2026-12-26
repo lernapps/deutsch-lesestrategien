@@ -1,6 +1,6 @@
 # Lesestrategien
 
-Die App übt Lesestrategien mit kurzen Sach- und Erzähltexten: vor dem Lesen ein Leseziel, Vorwissen und
+Die App übt Lesestrategien mit kurzen Sachtexten: vor dem Lesen ein Leseziel, Vorwissen und
 Erwartungen klären und die passende Lesetechnik wählen; beim Lesen Schlüsselwörter markieren, Sinnabschnitte
 bilden, Fragen stellen und unbekannte Wörter klären; nach dem Lesen die Kernaussage sagen; außerdem den Aufbau von
 Sachtexten sowie Tabellen und Diagramme lesen.

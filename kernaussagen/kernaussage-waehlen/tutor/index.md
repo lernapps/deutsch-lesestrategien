@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?kw-werkzeug=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?kw-sortieren=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kernaussagen/kernaussage-waehlen/?kw-werkzeug=12&via=tutor#kw-werkzeug`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kernaussagen/kernaussage-waehlen/?kw-sortieren=12&via=tutor#kw-sortieren`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,42 +43,38 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das Wichtigste in einem Satz: nicht zu eng und nicht zu weit.
 
-### Was bleibt?
+Du hast einen Text verstanden. Dann fragt jemand beim Abendessen: „Worum ging's denn?“ Alles nacherzählen will
+niemand hören. Ein Satz, der das Wichtigste trifft, reicht.
 
-Lies: „Fledermäuse jagen nachts Insekten. Sie orientieren sich mit Rufen, deren Echo ihnen zeigt, wo
-die Beute ist.“
+### Welcher Satz trifft es?
+
+Lies: „Fledermäuse jagen nachts Insekten. Sie orientieren sich mit Rufen, deren Echo ihnen zeigt, wo die Beute
+ist.“
 
 - Aufgabe `kw-einstieg` (unten)
 
-### Die Probe
+### Nicht zu eng, nicht zu weit
+
+„Fledermäuse stoßen beim Fliegen oft Rufe aus“ stimmt, erzählt aber nur ein Stück: Die Jagd fehlt. Der Satz ist
+zu eng. „Fledermäuse sind Tiere“ stimmt auch, passt aber auf jeden Text über Fledermäuse. Er ist zu weit. Gesucht
+ist der Satz, unter dem alles Wichtige aus diesem Text Platz hat. Das ist nicht immer der erste Satz, deshalb
+schreibst du ihn nicht einfach ab, sondern prüfst deinen Vorschlag an jedem Satz des Textes.
+
+**Merke: Eine Kernaussage deckt den ganzen Text ab und sagt etwas, das nur zu ihm passt.**
 
 - **Kernaussage**: Das Wichtigste eines Textes in einem Satz.
 
-**Beispiel: Beispiel**
-
-Zu eng: „Fledermäuse rufen.“ Zu weit: „Tiere jagen.“ Passend: „Fledermäuse finden mit Echos ihre
-Beute.“
-
-**Merke: Typischer Fehler**
-
-Den ersten Satz abzuschreiben. Er ist nicht immer das Wichtigste. Prüfe: Deckt mein Satz den
-ganzen Text?
-
-Interaktiv: Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
+Die **Kernaussage** ist das Werkzeug im dritten Fach, „Nach dem Lesen“.
 
 ### Übung
 
-- Aufgabe `kw-werkzeug` (unten)
-
-- Aufgabe `kw-sortieren` (unten)
+- Aufgabe `kw-paare` (unten)
 
 - Aufgabe `kw-biber` (unten)
 
-- Aufgabe `kw-probe` (unten)
+- Aufgabe `kw-sortieren` (unten)
 
-- Aufgabe `kw-paare` (unten)
-
-Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.
+Du findest jetzt die Kernaussage. Als Nächstes sagst du sie mit deinen eigenen Worten.
 
 ### Aufgabe kw-einstieg
 
@@ -86,40 +82,33 @@ Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Fledermäuse sind Tiere. – Zu weit: Das stimmt, sagt aber nichts Besonderes.
-  - ✗ Fledermäuse stoßen beim Fliegen laute Rufe aus. – Zu eng: Wozu die Rufe dienen, fehlt.
+  - ✗ Fledermäuse stoßen beim Fliegen oft Rufe aus. – Zu eng: Wozu die Rufe dienen, fehlt.
   - ✓ Fledermäuse finden nachts mit Echos ihre Beute. – Jagd und Echo, beides steckt drin.
   - ✗ Insekten fliegen in der Nacht. – Es geht um die Fledermäuse.
 - Lösung: Fledermäuse finden nachts mit Echos ihre Beute.
 - Erklärung: Die Kernaussage passt zum ganzen Text.
 - Link: [../?via=tutor#kw-einstieg](../?via=tutor#kw-einstieg)
 
-### Aufgabe kw-werkzeug
+### Aufgabe kw-paare
 
-- Was zu tun ist: Ein Leseauftrag steht da. Darunter liegt der Lese-Werkzeugkasten mit Werkzeugen in Fächern. Das Kind wählt das Werkzeug, das zum Auftrag passt, und drückt „Prüfen“.
-- Antwortformat: Ein Werkzeug aus dem Kasten.
-- Was als richtig zählt: Richtig, wenn das Werkzeug zum Leseauftrag passt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
-- Link zu Nummer n: `../?kw-werkzeug=n&via=tutor#kw-werkzeug`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? Jemand fragt dich, worum es in deinem Text ging. Du hast eine halbe Minute. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Kernaussage
-  - Nr. 2: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Schere
-  - Nr. 3: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Der Satz hilft dir nicht weiter. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Wörterbuch
-  - Nr. 4: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Erwartung
-  - Nr. 5: Welches Werkzeug hilft dir hier? Am Ende des Kapitels willst du in zwei Sätzen aufschreiben, was du gelernt hast, ohne abzuschreiben. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Kernaussage
-  - Nr. 6: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Schere
-  - Nr. 7: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Vorwissen
-  - Nr. 8: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Fragezeichen
-  - Nr. 9: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
-  - Nr. 10: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
-  - Nr. 11: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Erwartung
-  - Nr. 12: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Wörterbuch
-  - Nr. 13: Welches Werkzeug hilft dir hier? Bei einem Satz stutzt du und willst wissen, warum das so ist. Du hältst das fest. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Fragezeichen
-  - Nr. 14: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Lesetechnik
-  - Nr. 15: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Lesetechnik
-  - Nr. 16: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
-  - Nr. 17: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Vorwissen
-  - Nr. 18: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
+- Aufgabe: Jeder kurze Text hat eine Kernaussage. Ordne zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Amseln fressen Würmer. Sie picken Insekten. Im Herbst holen sie sich Beeren.“ – Ihre Nahrung ist sehr abwechslungsreich.; „Amseln bauen ein Nest. Sie legen Eier. Beide Eltern füttern die Küken.“ – Vater und Mutter ziehen den Nachwuchs groß.; „Amselmännchen sind schwarz. Ihr Schnabel ist gelb. Die Weibchen sind braun.“ – An der Farbe erkennt man, wer Männchen ist.
+- Erklärung: Die Kernaussage fasst alle Sätze eines Textes zusammen.
+- Link: [../?via=tutor#kw-paare](../?via=tutor#kw-paare)
+
+### Aufgabe kw-biber
+
+- Aufgabe: Zum Text über den Biber: „Er frisst nur Pflanzen, wohnt in einer Burg mit Eingang unter Wasser und staut Wasser mit Dämmen.“ Welche Kernaussage passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Biber lebt in der Nähe von Wasser. – Zu weit: Wie er wohnt und was er frisst, fehlt.
+  - ✓ Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut. – Nahrung, Wohnung und Wasser stecken drin.
+  - ✗ Der Biber wohnt in einer Burg, die er selbst gebaut hat. – Zu eng: Nahrung und Dämme fehlen.
+  - ✗ Der Biber baut Dämme aus Ästen, die das Wasser im Bach aufstauen. – Zu eng: Nahrung und Burg fehlen.
+- Lösung: Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut.
+- Erklärung: Prüfe an jedem Teil des Textes. Der erste Satz allein wäre hier zu eng.
+- Link: [../?via=tutor#kw-biber](../?via=tutor#kw-biber)
 
 ### Aufgabe kw-sortieren
 
@@ -189,38 +178,11 @@ Du kennst die Probe. Als Nächstes sagst du es mit eigenen Worten.
   - Nr. 57: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Durch Würmer wird der Boden luftig und fruchtbar. - Regenwürmer lockern und düngen den Boden. - Tiere sind für die Natur wichtig. - Im Boden leben viele nützliche Tiere. - Regenwürmer sind wichtig. - Regenwürmer verarbeiten altes Laub. → Lösung: - Durch Würmer wird der Boden luftig und fruchtbar. → Passt - Regenwürmer lockern und düngen den Boden. → Passt - Tiere sind für die Natur wichtig. → Zu weit - Im Boden leben viele nützliche Tiere. → Zu weit - Regenwürmer sind wichtig. → Zu weit - Regenwürmer verarbeiten altes Laub. → Zu eng
   - Nr. 58: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Im Boden leben viele nützliche Tiere. - Durch die Gänge dringt Wasser ein. - In der Natur hängt alles zusammen. - Regenwürmer graben Gänge. - Regenwürmer sind wichtig. - Regenwürmer lockern und düngen den Boden. → Lösung: - Im Boden leben viele nützliche Tiere. → Zu weit - Durch die Gänge dringt Wasser ein. → Zu eng - In der Natur hängt alles zusammen. → Zu weit - Regenwürmer graben Gänge. → Zu eng - Regenwürmer sind wichtig. → Zu weit - Regenwürmer lockern und düngen den Boden. → Passt
   - Nr. 59: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - In der Natur hängt alles zusammen. - Tiere sind für die Natur wichtig. - Regenwürmer sind wichtig. - Im Boden leben viele nützliche Tiere. - Regenwürmer lockern und düngen den Boden. - Regenwürmer graben Gänge. → Lösung: - In der Natur hängt alles zusammen. → Zu weit - Tiere sind für die Natur wichtig. → Zu weit - Regenwürmer sind wichtig. → Zu weit - Im Boden leben viele nützliche Tiere. → Zu weit - Regenwürmer lockern und düngen den Boden. → Passt - Regenwürmer graben Gänge. → Zu eng
-- Hier stehen die Nummern 1 bis 59 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe kw-biber
-
-- Aufgabe: Zum Text über den Biber: „Er frisst nur Pflanzen, wohnt in einer Burg mit Eingang unter Wasser und staut Wasser mit Dämmen.“ Welche Kernaussage passt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Biber haben orange Zähne. – Zu eng und in dieser Zusammenfassung gar nicht genannt.
-  - ✓ Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut. – Nahrung, Wohnung und Wasser stecken drin.
-  - ✗ Manche Tiere bauen. – Zu weit: Das gilt für viele Tiere.
-  - ✗ Der Biber baut Dämme aus Ästen, die das Wasser im Bach aufstauen. – Zu eng: Nahrung und Burg fehlen.
-- Lösung: Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut.
-- Erklärung: Prüfe an jedem Teil des Textes.
-- Link: [../?via=tutor#kw-biber](../?via=tutor#kw-biber)
-
-### Aufgabe kw-probe
-
-- Aufgabe: Woran erkennst du, dass deine Kernaussage zu eng ist?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie ist sehr kurz. – Kurz kann gerade richtig sein.
-  - ✓ Ein großer Teil des Textes passt nicht dazu. – Dann nennt sie nur eine Einzelheit.
-  - ✗ Sie nennt kein Tier. – Das hängt vom Text ab.
-  - ✗ Sie beginnt nicht mit der Überschrift des Textes. – Der Anfang spielt keine Rolle.
-- Lösung: Ein großer Teil des Textes passt nicht dazu.
-- Erklärung: Die Kernaussage muss den ganzen Text tragen.
-- Link: [../?via=tutor#kw-probe](../?via=tutor#kw-probe)
-
-### Aufgabe kw-paare
-
-- Aufgabe: Jeder kurze Text hat eine Kernaussage. Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Amseln fressen Würmer. Sie picken Insekten. Im Herbst holen sie sich Beeren.“ – Ihre Nahrung ist sehr abwechslungsreich.; „Amseln bauen ein Nest. Sie legen Eier. Beide Eltern füttern die Küken.“ – Vater und Mutter ziehen den Nachwuchs groß.; „Amselmännchen sind schwarz. Ihr Schnabel ist gelb. Die Weibchen sind braun.“ – An der Farbe erkennt man, wer Männchen ist.
-- Erklärung: Die Kernaussage fasst alle Sätze eines Textes zusammen.
-- Link: [../?via=tutor#kw-paare](../?via=tutor#kw-paare)
+  - Nr. 60: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - In der Natur hängt alles zusammen. - Regenwürmer sind wichtig. - Durch Würmer wird der Boden luftig und fruchtbar. - Tiere sind für die Natur wichtig. - Regenwürmer verarbeiten altes Laub. - Regenwürmer graben Gänge. → Lösung: - In der Natur hängt alles zusammen. → Zu weit - Regenwürmer sind wichtig. → Zu weit - Durch Würmer wird der Boden luftig und fruchtbar. → Passt - Tiere sind für die Natur wichtig. → Zu weit - Regenwürmer verarbeiten altes Laub. → Zu eng - Regenwürmer graben Gänge. → Zu eng
+  - Nr. 61: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Regenwürmer sind wichtig. - In der Natur hängt alles zusammen. - Aus Laub wird fruchtbare Erde. - Regenwürmer verarbeiten altes Laub. - Regenwürmer lockern und düngen den Boden. - Tiere sind für die Natur wichtig. → Lösung: - Regenwürmer sind wichtig. → Zu weit - In der Natur hängt alles zusammen. → Zu weit - Aus Laub wird fruchtbare Erde. → Zu eng - Regenwürmer verarbeiten altes Laub. → Zu eng - Regenwürmer lockern und düngen den Boden. → Passt - Tiere sind für die Natur wichtig. → Zu weit
+  - Nr. 62: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Aus Laub wird fruchtbare Erde. - Regenwürmer graben Gänge. - Regenwürmer verarbeiten altes Laub. - Im Boden leben viele nützliche Tiere. - Regenwürmer sind wichtig. - Regenwürmer lockern und düngen den Boden. → Lösung: - Aus Laub wird fruchtbare Erde. → Zu eng - Regenwürmer graben Gänge. → Zu eng - Regenwürmer verarbeiten altes Laub. → Zu eng - Im Boden leben viele nützliche Tiere. → Zu weit - Regenwürmer sind wichtig. → Zu weit - Regenwürmer lockern und düngen den Boden. → Passt
+  - Nr. 63: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Durch die Gänge dringt Wasser ein. - Regenwürmer lockern und düngen den Boden. - In der Natur hängt alles zusammen. - Regenwürmer verarbeiten altes Laub. - Im Boden leben viele nützliche Tiere. - Regenwürmer sind wichtig. → Lösung: - Durch die Gänge dringt Wasser ein. → Zu eng - Regenwürmer lockern und düngen den Boden. → Passt - In der Natur hängt alles zusammen. → Zu weit - Regenwürmer verarbeiten altes Laub. → Zu eng - Im Boden leben viele nützliche Tiere. → Zu weit - Regenwürmer sind wichtig. → Zu weit
+  - Nr. 64: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Durch Würmer wird der Boden luftig und fruchtbar. - Im Boden leben viele nützliche Tiere. - In der Natur hängt alles zusammen. - Tiere sind für die Natur wichtig. - Durch die Gänge dringt Wasser ein. - Regenwürmer sind wichtig. → Lösung: - Durch Würmer wird der Boden luftig und fruchtbar. → Passt - Im Boden leben viele nützliche Tiere. → Zu weit - In der Natur hängt alles zusammen. → Zu weit - Tiere sind für die Natur wichtig. → Zu weit - Durch die Gänge dringt Wasser ein. → Zu eng - Regenwürmer sind wichtig. → Zu weit
+  - Nr. 65: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Regenwürmer sind wichtig. - Regenwürmer lockern und düngen den Boden. - Durch Würmer wird der Boden luftig und fruchtbar. - Im Boden leben viele nützliche Tiere. - Regenwürmer verarbeiten altes Laub. - Durch die Gänge dringt Wasser ein. → Lösung: - Regenwürmer sind wichtig. → Zu weit - Regenwürmer lockern und düngen den Boden. → Passt - Durch Würmer wird der Boden luftig und fruchtbar. → Passt - Im Boden leben viele nützliche Tiere. → Zu weit - Regenwürmer verarbeiten altes Laub. → Zu eng - Durch die Gänge dringt Wasser ein. → Zu eng
+  - Nr. 66: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Regenwürmer sind wichtig. - Tiere sind für die Natur wichtig. - In der Natur hängt alles zusammen. - Durch die Gänge dringt Wasser ein. - Regenwürmer lockern und düngen den Boden. - Regenwürmer verarbeiten altes Laub. → Lösung: - Regenwürmer sind wichtig. → Zu weit - Tiere sind für die Natur wichtig. → Zu weit - In der Natur hängt alles zusammen. → Zu weit - Durch die Gänge dringt Wasser ein. → Zu eng - Regenwürmer lockern und düngen den Boden. → Passt - Regenwürmer verarbeiten altes Laub. → Zu eng
+  - Nr. 67: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Im Boden leben viele nützliche Tiere. - Durch die Gänge dringt Wasser ein. - Regenwürmer verarbeiten altes Laub. - Regenwürmer sind wichtig. - Durch Würmer wird der Boden luftig und fruchtbar. - Tiere sind für die Natur wichtig. → Lösung: - Im Boden leben viele nützliche Tiere. → Zu weit - Durch die Gänge dringt Wasser ein. → Zu eng - Regenwürmer verarbeiten altes Laub. → Zu eng - Regenwürmer sind wichtig. → Zu weit - Durch Würmer wird der Boden luftig und fruchtbar. → Passt - Tiere sind für die Natur wichtig. → Zu weit

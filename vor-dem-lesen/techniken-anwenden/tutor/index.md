@@ -43,12 +43,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erst überfliegen, dann suchen oder genau lesen: an einem Text üben.
 
+Drei Techniken kennst du jetzt. In der Bücherei zum Beispiel willst du erst wissen, ob ein Text dir hilft, dann eine
+Uhrzeit, dann eine Regel ganz genau. Dafür wechselst du beim Lesen die Technik.
+
 ### Ein Text, zwei Fragen
 
-Lies unten den Text. Die erste Frage kannst du durch Überfliegen beantworten, die zweite nur, wenn du
-genau liest.
-
-Du darfst im Text markieren, musst aber nicht.
+Lies den Text. Achte darauf, wie genau du für jede der beiden Fragen lesen musst.
 
 Interaktiv: Die Bücherei im alten Turm liegt am Rand von Kleinwiesental. Sie hat drei Stockwerke: unten die Kinderbücher, in der Mitte die Sachbücher und oben die Hörbücher. Von Dienstag bis Freitag ist von 14 bis 18 Uhr geöffnet, am Samstag von 10 bis 13 Uhr. Am Sonntag und am Montag bleibt die Tür zu. Jedes Kind darf bis zu fünf Bücher mitnehmen. Ein Buch darf drei Wochen lang bei dir bleiben, ein Hörbuch nur eine Woche. Wer zu spät zurückbringt, wird nicht ausgeschimpft, muss aber an diesem Tag auf ein neues Buch verzichten. Jeden Freitag um 16 Uhr liest eine Vorleserin im Turmzimmer aus einem Buch vor. Wer zuhören will, braucht keine Anmeldung.
 
@@ -56,17 +56,36 @@ Interaktiv: Die Bücherei im alten Turm liegt am Rand von Kleinwiesental. Sie ha
 
 - Aufgabe `ta-genau` (unten)
 
+### Erst grob, dann genau
+
+Bei der ersten Frage hat dir ein Blick auf die Absätze gereicht. Bei Mila nicht: Für Bücher steht im Text eine
+andere Frist als für Hörbücher, und wer nur die erste Zahl sieht, antwortet falsch. Geübte Leser gehen deshalb in
+Stufen vor. Sie überfliegen, bis sie den richtigen Absatz haben. Darin suchen sie die Stelle. Und den Satz, auf
+den es ankommt, lesen sie genau, mit Wörtern wie „nur“ oder „bis zu“.
+
+**Merke: Erst den Ort finden, dann genau lesen.**
+
 ### Übung
 
 - Aufgabe `ta-belege` (unten)
 
-- Aufgabe `ta-reihe` (unten)
+Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
 
 - Aufgabe `ta-werkzeug` (unten)
+
+### Eine Nachricht von Alex
+
+**Beispiel: Aushang am Forsthaus (ausgedacht)**
+
+**Waldfest in Kleinwiesental, Samstag von 14 bis 18 Uhr.** Am Stockbrotfeuer kann jeder ohne Anmeldung
+mitmachen. Schnitzen dürfen Kinder ab acht Jahren. Wer schnitzen will, meldet sich bis Mittwoch im Forsthaus
+an. Die Schnitzmesser werden dort ausgegeben, eigene Messer sind nicht erlaubt.
 
 - Aufgabe `ta-offen` (unten)
 
 Damit ist das Fach „Vor dem Lesen“ voll. Im nächsten Kapitel arbeitest du beim Lesen mit dem Text.
+
+Interaktiv: Der Lese-Werkzeugkasten, Fach „Vor dem Lesen“: Leseziel, Vorwissen, Erwartung, Lesetechnik.
 
 ### Aufgabe ta-worum
 
@@ -107,14 +126,6 @@ Damit ist das Fach „Vor dem Lesen“ voll. Im nächsten Kapitel arbeitest du b
   - Nr. 1: Suche gezielt. Markiere die Stelle, an der steht, wann die Bücherei am Samstag geöffnet ist. Die Bücherei im alten Turm liegt am Rand von Kleinwiesental. Sie hat drei Stockwerke: unten die Kinderbücher, in der Mitte die Sachbücher und oben die Hörbücher. Von Dienstag bis Freitag ist von 14 bis 18 Uhr geöffnet, am Samstag von 10 bis 13 Uhr. Am Sonntag und am Montag bleibt die Tür zu. Jedes Kind darf bis zu fünf Bücher mitnehmen. Ein Buch darf drei Wochen lang bei dir bleiben, ein Hörbuch nur eine Woche. Wer zu spät zurückbringt, wird nicht ausgeschimpft, muss aber an diesem Tag auf ein neues Buch verzichten. Jeden Freitag um 16 Uhr liest eine Vorleserin im Turmzimmer aus einem Buch vor. Wer zuhören will, braucht keine Anmeldung. → Lösung: - Z. 2: „am Samstag von 10 bis 13 Uhr.“
   - Nr. 2: Suche gezielt. Markiere die Stelle, an der steht, wann vorgelesen wird. Die Bücherei im alten Turm liegt am Rand von Kleinwiesental. Sie hat drei Stockwerke: unten die Kinderbücher, in der Mitte die Sachbücher und oben die Hörbücher. Von Dienstag bis Freitag ist von 14 bis 18 Uhr geöffnet, am Samstag von 10 bis 13 Uhr. Am Sonntag und am Montag bleibt die Tür zu. Jedes Kind darf bis zu fünf Bücher mitnehmen. Ein Buch darf drei Wochen lang bei dir bleiben, ein Hörbuch nur eine Woche. Wer zu spät zurückbringt, wird nicht ausgeschimpft, muss aber an diesem Tag auf ein neues Buch verzichten. Jeden Freitag um 16 Uhr liest eine Vorleserin im Turmzimmer aus einem Buch vor. Wer zuhören will, braucht keine Anmeldung. → Lösung: - Z. 4: „Jeden Freitag um 16 Uhr“
 
-### Aufgabe ta-reihe
-
-- Aufgabe: Du willst wissen, ob du das Hörbuch heute noch zurückgeben musst. Ordne deine Schritte.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Leseziel klären: Wie lange darf ich es behalten?, 2. Den Text überfliegen und den Absatz zur Ausleihe finden, 3. Diesen Absatz genau lesen, 4. Mit dem Ausleihtag vergleichen
-- Erklärung: Erst wissen, was du suchst, dann den Ort finden, dann genau lesen.
-- Link: [../?via=tutor#ta-reihe](../?via=tutor#ta-reihe)
-
 ### Aufgabe ta-werkzeug
 
 - Was zu tun ist: Ein Leseauftrag steht da. Darunter liegt der Lese-Werkzeugkasten mit Werkzeugen in Fächern. Das Kind wählt das Werkzeug, das zum Auftrag passt, und drückt „Prüfen“.
@@ -124,24 +135,24 @@ Damit ist das Fach „Vor dem Lesen“ voll. Im nächsten Kapitel arbeitest du b
   - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
 - Link zu Nummer n: `../?ta-werkzeug=n&via=tutor#ta-werkzeug`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Lesetechnik
+  - Nr. 1: Welches Werkzeug hilft dir hier? Dein Ziel steht fest: die Öffnungszeit des Museums. Jetzt überlegst du, wie du mit der langen Seite umgehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Lesetechnik
   - Nr. 2: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Erwartung
-  - Nr. 3: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Lesetechnik
+  - Nr. 3: Welches Werkzeug hilft dir hier? Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten? - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Lesetechnik
   - Nr. 4: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Leseziel
   - Nr. 5: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Vorwissen
   - Nr. 6: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Erwartung
   - Nr. 7: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Vorwissen
-  - Nr. 8: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Leseziel
+  - Nr. 8: Welches Werkzeug hilft dir hier? Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik → Lösung: Leseziel
 
 ### Aufgabe ta-offen
 
-- Aufgabe: Du willst nach einer Anleitung ein Vogelhaus bauen. Schreibe dein Leseziel, dein Vorwissen und eine Erwartung. Nenne dann, welche Lesetechniken du nacheinander brauchst, und warum.
+- Aufgabe: Am Donnerstag schreibt Alex dir (ausgedacht): „Hast du den Aushang? Ich bin 9 und will am Samstag mit meinem Bruder schnitzen, er ist 7. Angemeldet sind wir noch nicht. Mein Taschenmesser bringe ich mit. Geht das?“ Antworte Alex in drei bis fünf Sätzen: Was geht nicht und warum, und was könnt ihr stattdessen tun? Sage zum Schluss, warum du hier nicht nur überfliegen durftest.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Leseziel, Vorwissen und Erwartung passen zum Vogelhaus. Quelle: [/vor-dem-lesen/leseziel/#regel](../../../vor-dem-lesen/leseziel/#regel)
-  - P2 (Inhalt) Du nennst mindestens zwei Lesetechniken in sinnvoller Reihenfolge. Quelle: [/vor-dem-lesen/lesetechniken/#regel](../../../vor-dem-lesen/lesetechniken/#regel)
-  - P3 (Inhalt) Du begründest jede Technik (weil …). Quelle: [/vor-dem-lesen/lesetechniken/#regel](../../../vor-dem-lesen/lesetechniken/#regel)
-  - P4 (Form) Ganze Sätze.
-- Musterantwort: Leseziel: „Ich will das Haus selbst bauen.“ Vorwissen: „Ich habe schon einmal genagelt.“ Erwartung: „Vermutlich gibt es eine Materialliste.“ Zuerst überfliege ich, weil ich wissen will, was die Anleitung enthält. Dann suche ich die Materialliste gezielt. Schließlich lese ich die Schritte genau, weil sonst etwas falsch zusammenkommt.
+  - P1 (Inhalt) Bruder: Er ist erst 7, schnitzen darf man ab acht. Quelle: [/vor-dem-lesen/techniken-anwenden/#regel](../../../vor-dem-lesen/techniken-anwenden/#regel)
+  - P2 (Inhalt) Anmeldung: Sie ging nur bis Mittwoch, heute ist Donnerstag. Solche Bedingungen findet man nur beim genauen Lesen. Quelle: [/vor-dem-lesen/techniken-anwenden/#regel](../../../vor-dem-lesen/techniken-anwenden/#regel)
+  - P3 (Inhalt) Messer: Das eigene Taschenmesser ist nicht erlaubt. Quelle: [/vor-dem-lesen/techniken-anwenden/#regel](../../../vor-dem-lesen/techniken-anwenden/#regel)
+  - P4 (Inhalt) Stattdessen: Stockbrot geht für beide ohne Anmeldung. Quelle: [/vor-dem-lesen/techniken-anwenden/#regel](../../../vor-dem-lesen/techniken-anwenden/#regel)
+- Musterantwort: „Hallo Alex, schnitzen klappt leider nicht. Dein Bruder ist erst 7, das geht erst ab acht. Die Anmeldung war nur bis Mittwoch möglich, also kannst auch du nicht mehr mitmachen, und dein Taschenmesser wäre sowieso nicht erlaubt. Aber am Stockbrotfeuer dürfen wir ohne Anmeldung mitmachen. Überfliegen hätte nicht gereicht, weil an ‚ab acht‘ und ‚bis Mittwoch‘ alles hängt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ta-offen](../?via=tutor#ta-offen)

@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?fr-werkzeug=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?fr-sortieren=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/fragen-und-woerter/fragen-an-den-text/?fr-werkzeug=12&via=tutor#fr-werkzeug`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/fragen-und-woerter/fragen-an-den-text/?fr-sortieren=12&via=tutor#fr-sortieren`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,35 +43,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Fragen helfen dir zu prüfen, ob du verstanden hast.
 
-### Verstanden oder nur gelesen?
+Markiert und gegliedert ist ein Text schnell. Ob du ihn verstanden hast, zeigt das noch nicht. Oft merkst du es erst,
+wenn jemand nachfragt und dir nichts einfällt. Diese Frage kannst du dir selbst stellen.
 
-Auf dieser Seite fragst du den Text. Lies zuerst.
+### „Alles verstanden“
 
-Du darfst im Text markieren, musst aber nicht.
+Lies den Text.
 
 Interaktiv: Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes Fell. Seine großen Nagezähne sind orange und wachsen immer weiter. Er frisst nur Pflanzen. Im Winter nagt er vor allem die Rinde von Bäumen. Oft wohnt er in einer Burg aus Ästen und Schlamm. Der Eingang liegt unter Wasser. Ist das Wasser zu flach, staut er es mit Dämmen, damit der Eingang unter Wasser bleibt.
 
 - Aufgabe `fr-einstieg` (unten)
 
-### Drei Arten von Antworten
+### Frag den Text
 
-- **W-Frage**: Eine Frage, die mit Wer, Was, Wann, Wo, Warum, Wie, Womit oder Woraus beginnt.
+Lena hätte sich die Frage selbst stellen können, dann hätte sie die Lücke bemerkt. Nach jedem Absatz fragst du
+deshalb: Wer, was, wo, wann, warum, wie? Beim Suchen der Antwort erlebst du drei Fälle. Manchmal steht sie in
+einem Satz („Welche Farbe haben die Zähne?“). Manchmal sammelst du sie aus mehreren („Was erfährst du über sein
+Zuhause?“). Und manchmal steht sie gar nicht da („Wann kommen die Jungen zur Welt?“). Dann rätst du nicht, sondern
+sagst: Das sagt der Text nicht.
 
-**Beispiel: Beispiel: der Biber-Text**
+**Merke: Eine Antwort gilt erst, wenn du die Stelle im Text zeigen kannst.**
 
-An **einer** Stelle: „Wo wohnt er?“ (ein Satz nennt es). An **mehreren** Stellen: „Wie sieht er
-aus?“ (Schwanz und Fell in einem Satz, Zähne im nächsten). **Nicht** im Text: „Wann kommen die
-Jungen zur Welt?“
+- **W-Frage**: Eine Frage, die mit einem Fragewort wie Wer, Was, Wann, Wo, Warum oder Wie beginnt.
 
-**Merke: Typischer Fehler**
-
-Eine Antwort zu raten, weil ein Wort passt. Prüfe: Steht die Antwort wirklich da?
-
-Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Fragezeichen.
+Dein Werkzeug dafür ist das **Fragezeichen** im Fach „Beim Lesen“.
 
 ### Übung
-
-- Aufgabe `fr-werkzeug` (unten)
 
 - Aufgabe `fr-sortieren` (unten)
 
@@ -79,44 +76,22 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Frag
 
 - Aufgabe `fr-wfrage` (unten)
 
-Du kannst jetzt fragen. Als Nächstes klärst du Wörter, die du nicht kennst.
+- Aufgabe `fr-offen` (unten)
+
+Manchmal findest du keine Antwort, weil du ein Wort nicht kennst. Solche Wörter klärst du als Nächstes.
 
 ### Aufgabe fr-einstieg
 
-- Aufgabe: Was zeigt dir am besten, dass du den Absatz verstanden hast?
+- Aufgabe: Lena liest den Text und sagt: „Alles verstanden.“ Ihr Bruder fragt: „Warum baut der Biber Dämme?“ Lena stockt. Was zeigt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Du kannst jeden Satz des Absatzes auswendig aufsagen. – Auswendig wissen heißt noch nicht verstehen.
-  - ✓ Du kannst eine Frage zum Inhalt stellen und beantworten. – Wer fragen und antworten kann, hat den Gedanken erfasst.
-  - ✗ Du hast ihn schnell zu Ende gelesen. – Tempo sagt nichts über das Verstehen.
-  - ✗ Du kennst die Anzahl der Sätze. – Das sagt nichts über den Inhalt.
-- Lösung: Du kannst eine Frage zum Inhalt stellen und beantworten.
-- Erklärung: Eigene Fragen sind eine Probe aufs Verstehen.
+  - ✓ Gelesen zu haben heißt noch nicht, verstanden zu haben. – Die Antwort steht im Text, aber Lena hat sie nicht bemerkt.
+  - ✗ Die Antwort auf diese Frage steht gar nicht im Text. – Lies den letzten Absatz noch einmal.
+  - ✗ Lena hätte den ganzen Text auswendig lernen müssen. – Auswendig aufsagen kann man auch, was man nicht versteht.
+  - ✗ Der Bruder hat eine Frage gestellt, die nicht zählt. – Die Frage passt genau zum Text.
+- Lösung: Gelesen zu haben heißt noch nicht, verstanden zu haben.
+- Erklärung: Eine eigene Frage ist eine Probe aufs Verstehen.
 - Link: [../?via=tutor#fr-einstieg](../?via=tutor#fr-einstieg)
-
-### Aufgabe fr-werkzeug
-
-- Was zu tun ist: Ein Leseauftrag steht da. Darunter liegt der Lese-Werkzeugkasten mit Werkzeugen in Fächern. Das Kind wählt das Werkzeug, das zum Auftrag passt, und drückt „Prüfen“.
-- Antwortformat: Ein Werkzeug aus dem Kasten.
-- Was als richtig zählt: Richtig, wenn das Werkzeug zum Leseauftrag passt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
-- Link zu Nummer n: `../?fr-werkzeug=n&via=tutor#fr-werkzeug`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Fragezeichen
-  - Nr. 2: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Leseziel
-  - Nr. 3: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Lesetechnik
-  - Nr. 4: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Schere
-  - Nr. 5: Welches Werkzeug hilft dir hier? Bei einem Satz stutzt du und willst wissen, warum das so ist. Du hältst das fest. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Fragezeichen
-  - Nr. 6: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Marker
-  - Nr. 7: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Vorwissen
-  - Nr. 8: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Lesetechnik
-  - Nr. 9: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Marker
-  - Nr. 10: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Leseziel
-  - Nr. 11: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Schere
-  - Nr. 12: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Vorwissen
-  - Nr. 13: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Erwartung
-  - Nr. 14: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen → Lösung: Erwartung
 
 ### Aufgabe fr-sortieren
 
@@ -185,7 +160,9 @@ Du kannst jetzt fragen. Als Nächstes klärst du Wörter, die du nicht kennst.
   - Nr. 56: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Wie alt wird ein Biber? - Was frisst der Biber im Winter vor allem? - Wie schwer ist ein Biber? - Wo liegt der Eingang zur Biberburg? - Warum sind die Nagezähne des Bibers orange? - Was erfährst du über den Körper des Bibers? → Lösung: - Wie alt wird ein Biber? → Nicht im Text - Was frisst der Biber im Winter vor allem? → An einer Stelle - Wie schwer ist ein Biber? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Was erfährst du über den Körper des Bibers? → An mehreren Stellen
   - Nr. 57: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Wie schwer ist ein Biber? - Warum sind die Nagezähne des Bibers orange? - Wo liegt der Eingang zur Biberburg? - Wie alt wird ein Biber? - Was frisst der Biber, und was davon vor allem im Winter? - Was erfährst du über den Körper des Bibers? → Lösung: - Wie schwer ist ein Biber? → Nicht im Text - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Wie alt wird ein Biber? → Nicht im Text - Was frisst der Biber, und was davon vor allem im Winter? → An mehreren Stellen - Was erfährst du über den Körper des Bibers? → An mehreren Stellen
   - Nr. 58: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Was frisst der Biber im Winter vor allem? - Wie schwer ist ein Biber? - Warum sind die Nagezähne des Bibers orange? - Wo liegt der Eingang zur Biberburg? - Was frisst der Biber, und was davon vor allem im Winter? - Was erfährst du über den Körper des Bibers? → Lösung: - Was frisst der Biber im Winter vor allem? → An einer Stelle - Wie schwer ist ein Biber? → Nicht im Text - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Was frisst der Biber, und was davon vor allem im Winter? → An mehreren Stellen - Was erfährst du über den Körper des Bibers? → An mehreren Stellen
-- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 59: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Was frisst der Biber, und was davon vor allem im Winter? - Was erfährst du über den Körper des Bibers? - Wie schwer ist ein Biber? - Wo liegt der Eingang zur Biberburg? - Was frisst der Biber im Winter vor allem? - Warum sind die Nagezähne des Bibers orange? → Lösung: - Was frisst der Biber, und was davon vor allem im Winter? → An mehreren Stellen - Was erfährst du über den Körper des Bibers? → An mehreren Stellen - Wie schwer ist ein Biber? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Was frisst der Biber im Winter vor allem? → An einer Stelle - Warum sind die Nagezähne des Bibers orange? → Nicht im Text
+  - Nr. 60: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Wo liegt der Eingang zur Biberburg? - Wie schwer ist ein Biber? - Was frisst der Biber, und was davon vor allem im Winter? - Was erfährst du über den Körper des Bibers? - Warum sind die Nagezähne des Bibers orange? - Wie alt wird ein Biber? → Lösung: - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Wie schwer ist ein Biber? → Nicht im Text - Was frisst der Biber, und was davon vor allem im Winter? → An mehreren Stellen - Was erfährst du über den Körper des Bibers? → An mehreren Stellen - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Wie alt wird ein Biber? → Nicht im Text
+- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fr-belege
 
@@ -212,3 +189,15 @@ Du kannst jetzt fragen. Als Nächstes klärst du Wörter, die du nicht kennst.
 - Lösung: Warum staut der Biber das Wasser?
 - Erklärung: Das Fragewort verrät, welche Art Antwort du suchst.
 - Link: [../?via=tutor#fr-wfrage](../?via=tutor#fr-wfrage)
+
+### Aufgabe fr-offen
+
+- Aufgabe: Deine Banknachbarin hat den Biber-Text gelesen und sagt (ausgedacht): „Alles klar, hab ich.“ Schreib ihr drei Fragen, mit denen sie das prüfen kann: eine, deren Antwort in einem Satz steht, eine, für die man mehrere Sätze braucht, und eine, die der Text nicht beantwortet. Schreib zu jeder die Antwort dazu.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Frage eins hat ihre Antwort in genau einem Satz, etwa zu den Zähnen, zum Eingang oder zum Futter im Winter. Quelle: [/fragen-und-woerter/fragen-an-den-text/#regel](../../../fragen-und-woerter/fragen-an-den-text/#regel)
+  - P2 (Inhalt) Frage zwei braucht mehrere Sätze, etwa zum Körper oder zum Zuhause des Bibers. Quelle: [/fragen-und-woerter/fragen-an-den-text/#regel](../../../fragen-und-woerter/fragen-an-den-text/#regel)
+  - P3 (Inhalt) Frage drei beantwortet der Text nicht, und ich habe dort „steht nicht da“ geschrieben. Quelle: [/fragen-und-woerter/fragen-an-den-text/#regel](../../../fragen-und-woerter/fragen-an-den-text/#regel)
+- Musterantwort: „Wo liegt der Eingang der Burg? Unter Wasser. Wie wohnt der Biber? In einer Burg aus Ästen und Schlamm, mit dem Eingang unter Wasser, und bei flachem Wasser staut er es. Wie viele Junge bekommt er? Das steht nicht da.“
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#fr-offen](../?via=tutor#fr-offen)

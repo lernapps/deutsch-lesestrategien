@@ -68,7 +68,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Sachtexte lesen“
 
 - Selbsteinschätzung des Kapitels
-- „Die Bauteile eines Sachtextes“ · Aufgaben A1, A2, A3, A4
+- „Die Bauteile eines Sachtextes“ · Aufgaben A1, A2, A3
 - „Informationen finden“ · nicht abgefragt
 
 ### Kapitel „Tabellen und Diagramme lesen“
@@ -80,7 +80,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe bt-sortieren der Seite „Die Bauteile eines Sachtextes“
-- A2: Aufgabe bt-sortieren der Seite „Die Bauteile eines Sachtextes“
-- A3: Aufgabe bt-zweck der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe bt-ordnen der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe bt-einstieg der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe bt-kasten der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe bt-titel der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
