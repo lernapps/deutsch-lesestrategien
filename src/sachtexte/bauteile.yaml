@@ -57,28 +57,24 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ganz oben nennt die Überschrift, worum die Seite geht, und die ersten Sätze führen hinein. Wenn du etwas
+          Ganz oben nennt die Überschrift, worum die Seite geht, und die ersten Sätze, die **Einleitung**, führen hinein. Wenn du etwas
           Bestimmtes suchst, helfen dir die Zwischenüberschriften, die du vom Gliedern kennst: „Nahrung“ sagt dir, wo vom
           Fressen die Rede ist, ohne dass du den Rest liest. Das Foto zeigt etwas, und der kurze Satz darunter sagt dir,
           was. Der Kasten legt etwas dazu, das nicht in den Haupttext gehört. Gerade deshalb steht dort manchmal das, was du
           im Text vergeblich suchst.
+
+          Dein Werkzeug dafür ist der **Bauplan**, eines von zwei eigenen Werkzeugen neben den drei Fächern.
 
           **Merke: Sieh dir erst die Teile an, dann lies dort weiter, wo deine Antwort zu erwarten ist.**
       - type: definition
         term: Überschrift
         explanation: "Sie nennt das Thema der ganzen Seite."
       - type: definition
-        term: Einleitung
-        explanation: "Die ersten Sätze. Sie führen in das Thema hinein."
-      - type: definition
         term: Bildunterschrift
         explanation: "Sie erklärt, was ein Bild zeigt."
       - type: definition
         term: Kasten
         explanation: "Ein abgesetztes Feld mit Zusatzwissen."
-      - type: text
-        text: |
-          Dein Werkzeug dafür ist der **Bauplan**. Er ist eines von zwei eigenen Werkzeugen neben den drei Fächern.
   - type: section
     id: uebung
     title: "Übung"
@@ -102,6 +98,24 @@ blocks:
           rejected:
             - seed: 1
               answer: { h1: bild, f2: bild, n2: nahrung, k1: kasten, g9: nahrung, f1: bild }
+      - type: multiple-choice
+        id: bt-woher
+        text: "Lina hat auf der Igel-Seite nachgesehen und sagt: „Ich weiß jetzt, wo Igel tagsüber schlafen und ob sie
+          schwimmen können.“ Welche Teile der Seite hat sie dafür gebraucht?"
+        options:
+          - text: "den Abschnitt „Zu Hause“"
+            correct: true
+            info: "Dort steht, dass der Igel am Tag in seinem Nest schläft."
+          - text: "den Kasten „Wusstest du?“"
+            correct: true
+            info: "Nur dort kommt das Schwimmen vor."
+          - text: "den Abschnitt „Nahrung“"
+            correct: false
+            info: "Dort geht es um das Fressen. Danach hat Lina nichts gesagt."
+          - text: "die Bildunterschrift"
+            correct: false
+            info: "Sie sagt, was der Igel auf dem Foto tut."
+        explanation: "Eine Antwort kann aus zwei Teilen der Seite stammen."
       - type: single-choice
         id: bt-kasten
         text: "Auf der Seite über den Igel wird der Kasten weggeschnitten. Was passiert?"

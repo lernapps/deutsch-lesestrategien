@@ -50,6 +50,9 @@ blocks:
           nachprüft, ob er recht hatte. Die Vermutung darf falsch sein. Auseinanderhalten kannst du die drei mit einer
           Frage: Will ich es herausfinden, weiß ich es schon, oder vermute ich es nur?
 
+          Vorwissen, Erwartung und Leseziel sind die ersten Werkzeuge in deinem Lese-Werkzeugkasten, im Fach „Vor dem
+          Lesen“.
+
           **Merke: Kläre zuerst, wozu du liest. Dann fang an.**
       - type: definition
         term: Leseziel
@@ -60,9 +63,6 @@ blocks:
       - type: definition
         term: Erwartung
         explanation: "Deine Vermutung darüber, was im Text stehen wird."
-      - type: text
-        text: |
-          Diese drei sind die ersten Werkzeuge in deinem Lese-Werkzeugkasten. Sie liegen im Fach „Vor dem Lesen“.
   - type: section
     id: uebung
     title: "Übung"
@@ -115,6 +115,17 @@ blocks:
             correct: false
             info: "Das hilft dir beim Erklären der Tarnung nicht."
         explanation: "Ein gutes Leseziel passt zu dem, was du danach damit tun willst."
+      - type: matching
+        id: lz-paare
+        text: "Welche Frage nimmst du bei welchem Vorhaben mit in den Text?"
+        pairs:
+          - { left: "Am Samstag willst du schwimmen gehen.", right: "Ab wann kann ich hinein?" }
+          - {
+              left: "Du sollst der Klasse den Igel vorstellen.",
+              right: "Was muss ich über sein Leben erzählen können?",
+            }
+          - { left: "Du überlegst, ob du ein Buch ausleihst.", right: "Würde mich diese Geschichte fesseln?" }
+        explanation: "Aus dem, was du vorhast, wird die Frage, mit der du liest."
       - type: single-choice
         id: lz-falsch
         text: "Sofie hat erwartet, dass im Text etwas über Nahrung steht. Es steht nichts darin. Was stimmt?"

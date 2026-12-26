@@ -78,6 +78,14 @@ blocks:
             correct: false
             info: "Das passt zu jedem Teil eines Textes über Igel."
         explanation: "Nicht zu eng, nicht zu weit."
+      - type: matching
+        id: sa-paare
+        text: "Jeder Abschnitt braucht eine Überschrift. Welche passt zu welchem?"
+        pairs:
+          - { left: "„Wir packen Zelte ein. Jeder bringt eine Taschenlampe mit.“", right: "Vorbereitung" }
+          - { left: "„Der Bus fährt um acht ab. Zwei Stunden später sind wir da.“", right: "Anreise" }
+          - { left: "„Wir kochen über dem Feuer. Abends erzählt jemand Geschichten.“", right: "Leben im Lager" }
+        explanation: "Die Überschrift fasst beide Sätze eines Abschnitts zusammen."
       - type: single-choice
         id: sa-grenze
         text: "„Die Schule beginnt um acht. Alle kommen zu Fuß oder mit dem Rad. In der Pause spielen wir Fangen.“ Was
