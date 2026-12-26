@@ -71,12 +71,14 @@ Das **Wörterbuch** ist das vierte Werkzeug im Fach „Beim Lesen“.
 
 - Aufgabe `uw-buch` (unten)
 
-Lies: „Am Strand bauten wir eine Burg. Dann kamen die **Gezeiten**: Das Wasser stieg langsam, und am Nachmittag
-stand die Burg unter Wasser.“
+Lies: „Am Strand bauten wir eine Burg. Dann merkten wir die **Gezeiten**: Mittags stieg das Wasser und schwemmte
+die Burg weg, am Abend war der Strand wieder breit und trocken.“
 
 - Aufgabe `uw-gezeiten` (unten)
 
 - Aufgabe `uw-taeuscht` (unten)
+
+Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
 
 - Aufgabe `uw-werkzeug` (unten)
 
@@ -160,7 +162,7 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Frag
 
 - Aufgabe: Welche Umschreibung passt zum Wort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: dämmerungsaktiv – unterwegs, wenn es gerade hell oder dunkel wird; Nagezahn – damit kann ein Tier Holz anknabbern; Vorratslager – hier liegt, was man erst später braucht; Saugnapf – eine runde Stelle, die am Glas kleben bleibt
+- Lösung: dämmerungsaktiv – unterwegs, wenn es gerade hell oder dunkel wird; Nagezahn – damit kann ein Tier Holz anknabbern; Vorratslager – hier liegt, was man erst später braucht; Saugnapf – eine runde Stelle, die sich am Glas festhält
 - Erklärung: Die Teile eines Wortes verraten oft, was es meint.
 - Link: [../?via=tutor#uw-bausteine](../?via=tutor#uw-bausteine)
 
@@ -182,7 +184,7 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Frag
 - Aufgabe: Was bedeutet „Gezeiten“ hier? Suche den Hinweis im Text.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ das regelmäßige Steigen und Fallen des Meeres – „Das Wasser stieg“ erklärt das Wort.
+  - ✓ das regelmäßige Steigen und Fallen des Meeres – Das Wasser stieg, und später war der Strand wieder trocken.
   - ✗ die Uhrzeiten, zu denen der Strand öffnet – Der Text spricht vom Wasser, nicht von Öffnungszeiten.
   - ✗ die Wolken, die den Regen bringen – Von Regen steht nichts da.
   - ✗ die Pausen beim Bauen der Burg – Die Pausen kommen nicht vor.
@@ -213,11 +215,11 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Frag
 - Link zu Nummer n: `../?uw-werkzeug=n&via=tutor#uw-werkzeug`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Der Satz hilft dir nicht weiter. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Wörterbuch
-  - Nr. 2: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Lesetechnik
+  - Nr. 2: Welches Werkzeug hilft dir hier? Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Lesetechnik
   - Nr. 3: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Marker
   - Nr. 4: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Erwartung
   - Nr. 5: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Wörterbuch
-  - Nr. 6: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Leseziel
+  - Nr. 6: Welches Werkzeug hilft dir hier? Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Leseziel
   - Nr. 7: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Marker
   - Nr. 8: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Schere
   - Nr. 9: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Fragezeichen
@@ -227,7 +229,7 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Frag
   - Nr. 13: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Erwartung
   - Nr. 14: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Vorwissen
   - Nr. 15: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Vorwissen
-  - Nr. 16: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Lesetechnik
+  - Nr. 16: Welches Werkzeug hilft dir hier? Dein Ziel steht fest: die Öffnungszeit des Museums. Jetzt überlegst du, wie du mit der langen Seite umgehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Lesetechnik
 
 ### Aufgabe uw-offen
 

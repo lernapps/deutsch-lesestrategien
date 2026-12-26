@@ -115,15 +115,15 @@ Du kannst jetzt gliedern. Als Nächstes nimmst du Marker und Schere zusammen an 
 
 ### Aufgabe sa-grenze
 
-- Aufgabe: „Die Schule beginnt um acht. Alle kommen zu Fuß oder mit dem Rad. In der Pause spielen wir Fangen.“ Was gehört nicht zum selben Sinnabschnitt wie der erste Satz?
+- Aufgabe: „Die Schule beginnt um acht. Davor treffen wir uns am Tor. Dort erzählen wir vom Wochenende. In der Pause spielen wir Fangen. Auch Verstecken ist beliebt.“ Vor welchem Satz setzt du die Schere an?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der zweite Satz – Er handelt vom Weg zur Schule, also noch vom Anfang des Schultags.
-  - ✓ Der dritte Satz – Jetzt geht es um die Pause: ein neuer Gedanke.
-  - ✗ Auch schon der zweite Satz – Sie gehören zusammen.
-  - ✗ Keiner, alles ist Schule – Das Thema ist Schule, die Gedanken sind verschieden.
-- Lösung: Der dritte Satz
-- Erklärung: Ein Thema kann mehrere Gedanken enthalten.
+  - ✗ Vor „Davor treffen wir uns …“ – Das Treffen vor acht gehört noch zum Beginn des Schultags.
+  - ✗ Vor „Dort erzählen wir …“ – „Dort“ meint das Tor: Es geht noch um die Zeit vor dem Unterricht.
+  - ✓ Vor „In der Pause spielen …“ – Jetzt geht es um die Pause und die Spiele.
+  - ✗ Vor „Auch Verstecken ist …“ – Verstecken ist wie Fangen ein Pausenspiel.
+- Lösung: Vor „In der Pause spielen …“
+- Erklärung: Ein neues Wort ist noch kein neuer Gedanke.
 - Link: [../?via=tutor#sa-grenze](../?via=tutor#sa-grenze)
 
 ### Aufgabe sa-gliedern

@@ -89,10 +89,10 @@ Du kennst jetzt drei Techniken. Oft braucht man sie nacheinander an einem einzig
 - Aufgabe: Vier Kinder lesen den Aushang. Wer muss einen Satz Wort für Wort lesen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Emil will nur wissen, wann das Fest anfängt. – Emil braucht nur eine Uhrzeit. Die findet er, ohne jedes Wort zu lesen.
+  - ✗ Emil will den Beginn des Festes nicht verpassen. – Emil braucht nur eine Uhrzeit. Die findet er, ohne jedes Wort zu lesen.
   - ✓ Lea will verkaufen und dabei nichts falsch machen. – An „nur“ und „bis Mittwoch“ hängt, ob sie verkaufen darf.
-  - ✗ Jana will wissen, ob der Zettel sie etwas angeht. – Dafür reicht ein Blick auf Anfang und Thema.
-  - ✗ Ben will nachsehen, ob es Torwandschießen gibt. – Ben sucht ein einzelnes Wort.
+  - ✗ Jana will nicht den ganzen Zettel umsonst lesen. – Dafür reicht ein Blick auf Anfang und Thema.
+  - ✗ Ben will vom Torwandschießen nichts verpassen. – Ben sucht ein einzelnes Wort.
 - Lösung: Lea will verkaufen und dabei nichts falsch machen.
 - Erklärung: Derselbe Zettel, aber jedes Kind braucht etwas anderes.
 - Link: [../?via=tutor#lt-einstieg](../?via=tutor#lt-einstieg)

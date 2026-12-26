@@ -57,8 +57,7 @@ Ein Kreisdiagramm sieht aus wie ein angeschnittener Kuchen.
 Weil der ganze Kreis alles ist, verraten dir die Stücke ihren Anteil schon durch ihre Form. Ein halber Kreis ist
 die Hälfte, ein rechter Winkel in der Mitte ein Viertel. Manchmal steht der Anteil in **Prozent**, das heißt „von
 hundert“: 50 Prozent sind die Hälfte, 25 Prozent ein Viertel. Eine **Mehrheit** hat erst, wer mehr als die Hälfte
-hat, genau die Hälfte reicht nicht. Wie viele Kinder hinter einem Stück stehen, weißt du nur, wenn du die Zahl
-aller Kinder kennst.
+hat, genau die Hälfte reicht nicht.
 
 **Merke: Ein Stück zeigt den Anteil, nicht die Anzahl.**
 
@@ -73,6 +72,8 @@ Auch dafür nimmst du den **Diagramm-Leser**.
 - Aufgabe `kd-aussage` (unten)
 
 - Aufgabe `kd-grenze` (unten)
+
+Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
 
 - Aufgabe `kd-werkzeug` (unten)
 
@@ -261,15 +262,15 @@ Interaktiv: Der Lese-Werkzeugkasten, eigene Werkzeuge: Bauplan und Diagramm-Lese
 
 ### Aufgabe kd-grenze
 
-- Aufgabe: Ein Kreis zeigt: die Hälfte der Kinder mag Hunde. Weißt du, wie viele Kinder das sind?
+- Aufgabe: In der Igelgruppe sind 20 Kinder, in der Fuchsgruppe 28. In beiden Kreisen ist das Stück „Hunde“ genau die Hälfte. Wo mögen mehr Kinder Hunde?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, es sind immer 50. – Die Hälfte ist ein Anteil, keine feste Zahl.
-  - ✓ Nein, dafür brauchst du die Zahl aller Kinder. – Die Hälfte von 20 ist etwas anderes als die Hälfte von 100.
-  - ✗ Ja, es sind zwei Kinder. – Das kann niemand aus einem Anteil ablesen.
-  - ✗ Nein, weil ein Kreis keine Kinder zeigen kann. – Er zeigt Anteile von Kindern.
-- Lösung: Nein, dafür brauchst du die Zahl aller Kinder.
-- Erklärung: Anteile sagen nichts über die Anzahl.
+  - ✓ In der Fuchsgruppe, und zwar 4 Kinder mehr. – Die Hälfte von 28 ist 14, die Hälfte von 20 ist 10.
+  - ✗ In beiden gleich viele, die Stücke sind gleich. – Gleich große Stücke heißen gleicher Anteil, nicht gleiche Anzahl.
+  - ✗ In der Fuchsgruppe, und zwar 8 Kinder mehr. – 8 ist der Unterschied aller Kinder, nicht der Hälften.
+  - ✗ Das kann man trotz beider Zahlen nicht sagen. – Mit dem Anteil und der Zahl aller Kinder kannst du es ausrechnen.
+- Lösung: In der Fuchsgruppe, und zwar 4 Kinder mehr.
+- Erklärung: Ein Anteil wird erst mit der Gesamtzahl zur Anzahl.
 - Link: [../?via=tutor#kd-grenze](../?via=tutor#kd-grenze)
 
 ### Aufgabe kd-werkzeug
@@ -294,14 +295,14 @@ Interaktiv: Der Lese-Werkzeugkasten, eigene Werkzeuge: Bauplan und Diagramm-Lese
   - Nr. 11: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Fragezeichen
   - Nr. 12: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Marker
   - Nr. 13: Welches Werkzeug hilft dir hier? Eine Sachbuchseite hat viele Teile. Du willst verstehen, wie sie aufgebaut ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Bauplan
-  - Nr. 14: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Leseziel
-  - Nr. 15: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Lesetechnik
+  - Nr. 14: Welches Werkzeug hilft dir hier? Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Leseziel
+  - Nr. 15: Welches Werkzeug hilft dir hier? Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Lesetechnik
   - Nr. 16: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Schere
   - Nr. 17: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Wörterbuch
   - Nr. 18: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Marker
   - Nr. 19: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Vorwissen
   - Nr. 20: Welches Werkzeug hilft dir hier? Neben einem Foto steht ein kurzer Satz. Du willst wissen, was solche Teile dir verraten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Bauplan
-  - Nr. 21: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Lesetechnik
+  - Nr. 21: Welches Werkzeug hilft dir hier? Dein Ziel steht fest: die Öffnungszeit des Museums. Jetzt überlegst du, wie du mit der langen Seite umgehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Lesetechnik
   - Nr. 22: Welches Werkzeug hilft dir hier? Am Ende des Kapitels willst du in zwei Sätzen aufschreiben, was du gelernt hast, ohne abzuschreiben. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan - Diagramm-Leser → Lösung: Kernaussage
 
 ### Aufgabe kd-offen

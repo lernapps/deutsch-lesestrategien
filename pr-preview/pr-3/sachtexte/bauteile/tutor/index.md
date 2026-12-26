@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Überschrift, Zwischenüberschrift, Bildunterschrift und Kasten helfen dir beim Finden.
 
-Bisher hast du Texte von vorn bis hinten gelesen. Eine Sachbuchseite musst du nicht so lesen: Wenn du für ein Referat
+Du hast gelernt, gezielt zu suchen. Auf einer Sachbuchseite geht das besonders gut: Wenn du für ein Referat
 nur wissen willst, was ein Igel frisst, führt dich die Seite dorthin, falls du ihre Teile kennst.
 
 ### Eine Seite über den Igel

@@ -78,11 +78,11 @@ Du liest Säulen und Balken. Manchmal zählt aber weniger die Zahl als der Teil 
 - Aufgabe: Tom sieht: Die Säule „Katze“ reicht bis 12, die Säule „Hund“ bis 6. Er sagt: „Doppelt so viele Kinder mögen Katzen wie Hunde, also sind Katzen beliebter als alle anderen Tiere.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beides stimmt, die Zahlen zeigen es. – Andere Tiere kommen in den beiden Säulen nicht vor.
-  - ✓ Nur der erste Teil stimmt. – 12 ist doppelt so viel wie 6. Über andere Tiere sagen diese Säulen nichts.
-  - ✗ Nur der zweite Teil stimmt. – 12 ist tatsächlich doppelt so viel wie 6.
-  - ✗ Beides ist falsch. – Den ersten Teil kannst du an den Zahlen prüfen.
-- Lösung: Nur der erste Teil stimmt.
+  - ✗ Beide Teile stimmen, die Zahlen zeigen es. – Andere Tiere kommen in den beiden Säulen nicht vor.
+  - ✓ Teil eins stimmt, zu Teil zwei sagen sie nichts. – 12 ist doppelt so viel wie 6. Über andere Tiere sagen diese Säulen nichts.
+  - ✗ Teil eins ist falsch, Teil zwei stimmt aber. – 12 ist tatsächlich doppelt so viel wie 6.
+  - ✗ Beide Teile sind falsch, die Säulen lügen. – Den ersten Teil kannst du an den Zahlen prüfen.
+- Lösung: Teil eins stimmt, zu Teil zwei sagen sie nichts.
 - Erklärung: Prüfe jede Behauptung an dem, was das Diagramm zeigt.
 - Link: [../?via=tutor#sb-einstieg](../?via=tutor#sb-einstieg)
 

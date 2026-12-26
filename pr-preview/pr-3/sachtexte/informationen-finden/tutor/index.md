@@ -58,8 +58,8 @@ Interaktiv: DAS EICHHÖRNCHEN: KLETTERER MIT VORRATSLAGER Rotbraunes Fell, busch
 
 Im Januar ist Winter, deshalb führt dich „Durch den Winter“ hin, obwohl deine Frage das Wort nicht enthält. So
 gehst du immer vor: Du klärst deine Frage, überlegst, welche Zwischenüberschrift dazu gehört, und liest dort
-genau. Lies den Satz bis zum Ende. „Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe“ hat zwei Hälften,
-und wer bei „Winterschlaf“ aufhört, behauptet das Gegenteil. Steht unter der Überschrift nichts, schau in
+genau. Lies den Satz bis zum Ende. „Das Freibad öffnet nicht im Mai, sondern erst im Juni“ hat zwei Hälften,
+und wer bei „im Mai“ aufhört, behauptet das Gegenteil. Steht unter der Überschrift nichts, schau in
 Bildunterschrift und Kasten.
 
 **Merke: Die Überschrift führt dich zum Abschnitt, der ganze Satz gibt die Antwort.**
@@ -73,6 +73,8 @@ Bildunterschrift und Kasten.
 - Aufgabe `if-zwei` (unten)
 
 - Aufgabe `if-winter` (unten)
+
+Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
 
 - Aufgabe `if-werkzeug` (unten)
 
@@ -146,10 +148,10 @@ Interaktiv: Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
 - Aufgabe: Ein Kind sagt: „Das Eichhörnchen vergräbt Nüsse im Laub, und diese Vorräte findet es auch unter Schnee.“ Woher stammen die beiden Angaben?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ beide aus der Einleitung – Die Einleitung nennt weder Nüsse noch Schnee.
+  - ✗ beide nur aus der Einleitung oben – Die Einleitung nennt weder Nüsse noch Schnee.
   - ✓ aus Bildunterschrift und „Durch den Winter“ – Das Vergraben im Laub steht beim Bild, der Schnee im Absatz.
-  - ✗ beide aus „Was es frisst“ – Dort steht nur, was es frisst.
-  - ✗ aus Kasten und Überschrift – Im Kasten geht es um junge Bäume.
+  - ✗ beide aus dem Abschnitt „Was es frisst“ – Dort steht nur, was es frisst.
+  - ✗ aus dem Kasten und der Hauptüberschrift – Im Kasten geht es um junge Bäume.
 - Lösung: aus Bildunterschrift und „Durch den Winter“
 - Erklärung: Manche Antwort setzt du aus zwei Bauteilen zusammen.
 - Link: [../?via=tutor#if-zwei](../?via=tutor#if-zwei)
@@ -159,8 +161,8 @@ Interaktiv: Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
 - Aufgabe: Was stimmt laut Text?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Eichhörnchen halten Winterschlaf. – Der Text sagt: keinen Winterschlaf.
-  - ✓ Sie halten Winterruhe und nutzen Vorräte. – Beide Angaben stehen unter „Durch den Winter“.
+  - ✗ Eichhörnchen halten Winterschlaf. – Der Text sagt: keinen Winterschlaf. Beim Winterschlaf schläft ein Tier viel tiefer und länger als bei der Winterruhe.
+  - ✓ Sie halten Winterruhe und nutzen Vorräte. – Beide Angaben stehen unter „Durch den Winter“. Winterruhe heißt: viel schlafen, aber oft aufwachen und fressen.
   - ✗ Sie verlieren im Winter ihren Geruchssinn. – Er hilft ihnen gerade beim Finden.
   - ✗ Sie finden alle Verstecke wieder. – Im Text steht „viele“, nicht „alle“.
 - Lösung: Sie halten Winterruhe und nutzen Vorräte.
@@ -186,11 +188,11 @@ Interaktiv: Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
   - Nr. 8: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Schere
   - Nr. 9: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Marker
   - Nr. 10: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Der Satz hilft dir nicht weiter. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Wörterbuch
-  - Nr. 11: Welches Werkzeug hilft dir hier? Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Lesetechnik
+  - Nr. 11: Welches Werkzeug hilft dir hier? Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Lesetechnik
   - Nr. 12: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Erwartung
-  - Nr. 13: Welches Werkzeug hilft dir hier? Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Leseziel
+  - Nr. 13: Welches Werkzeug hilft dir hier? Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Leseziel
   - Nr. 14: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Wörterbuch
-  - Nr. 15: Welches Werkzeug hilft dir hier? Du willst auf einer langen Seite nur wissen, wann das Museum öffnet. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Lesetechnik
+  - Nr. 15: Welches Werkzeug hilft dir hier? Dein Ziel steht fest: die Öffnungszeit des Museums. Jetzt überlegst du, wie du mit der langen Seite umgehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Lesetechnik
   - Nr. 16: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Marker
   - Nr. 17: Welches Werkzeug hilft dir hier? Jemand fragt dich, worum es in deinem Text ging. Du hast eine halbe Minute. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Kernaussage
   - Nr. 18: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Vorwissen

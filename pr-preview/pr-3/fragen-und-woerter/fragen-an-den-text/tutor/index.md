@@ -58,9 +58,9 @@ Interaktiv: Der Biber hat einen breiten, flachen Schwanz und ein dichtes braunes
 
 Lena hätte sich die Frage selbst stellen können, dann hätte sie die Lücke bemerkt. Nach jedem Absatz fragst du
 deshalb: Wer, was, wo, wann, warum, wie? Beim Suchen der Antwort erlebst du drei Fälle. Manchmal steht sie in
-einem Satz („Wo ist der Eingang?“). Manchmal sammelst du sie aus mehreren („Wie sieht er aus?“). Und manchmal
-steht sie gar nicht da („Wann kommen die Jungen zur Welt?“). Dann rätst du nicht, sondern sagst: Das sagt der
-Text nicht.
+einem Satz („Welche Farbe haben die Zähne?“). Manchmal sammelst du sie aus mehreren („Was erfährst du über sein
+Zuhause?“). Und manchmal steht sie gar nicht da („Wann kommen die Jungen zur Welt?“). Dann rätst du nicht, sondern
+sagst: Das sagt der Text nicht.
 
 **Merke: Eine Antwort gilt erst, wenn du die Stelle im Text zeigen kannst.**
 

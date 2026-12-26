@@ -94,7 +94,7 @@ Marker helfen dir Satz für Satz. Bei einem langen Text brauchst du außerdem de
 
 ### Aufgabe sw-keine
 
-- Aufgabe: „Igel halten keine Winterruhe, sondern Winterschlaf.“ Mia streicht „keine“, weil es so klein ist. Was stimmt?
+- Aufgabe: „Igel halten keine Winterruhe, sondern Winterschlaf.“ (Winterruhe: viel schlafen, aber oft aufwachen und fressen. Winterschlaf: tief und lange schlafen.) Mia streicht „keine“, weil es so klein ist. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Mia hat recht, kleine Wörter sind nie Schlüsselwörter. – Die Länge eines Wortes zählt nicht. Es zählt, was fehlt, wenn du es streichst.
@@ -146,4 +146,4 @@ Marker helfen dir Satz für Satz. Bei einem langen Text brauchst du außerdem de
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Markiere die Schlüsselwörter. **Der Igel im Winter** 1. Im Herbst frisst der Igel sehr viel und bildet eine dicke Fettschicht. 2. Dann baut er aus Laub ein dichtes Nest. 3. Dort hält er monatelang Winterschlaf. 4. Dabei sinkt seine Körpertemperatur stark, und sein Herz schlägt ganz langsam. → Lösung: Schlüsselwörter: Igel, Fettschicht, Nest, Winterschlaf, sinkt, Körpertemperatur
   - Nr. 2: Markiere die Schlüsselwörter. **Jäger in der Nacht** 1. Fledermäuse sind nachtaktiv: Am Tag schlafen sie kopfüber in einem Versteck. 2. Nachts jagen sie bei uns vor allem Insekten. 3. Dabei stoßen sie sehr hohe Rufe aus, die Menschen nicht hören. 4. Aus dem Echo erkennen sie, wo ein Hindernis oder eine Beute ist. → Lösung: Schlüsselwörter: Fledermäuse, nachtaktiv, Insekten, Rufe, Menschen, nicht, hören, Echo
-  - Nr. 3: Markiere die Schlüsselwörter. **Der Tanz der Bienen** 1. Honigbienen zeigen einander mit einem Tanz, wo es gutes Futter gibt. 2. Die Tänzerin wackelt dabei heftig mit dem Hinterleib. 3. Die Richtung, in die sie beim Wackeln läuft, verrät den anderen den Weg zum Futter. 4. Je länger das Wackeln dauert, desto weiter ist der Weg. → Lösung: Schlüsselwörter: Honigbienen, Tanz, Futter, Richtung, länger, weiter
+  - Nr. 3: Markiere die Schlüsselwörter. **Der Tanz der Bienen** 1. Honigbienen zeigen einander mit einem Tanz, wo es gutes Futter gibt. 2. Die Tänzerin wackelt dabei heftig mit dem Hinterleib. 3. Die Richtung, in die sie beim Wackeln läuft, verrät den anderen den Weg zum Futter. 4. Je länger das Wackeln dauert, desto weiter ist der Weg. → Lösung: Schlüsselwörter: Honigbienen, Tanz, Futter, Richtung, länger, Wackeln, weiter
