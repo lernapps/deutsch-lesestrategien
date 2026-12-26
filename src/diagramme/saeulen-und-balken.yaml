@@ -14,9 +14,16 @@ blocks:
     id: einstieg
     title: "Toms Behauptung"
     blocks:
-      - type: text
-        text: |
-          In einem Diagramm steht für jede Gruppe eine Säule oder ein Balken. Eine **Säule** steht, ein **Balken** liegt.
+      - type: vue-component
+        component: DiagrammAnsicht
+        props:
+          art: saeulen
+          titel: "Lieblingstiere, Toms Diagramm (ausgedacht)"
+          zaehlt: Kinder
+          kategorie: Tier
+          kategorien: [Katze, Hund]
+          werte: [12, 6]
+        nojs: "Säulendiagramm mit zwei Säulen: Katze 12, Hund 6 Kinder."
       - type: single-choice
         id: sb-einstieg
         text: "Tom sieht: Die Säule „Katze“ reicht bis 12, die Säule „Hund“ bis 6. Er sagt: „Doppelt so viele Kinder mögen Katzen wie Hunde, also sind Katzen beliebter als alle anderen Tiere.“ Was stimmt?"
@@ -40,6 +47,7 @@ blocks:
     blocks:
       - type: text
         text: |
+          In einem Diagramm steht für jede Gruppe eine **Säule** oder ein **Balken**: Die Säule steht, der Balken liegt.
           Die Säulen haben Tom gezeigt, dass Katzen öfter gewählt wurden als Hunde. Wie oft genau, liest du an der Achse
           ab: Du gehst vom Ende der Säule oder des Balkens hinüber zur Zahl. Was die Zahl zählt, Kinder, Bücher oder Becher,
           sagt die Überschrift. Und was nicht gezeichnet ist, kannst du nicht ablesen: Über Tiere ohne Säule sagt das
@@ -130,7 +138,7 @@ blocks:
         component: DiagrammLeser
         props:
           themen: { data: diagramm-themen }
-          art: beides
+          art: saeulen
           fragen: aussage,unterschied,aussage
           texte:
             wert: "Wie viele {zaehlt} sind es bei „{a}“?"

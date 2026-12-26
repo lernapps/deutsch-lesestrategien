@@ -72,7 +72,7 @@ blocks:
           Bei der ersten Frage hat dir ein Blick auf die Absätze gereicht. Bei Mila nicht: Für Bücher steht im Text eine
           andere Frist als für Hörbücher, und wer nur die erste Zahl sieht, antwortet falsch. Geübte Leser gehen deshalb in
           Stufen vor. Sie überfliegen, bis sie den richtigen Absatz haben. Darin suchen sie die Stelle. Und den Satz, auf
-          den es ankommt, lesen sie genau, mit Wörtern wie „nur“ oder „ab“.
+          den es ankommt, lesen sie genau, mit Wörtern wie „nur“ oder „bis zu“.
 
           **Merke: Erst den Ort finden, dann genau lesen.**
   - type: section
@@ -145,21 +145,20 @@ blocks:
         id: ta-offen
         task: |
           Am Donnerstag schreibt Alex dir (ausgedacht): „Hast du den Aushang? Ich bin 9 und will am Samstag mit meinem
-          Bruder schnitzen, er ist 7. Mein Taschenmesser bringe ich mit. Geht das?“
+          Bruder schnitzen, er ist 7. Angemeldet sind wir noch nicht. Mein
+          Taschenmesser bringe ich mit. Geht das?“
 
           Antworte Alex in drei bis fünf Sätzen: Was geht nicht und warum, und was könnt ihr stattdessen tun? Sage zum
           Schluss, warum du hier nicht nur überfliegen durftest.
         points:
           - text: "Bruder: Er ist erst 7, schnitzen darf man ab acht."
             source: /vor-dem-lesen/techniken-anwenden/#regel
-          - text: "Anmeldung: Sie ging nur bis Mittwoch, heute ist Donnerstag. Auch Alex kann nicht mehr schnitzen."
+          - text: "Anmeldung: Sie ging nur bis Mittwoch, heute ist Donnerstag. Solche Bedingungen findet man nur beim genauen Lesen."
             source: /vor-dem-lesen/techniken-anwenden/#regel
           - text: "Messer: Das eigene Taschenmesser ist nicht erlaubt."
             source: /vor-dem-lesen/techniken-anwenden/#regel
           - text: "Stattdessen: Stockbrot geht für beide ohne Anmeldung."
             source: /vor-dem-lesen/techniken-anwenden/#regel
-          - text: "Technik: Die Bedingungen wie „ab acht“ und „bis Mittwoch“ sieht man nur beim genauen Lesen."
-            source: /vor-dem-lesen/lesetechniken/#regel
         solution: |
           „Hallo Alex, schnitzen klappt leider nicht. Dein Bruder ist erst 7, das geht erst ab acht. Die Anmeldung war nur
           bis Mittwoch möglich, also kannst auch du nicht mehr mitmachen, und dein Taschenmesser wäre sowieso nicht erlaubt.

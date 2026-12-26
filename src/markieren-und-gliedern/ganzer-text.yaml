@@ -51,28 +51,6 @@ blocks:
     id: uebung
     title: "Übung"
     blocks:
-      - type: text
-        text: |
-          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
-      - type: vue-component
-        id: gt-werkzeug
-        component: Werkzeugkasten
-        props:
-          werkzeuge: { data: werkzeuge }
-          faecher: { data: faecher }
-          auftraege: { data: leseauftraege }
-          stand: 4
-          texte:
-            frage: Welches Werkzeug hilft dir hier?
-            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
-            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
-        examples:
-          accepted:
-            - seed: 1
-              answer: schere
-          rejected:
-            - seed: 1
-              answer: nicht-schere
       - type: vue-component
         id: gt-krake
         component: TextMarker
@@ -222,6 +200,28 @@ blocks:
                 titel:
                   - So atmet er
                   - Was er für den Boden tut
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
+      - type: vue-component
+        id: gt-werkzeug
+        component: Werkzeugkasten
+        props:
+          werkzeuge: { data: werkzeuge }
+          faecher: { data: faecher }
+          auftraege: { data: leseauftraege }
+          stand: 4
+          texte:
+            frage: Welches Werkzeug hilft dir hier?
+            falsch: "{gewaehlt} hilft, {wozu}. Frag dich: {hinweis}"
+            unbeantwortet: Wähle ein Werkzeug aus dem Kasten.
+        examples:
+          accepted:
+            - seed: 1
+              answer: schere
+          rejected:
+            - seed: 1
+              answer: nicht-schere
   - type: section
     id: selbst
     title: "Ein Zettel für Paula"
@@ -240,13 +240,13 @@ blocks:
           Paula schreibt dir (ausgedacht): „Ich habe alles angestrichen und finde jetzt nichts wieder. Hilfst du mir?“
 
           Schreibe Paula: Teile den Zettel in zwei Abschnitte, gib jedem eine Überschrift und nenne je Abschnitt höchstens
-          sechs Schlüsselwörter. Erkläre ihr, welche zwei kleinen Wörter sie auf keinen Fall weglassen darf.
+          acht Schlüsselwörter. Erkläre ihr, welche zwei kleinen Wörter sie auf keinen Fall weglassen darf.
         points:
           - text: "Der Schnitt liegt nach dem dritten Satz: erst die Probe am Montag, dann die Aufführung am Freitag."
             source: /markieren-und-gliedern/sinnabschnitte/#regel
           - text: "Die Überschriften passen zu allen Sätzen, etwa „Probe am Montag“ und „Aufführung am Freitag“."
             source: /markieren-und-gliedern/sinnabschnitte/#regel
-          - text: "Je Abschnitt höchstens sechs Wörter: Probe etwa nicht Aula, 15 Uhr, Musikraum, Textheft, keine Kostüme; Aufführung etwa Freitag, Aula, 18 Uhr, Karten."
+          - text: "Je Abschnitt höchstens acht Wörter: Probe etwa nicht Aula, 15 Uhr, Musikraum, Textheft, keine Kostüme; Aufführung etwa Freitag, Aula, 18 Uhr, Karten."
             source: /markieren-und-gliedern/schluesselwoerter/#regel
           - text: "„Nicht“ und „keine“: Ohne sie geht Paula in die Aula und bringt ein Kostüm mit."
             source: /markieren-und-gliedern/schluesselwoerter/#regel

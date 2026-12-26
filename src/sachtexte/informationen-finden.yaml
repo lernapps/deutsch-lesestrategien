@@ -16,7 +16,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Lies den Sachtext einmal durch. Behalten musst du noch nichts.
+          Lies den Sachtext einmal durch. Behalten musst du noch nichts. Bei „[Bild]“ steht die Bildunterschrift,
+          „Wusstest du?“ ist der Kasten.
       - type: vue-component
         id: if-lesen
         component: TextReader

@@ -9,14 +9,21 @@ blocks:
   - type: text
     text: |
       Säulen zeigen, wie viel. Oft willst du aber wissen, welcher Teil vom Ganzen etwas ist, zum Beispiel ob bei einer
-      Abstimmung in der Klasse eine Mehrheit zustande kommt.
+      Abstimmung in der Klasse mehr als die Hälfte für etwas ist.
   - type: section
     id: einstieg
     title: "Ein Kreis aus Stücken"
     blocks:
-      - type: text
-        text: |
-          Ein Kreisdiagramm sieht aus wie ein angeschnittener Kuchen.
+      - type: vue-component
+        component: DiagrammAnsicht
+        props:
+          art: kreis
+          titel: "Ein Kreis mit drei Stücken"
+          zaehlt: Teile
+          kategorie: Stück
+          kategorien: [Erstes Stück, Zweites Stück, Drittes Stück]
+          werte: [2, 1, 1]
+        nojs: "Ein Kreis mit drei Stücken: eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß."
       - type: single-choice
         id: kd-einstieg
         text: "Ein Kreis hat drei Stücke: Eines ist halb so groß wie der Kreis, die zwei anderen sind gleich groß.
@@ -37,14 +44,13 @@ blocks:
         explanation: "Alle Stücke zusammen ergeben den ganzen Kreis."
   - type: section
     id: regel
-    title: "Halb, Viertel, Mehrheit"
+    title: "Halb, Viertel, mehr als halb"
     blocks:
       - type: text
         text: |
           Weil der ganze Kreis alles ist, verraten dir die Stücke ihren Anteil schon durch ihre Form. Ein halber Kreis ist
-          die Hälfte, ein rechter Winkel in der Mitte ein Viertel. Manchmal steht der Anteil in **Prozent**, das heißt „von
-          hundert“: 50 Prozent sind die Hälfte, 25 Prozent ein Viertel. Eine **Mehrheit** hat erst, wer mehr als die Hälfte
-          hat, genau die Hälfte reicht nicht.
+          die Hälfte, ein rechter Winkel in der Mitte ein Viertel. „Mehr als die Hälfte“ ist erst ein Stück, das größer ist
+          als ein halber Kreis. Das größte Stück zu sein, reicht dafür noch nicht.
 
           **Merke: Ein Stück zeigt den Anteil, nicht die Anzahl.**
       - type: definition
@@ -179,24 +185,34 @@ blocks:
           - [Schwimmbad, "12"]
           - [Wandern, "8"]
           - [Museum, "4"]
+      - type: vue-component
+        component: DiagrammAnsicht
+        props:
+          art: kreis
+          titel: "Dieselbe Abstimmung als Kreisdiagramm (ausgedacht)"
+          zaehlt: Stimmen
+          kategorie: Ziel
+          kategorien: [Schwimmbad, Wandern, Museum]
+          werte: [12, 8, 4]
+        nojs: "Kreisdiagramm: Schwimmbad 12, Wandern 8, Museum 4 Stimmen."
       - type: open-task
         id: kd-offen
         task: |
-          Euer Klassensprecher schreibt in den Klassenchat (ausgedacht): „Die Mehrheit will ins Schwimmbad, das ist klar!
+          Euer Klassensprecher schreibt in den Klassenchat (ausgedacht): „Mehr als die Hälfte will ins Schwimmbad, das ist klar!
           Und wer Wandern gewählt hat, mag eben kein Wasser.“
 
           Antworte ihm freundlich. Prüfe beide Behauptungen an der Tabelle und sage, wie groß der Anteil fürs Schwimmbad
           ist.
         points:
-          - text: "Alle zusammen sind 24 Stimmen. Das Schwimmbad hat 12, also genau die Hälfte."
+          - text: "Das Schwimmbad hat die meisten Stimmen: 12 von 24, also genau die Hälfte."
             source: /diagramme/kreisdiagramme/#regel
-          - text: "Keine Mehrheit: Die anderen beiden Ziele haben zusammen auch 12. Dafür bräuchte es 13."
+          - text: "Nicht mehr als die Hälfte: Wandern und Museum haben zusammen auch 12. Dafür bräuchte es 13."
             source: /diagramme/kreisdiagramme/#regel
           - text: "Warum jemand Wandern gewählt hat, zeigt die Tabelle nicht."
             source: /diagramme/tabellen/#regel
         solution: |
-          „Es haben 24 Kinder abgestimmt, 12 davon für das Schwimmbad. Das ist genau die Hälfte und noch keine Mehrheit,
-          denn Wandern und Museum haben zusammen auch 12. Ab 13 Stimmen wäre es eine. Warum acht Kinder wandern wollen,
+          „Es haben 24 Kinder abgestimmt, 12 davon für das Schwimmbad. Das sind die meisten Stimmen, aber genau die Hälfte, nicht mehr,
+          denn Wandern und Museum haben zusammen auch 12. Ab 13 Stimmen wäre es mehr. Warum acht Kinder wandern wollen,
           sehen wir in der Tabelle nicht. Frag sie doch.“
       - type: text
         text: |

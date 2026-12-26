@@ -25,7 +25,7 @@ blocks:
           - text: "Fledermäuse sind Tiere."
             correct: false
             info: "Zu weit: Das stimmt, sagt aber nichts Besonderes."
-          - text: "Fledermäuse stoßen beim Fliegen laute Rufe aus."
+          - text: "Fledermäuse stoßen beim Fliegen oft Rufe aus."
             correct: false
             info: "Zu eng: Wozu die Rufe dienen, fehlt."
           - text: "Fledermäuse finden nachts mit Echos ihre Beute."
@@ -41,7 +41,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Fledermäuse stoßen beim Fliegen laute Rufe aus“ stimmt, erzählt aber nur ein Stück: Die Jagd fehlt. Der Satz ist
+          „Fledermäuse stoßen beim Fliegen oft Rufe aus“ stimmt, erzählt aber nur ein Stück: Die Jagd fehlt. Der Satz ist
           zu eng. „Fledermäuse sind Tiere“ stimmt auch, passt aber auf jeden Text über Fledermäuse. Er ist zu weit. Gesucht
           ist der Satz, unter dem alles Wichtige aus diesem Text Platz hat. Das ist nicht immer der erste Satz, deshalb
           schreibst du ihn nicht einfach ab, sondern prüfst deinen Vorschlag an jedem Satz des Textes.
@@ -57,6 +57,35 @@ blocks:
     id: uebung
     title: "Übung"
     blocks:
+      - type: matching
+        id: kw-paare
+        text: "Jeder kurze Text hat eine Kernaussage. Ordne zu."
+        pairs:
+          - left: "„Amseln fressen Würmer. Sie picken Insekten. Im Herbst holen sie sich Beeren.“"
+            right: "Ihre Nahrung ist sehr abwechslungsreich."
+          - left: "„Amseln bauen ein Nest. Sie legen Eier. Beide Eltern füttern die Küken.“"
+            right: "Vater und Mutter ziehen den Nachwuchs groß."
+          - left: "„Amselmännchen sind schwarz. Ihr Schnabel ist gelb. Die Weibchen sind braun.“"
+            right: "An der Farbe erkennt man, wer Männchen ist."
+        explanation: "Die Kernaussage fasst alle Sätze eines Textes zusammen."
+      - type: single-choice
+        id: kw-biber
+        text: "Zum Text über den Biber: „Er frisst nur Pflanzen, wohnt in einer Burg mit Eingang unter Wasser und staut
+          Wasser mit Dämmen.“ Welche Kernaussage passt?"
+        options:
+          - text: "Der Biber lebt in der Nähe von Wasser."
+            correct: false
+            info: "Zu weit: Wie er wohnt und was er frisst, fehlt."
+          - text: "Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut."
+            correct: true
+            info: "Nahrung, Wohnung und Wasser stecken drin."
+          - text: "Der Biber wohnt in einer Burg, die er selbst gebaut hat."
+            correct: false
+            info: "Zu eng: Nahrung und Dämme fehlen."
+          - text: "Der Biber baut Dämme aus Ästen, die das Wasser im Bach aufstauen."
+            correct: false
+            info: "Zu eng: Nahrung und Burg fehlen."
+        explanation: "Prüfe an jedem Teil des Textes. Der erste Satz allein wäre hier zu eng."
       - type: vue-component
         id: kw-sortieren
         component: Sortieren
@@ -88,35 +117,6 @@ blocks:
                 k9: weit
                 k2: eng
                 g7: weit
-      - type: single-choice
-        id: kw-biber
-        text: "Zum Text über den Biber: „Er frisst nur Pflanzen, wohnt in einer Burg mit Eingang unter Wasser und staut
-          Wasser mit Dämmen.“ Welche Kernaussage passt?"
-        options:
-          - text: "Biber haben orange Zähne."
-            correct: false
-            info: "Zu eng und in dieser Zusammenfassung gar nicht genannt."
-          - text: "Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut."
-            correct: true
-            info: "Nahrung, Wohnung und Wasser stecken drin."
-          - text: "Manche Tiere bauen."
-            correct: false
-            info: "Zu weit: Das gilt für viele Tiere."
-          - text: "Der Biber baut Dämme aus Ästen, die das Wasser im Bach aufstauen."
-            correct: false
-            info: "Zu eng: Nahrung und Burg fehlen."
-        explanation: "Prüfe an jedem Teil des Textes."
-      - type: matching
-        id: kw-paare
-        text: "Jeder kurze Text hat eine Kernaussage. Ordne zu."
-        pairs:
-          - left: "„Amseln fressen Würmer. Sie picken Insekten. Im Herbst holen sie sich Beeren.“"
-            right: "Ihre Nahrung ist sehr abwechslungsreich."
-          - left: "„Amseln bauen ein Nest. Sie legen Eier. Beide Eltern füttern die Küken.“"
-            right: "Vater und Mutter ziehen den Nachwuchs groß."
-          - left: "„Amselmännchen sind schwarz. Ihr Schnabel ist gelb. Die Weibchen sind braun.“"
-            right: "An der Farbe erkennt man, wer Männchen ist."
-        explanation: "Die Kernaussage fasst alle Sätze eines Textes zusammen."
       - type: text
         text: |
           Du findest jetzt die Kernaussage. Als Nächstes sagst du sie mit deinen eigenen Worten.

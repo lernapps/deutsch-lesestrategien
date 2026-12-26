@@ -111,9 +111,9 @@ blocks:
           - text: "Ich merke mir alles, was es über das Meer gibt."
             correct: false
             info: "Das ist viel zu weit und hat mit Tarnen wenig zu tun."
-          - text: "Ich finde heraus, wie schwer ein Krake werden kann."
+          - text: "Ich finde heraus, welche anderen Tiere sich tarnen."
             correct: false
-            info: "Das hilft dir beim Erklären der Tarnung nicht."
+            info: "Du sollst erklären, wie Kraken das tun, nicht wer es sonst noch tut."
         explanation: "Ein gutes Leseziel passt zu dem, was du danach damit tun willst."
       - type: matching
         id: lz-paare

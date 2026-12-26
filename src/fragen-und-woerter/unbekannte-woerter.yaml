@@ -192,7 +192,7 @@ blocks:
           wir fertig?“
 
           Antworte auf alle drei Fragen. Sage bei jeder, woher du es weißt. Wenn dir für ein Wort der Satz und die Wortteile
-          nicht reichen, schlage es im Wörterbuch nach.
+          nicht reichen, schlage es im Wörterbuch nach oder frage jemanden.
         points:
           - text: "Zisterne: ein Behälter für Regenwasser. Das erklärt der Satz selbst."
             source: /fragen-und-woerter/unbekannte-woerter/#regel

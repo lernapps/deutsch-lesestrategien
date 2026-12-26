@@ -147,6 +147,22 @@ blocks:
             correct: false
             info: "Darauf antwortet „aus Ästen und Schlamm“."
         explanation: "Das Fragewort verrät, welche Art Antwort du suchst."
+      - type: open-task
+        id: fr-offen
+        task: |
+          Deine Banknachbarin hat den Biber-Text gelesen und sagt (ausgedacht): „Alles klar, hab ich.“ Schreib ihr drei
+          Fragen, mit denen sie das prüfen kann: eine, deren Antwort in einem Satz steht, eine, für die man mehrere Sätze
+          braucht, und eine, die der Text nicht beantwortet. Schreib zu jeder die Antwort dazu.
+        points:
+          - text: "Frage eins hat ihre Antwort in genau einem Satz, etwa zu den Zähnen, zum Eingang oder zum Futter im Winter."
+            source: /fragen-und-woerter/fragen-an-den-text/#regel
+          - text: "Frage zwei braucht mehrere Sätze, etwa zum Körper oder zum Zuhause des Bibers."
+            source: /fragen-und-woerter/fragen-an-den-text/#regel
+          - text: "Frage drei beantwortet der Text nicht, und ich habe dort „steht nicht da“ geschrieben."
+            source: /fragen-und-woerter/fragen-an-den-text/#regel
+        solution: |
+          „Wo liegt der Eingang der Burg? Unter Wasser. Wie wohnt der Biber? In einer Burg aus Ästen und Schlamm, mit dem
+          Eingang unter Wasser, und bei flachem Wasser staut er es. Wie viele Junge bekommt er? Das steht nicht da.“
       - type: text
         text: |
           Manchmal findest du keine Antwort, weil du ein Wort nicht kennst. Solche Wörter klärst du als Nächstes.

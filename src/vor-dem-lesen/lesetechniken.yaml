@@ -31,7 +31,7 @@ blocks:
           - text: "Lea will verkaufen und dabei nichts falsch machen."
             correct: true
             info: "An „nur“ und „bis Mittwoch“ hängt, ob sie verkaufen darf."
-          - text: "Jana will nicht den ganzen Zettel umsonst lesen."
+          - text: "Jana fragt sich, ob der Zettel sie etwas angeht."
             correct: false
             info: "Dafür reicht ein Blick auf Anfang und Thema."
           - text: "Ben will vom Torwandschießen nichts verpassen."

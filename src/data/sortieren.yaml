@@ -33,7 +33,7 @@
     - {
         id: e2,
         fach: erwartung,
-        text: "Ob Kraken selbst Farben sehen? Das wird der Text wohl auch verraten.",
+        text: "Im Text steht bestimmt auch, ob Kraken selbst Farben sehen.",
         hinweis: "Ist es eine Vermutung über den Text?",
       }
     - id: g1
@@ -56,32 +56,37 @@
     - {
         id: t1,
         fach: ueber,
-        text: "Passt dieses Buch zu meinem Thema?",
+        text: "Du willst sehen, ob ein Buch zu deinem Thema passt.",
         hinweis: "Brauchst du Einzelheiten oder nur das Thema?",
       }
     - {
         id: t2,
         fach: ueber,
-        text: "Wovon handelt dieser lange Artikel ungefähr?",
+        text: "Du willst ungefähr wissen, wovon ein langer Artikel handelt.",
         hinweis: "Was reicht dir hier: alles oder ein Überblick?",
       }
-    - { id: t3, fach: suchen, text: "Wann fährt der nächste Bus?", hinweis: "Suchst du eine einzelne Angabe?" }
+    - {
+        id: t3,
+        fach: suchen,
+        text: "Du willst wissen, wann der nächste Bus fährt.",
+        hinweis: "Suchst du eine einzelne Angabe?",
+      }
     - {
         id: t4,
         fach: suchen,
-        text: "Auf welcher Seite steht „Biber“ im Register?",
+        text: "Du willst im Register die Seite zum Wort „Biber“ finden.",
         hinweis: "Weißt du schon, wonach du Ausschau hältst?",
       }
     - {
         id: t5,
         fach: genau,
-        text: "Du baust nach einer Anleitung ein Vogelhaus.",
+        text: "Du willst nach einer Anleitung ein Vogelhaus bauen.",
         hinweis: "Was passiert, wenn du einen Schritt überliest?",
       }
     - {
         id: t6,
         fach: genau,
-        text: "Du liest die Regeln für ein neues Spiel, um es zu erklären.",
+        text: "Du willst deinen Freunden die Regeln eines neuen Spiels erklären.",
         hinweis: "Musst du jede Regel verstehen?",
       }
     - id: g3
@@ -91,7 +96,7 @@
       grenzfall: "Ein Rezept liest man oft genau. Hier willst du aber nur eine Angabe, also suchst du gezielt."
     - id: g4
       fach: genau
-      text: "Eine kurze Nachricht: „Treffpunkt nicht an der Schule, sondern am Bahnhof.“"
+      text: "Du willst zum Treffpunkt kommen. Die kurze Nachricht: „Treffpunkt nicht an der Schule, sondern am Bahnhof.“"
       hinweis: "Was passiert, wenn du ein kleines Wort übersiehst?"
       grenzfall: "Kurze Texte verführen zum Überfliegen. Ein „nicht“ zu übersehen, wäre aber ein Fehler."
 - id: fragen

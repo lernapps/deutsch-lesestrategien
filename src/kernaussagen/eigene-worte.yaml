@@ -87,7 +87,7 @@ blocks:
         id: ew-pruefen
         text: "Im Text steht: „Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jule sagt: „Eichhörnchen finden ihre Nüsse, weil sie sich jede Stelle merken.“ Was stimmt?"
         options:
-          - text: "Den Weg hat Jule vertauscht: Laut Text hilft die Nase."
+          - text: "Jule hat den Grund verändert: Laut Text hilft die Nase."
             correct: true
             info: "Vom Merken steht nichts im Text, er nennt den Geruchssinn."
           - text: "Alles stimmt, denn es sind Jules eigene Worte."
@@ -100,15 +100,23 @@ blocks:
             correct: false
             info: "Abschreiben ist nicht das Ziel."
         explanation: "Prüfe: stimmt, kurz, eigene Worte."
-      - type: ordering
+      - type: single-choice
         id: ew-zusammen
-        text: "Ein Text über den Regenwurm hat die Zwischenüberschriften „Atmen“, „Graben“ und „Düngen“. Ordne die drei
-          Sätze zur Zusammenfassung in dieser Reihenfolge."
-        items:
-          - "Der Regenwurm atmet durch seine feuchte Haut."
-          - "Er lockert die Erde, indem er Gänge anlegt."
-          - "Aus verrottetem Laub macht er Nährstoffe für Pflanzen."
-        explanation: "Die Zwischenüberschriften geben den Weg der Zusammenfassung vor."
+        text: "Text: „Regenwürmer ziehen altes Laub in den Boden und fressen es.“ Welche Wiedergabe ist kurz, stimmt und ist nicht abgeschrieben?"
+        options:
+          - text: "Würmer holen welke Blätter nach unten und verzehren sie."
+            correct: true
+            info: "Neue Wörter, gleicher Sinn."
+          - text: "Regenwürmer ziehen altes Laub in den Boden und fressen es."
+            correct: false
+            info: "Das ist Wort für Wort abgeschrieben."
+          - text: "Würmer holen welke Blätter nach unten und bauen ein Nest."
+            correct: false
+            info: "Von einem Nest steht nichts im Text."
+          - text: "Alle Tiere im Boden räumen im Herbst die Blätter weg."
+            correct: false
+            info: "Im Text geht es um Regenwürmer, und vom Herbst steht nichts da."
+        explanation: "Prüfe jede Fassung dreimal: stimmt sie, ist sie kurz, sind es eigene Worte?"
       - type: text
         text: |
           Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
