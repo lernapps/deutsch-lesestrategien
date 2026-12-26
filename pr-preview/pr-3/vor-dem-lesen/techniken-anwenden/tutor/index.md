@@ -61,7 +61,7 @@ Interaktiv: Die Bücherei im alten Turm liegt am Rand von Kleinwiesental. Sie ha
 Bei der ersten Frage hat dir ein Blick auf die Absätze gereicht. Bei Mila nicht: Für Bücher steht im Text eine
 andere Frist als für Hörbücher, und wer nur die erste Zahl sieht, antwortet falsch. Geübte Leser gehen deshalb in
 Stufen vor. Sie überfliegen, bis sie den richtigen Absatz haben. Darin suchen sie die Stelle. Und den Satz, auf
-den es ankommt, lesen sie genau, mit Wörtern wie „nur“ oder „ab“.
+den es ankommt, lesen sie genau, mit Wörtern wie „nur“ oder „bis zu“.
 
 **Merke: Erst den Ort finden, dann genau lesen.**
 
@@ -146,14 +146,13 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Vor dem Lesen“: Leseziel, Vorwiss
 
 ### Aufgabe ta-offen
 
-- Aufgabe: Am Donnerstag schreibt Alex dir (ausgedacht): „Hast du den Aushang? Ich bin 9 und will am Samstag mit meinem Bruder schnitzen, er ist 7. Mein Taschenmesser bringe ich mit. Geht das?“ Antworte Alex in drei bis fünf Sätzen: Was geht nicht und warum, und was könnt ihr stattdessen tun? Sage zum Schluss, warum du hier nicht nur überfliegen durftest.
+- Aufgabe: Am Donnerstag schreibt Alex dir (ausgedacht): „Hast du den Aushang? Ich bin 9 und will am Samstag mit meinem Bruder schnitzen, er ist 7. Angemeldet sind wir noch nicht. Mein Taschenmesser bringe ich mit. Geht das?“ Antworte Alex in drei bis fünf Sätzen: Was geht nicht und warum, und was könnt ihr stattdessen tun? Sage zum Schluss, warum du hier nicht nur überfliegen durftest.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Bruder: Er ist erst 7, schnitzen darf man ab acht. Quelle: [/vor-dem-lesen/techniken-anwenden/#regel](../../../vor-dem-lesen/techniken-anwenden/#regel)
-  - P2 (Inhalt) Anmeldung: Sie ging nur bis Mittwoch, heute ist Donnerstag. Auch Alex kann nicht mehr schnitzen. Quelle: [/vor-dem-lesen/techniken-anwenden/#regel](../../../vor-dem-lesen/techniken-anwenden/#regel)
+  - P2 (Inhalt) Anmeldung: Sie ging nur bis Mittwoch, heute ist Donnerstag. Solche Bedingungen findet man nur beim genauen Lesen. Quelle: [/vor-dem-lesen/techniken-anwenden/#regel](../../../vor-dem-lesen/techniken-anwenden/#regel)
   - P3 (Inhalt) Messer: Das eigene Taschenmesser ist nicht erlaubt. Quelle: [/vor-dem-lesen/techniken-anwenden/#regel](../../../vor-dem-lesen/techniken-anwenden/#regel)
   - P4 (Inhalt) Stattdessen: Stockbrot geht für beide ohne Anmeldung. Quelle: [/vor-dem-lesen/techniken-anwenden/#regel](../../../vor-dem-lesen/techniken-anwenden/#regel)
-  - P5 (Inhalt) Technik: Die Bedingungen wie „ab acht“ und „bis Mittwoch“ sieht man nur beim genauen Lesen. Quelle: [/vor-dem-lesen/lesetechniken/#regel](../../../vor-dem-lesen/lesetechniken/#regel)
 - Musterantwort: „Hallo Alex, schnitzen klappt leider nicht. Dein Bruder ist erst 7, das geht erst ab acht. Die Anmeldung war nur bis Mittwoch möglich, also kannst auch du nicht mehr mitmachen, und dein Taschenmesser wäre sowieso nicht erlaubt. Aber am Stockbrotfeuer dürfen wir ohne Anmeldung mitmachen. Überfliegen hätte nicht gereicht, weil an ‚ab acht‘ und ‚bis Mittwoch‘ alles hängt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ta-offen](../?via=tutor#ta-offen)

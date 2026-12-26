@@ -214,13 +214,13 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Frag
   - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
 - Link zu Nummer n: `../?uw-werkzeug=n&via=tutor#uw-werkzeug`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Der Satz hilft dir nicht weiter. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Wörterbuch
+  - Nr. 1: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Auch nach dem nächsten Satz weißt du nicht, was gemeint ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Wörterbuch
   - Nr. 2: Welches Werkzeug hilft dir hier? Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Lesetechnik
-  - Nr. 3: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Marker
+  - Nr. 3: Welches Werkzeug hilft dir hier? Morgen willst du in zehn Sekunden sehen, worum es in diesem Absatz ging. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Marker
   - Nr. 4: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Erwartung
   - Nr. 5: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Wörterbuch
   - Nr. 6: Welches Werkzeug hilft dir hier? Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Leseziel
-  - Nr. 7: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Marker
+  - Nr. 7: Welches Werkzeug hilft dir hier? Du liest einen Absatz und merkst: Zwei, drei Angaben darin brauchst du später noch. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Marker
   - Nr. 8: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Schere
   - Nr. 9: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Fragezeichen
   - Nr. 10: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch → Lösung: Schere
@@ -233,7 +233,7 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker, Schere, Frag
 
 ### Aufgabe uw-offen
 
-- Aufgabe: Dein kleiner Bruder Timo liest die Einladung und fragt: „Was ist eine Zisterne? Was heißt Proviant? Und wann sind wir fertig?“ Antworte auf alle drei Fragen. Sage bei jeder, woher du es weißt. Wenn dir für ein Wort der Satz und die Wortteile nicht reichen, schlage es im Wörterbuch nach.
+- Aufgabe: Dein kleiner Bruder Timo liest die Einladung und fragt: „Was ist eine Zisterne? Was heißt Proviant? Und wann sind wir fertig?“ Antworte auf alle drei Fragen. Sage bei jeder, woher du es weißt. Wenn dir für ein Wort der Satz und die Wortteile nicht reichen, schlage es im Wörterbuch nach oder frage jemanden.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Zisterne: ein Behälter für Regenwasser. Das erklärt der Satz selbst. Quelle: [/fragen-und-woerter/unbekannte-woerter/#regel](../../../fragen-und-woerter/unbekannte-woerter/#regel)

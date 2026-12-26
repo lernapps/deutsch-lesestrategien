@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?gt-werkzeug=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?gt-krake=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/markieren-und-gliedern/ganzer-text/?gt-werkzeug=12&via=tutor#gt-werkzeug`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/markieren-und-gliedern/ganzer-text/?gt-krake=12&via=tutor#gt-krake`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -64,15 +64,15 @@ Sie fasst zusammen, was du markiert hast.
 
 ### Übung
 
-Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
-
-- Aufgabe `gt-werkzeug` (unten)
-
 - Aufgabe `gt-krake` (unten)
 
 - Aufgabe `gt-ueber` (unten)
 
 - Aufgabe `gt-wurm` (unten)
+
+Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
+
+- Aufgabe `gt-werkzeug` (unten)
 
 ### Ein Zettel für Paula
 
@@ -100,28 +100,6 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker und Schere.
 - Lösung: Kim wusste beim Markieren noch nicht, worum es geht.
 - Erklärung: Erst der Überblick zeigt, was wichtig ist.
 - Link: [../?via=tutor#gt-einstieg](../?via=tutor#gt-einstieg)
-
-### Aufgabe gt-werkzeug
-
-- Was zu tun ist: Ein Leseauftrag steht da. Darunter liegt der Lese-Werkzeugkasten mit Werkzeugen in Fächern. Das Kind wählt das Werkzeug, das zum Auftrag passt, und drückt „Prüfen“.
-- Antwortformat: Ein Werkzeug aus dem Kasten.
-- Was als richtig zählt: Richtig, wenn das Werkzeug zum Leseauftrag passt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
-- Link zu Nummer n: `../?gt-werkzeug=n&via=tutor#gt-werkzeug`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
-  - Nr. 2: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
-  - Nr. 3: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
-  - Nr. 4: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
-  - Nr. 5: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
-  - Nr. 6: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
-  - Nr. 7: Welches Werkzeug hilft dir hier? Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
-  - Nr. 8: Welches Werkzeug hilft dir hier? Dein Ziel steht fest: die Öffnungszeit des Museums. Jetzt überlegst du, wie du mit der langen Seite umgehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
-  - Nr. 9: Welches Werkzeug hilft dir hier? Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
-  - Nr. 10: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
-  - Nr. 11: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
-  - Nr. 12: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
 
 ### Aufgabe gt-krake
 
@@ -226,14 +204,36 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Beim Lesen“: Marker und Schere.
   - Nr. 32: Lies alles. Teile dann den Text (Zahl der Schnitte: 1), markiere die Schlüsselwörter und wähle die Überschriften. **Der Regenwurm** 1. Der Regenwurm hat keine Lunge, er atmet durch die Haut. 2. Deshalb darf er nicht austrocknen. 3. Er lebt im Boden und gräbt dort lange Gänge. 4. Durch die Gänge gelangen Luft und Wasser in die Erde. 5. Außerdem zieht er altes Laub hinunter und frisst es. 6. Aus seinem Kot wird guter Dünger für Pflanzen. → Lösung: Schlüsselwörter: Regenwurm, keine, Lunge, atmet, Haut, nicht, austrocknen, Gänge, Luft, Laub, Dünger Schnitte nach den Sätzen: 2 Überschriften: So atmet er · Was er für den Boden tut
 - Hier stehen die Nummern 1 bis 32 von 36. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
+### Aufgabe gt-werkzeug
+
+- Was zu tun ist: Ein Leseauftrag steht da. Darunter liegt der Lese-Werkzeugkasten mit Werkzeugen in Fächern. Das Kind wählt das Werkzeug, das zum Auftrag passt, und drückt „Prüfen“.
+- Antwortformat: Ein Werkzeug aus dem Kasten.
+- Was als richtig zählt: Richtig, wenn das Werkzeug zum Leseauftrag passt.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
+- Link zu Nummer n: `../?gt-werkzeug=n&via=tutor#gt-werkzeug`
+- Aufgaben nach Nummer, mit Lösung:
+  - Nr. 1: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
+  - Nr. 2: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
+  - Nr. 3: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
+  - Nr. 4: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Schere
+  - Nr. 5: Welches Werkzeug hilft dir hier? Du liest einen Absatz und merkst: Zwei, drei Angaben darin brauchst du später noch. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
+  - Nr. 6: Welches Werkzeug hilft dir hier? Morgen willst du in zehn Sekunden sehen, worum es in diesem Absatz ging. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Marker
+  - Nr. 7: Welches Werkzeug hilft dir hier? Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
+  - Nr. 8: Welches Werkzeug hilft dir hier? Dein Ziel steht fest: die Öffnungszeit des Museums. Jetzt überlegst du, wie du mit der langen Seite umgehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Lesetechnik
+  - Nr. 9: Welches Werkzeug hilft dir hier? Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
+  - Nr. 10: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Erwartung
+  - Nr. 11: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Leseziel
+  - Nr. 12: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere → Lösung: Vorwissen
+
 ### Aufgabe gt-offen
 
-- Aufgabe: Paula schreibt dir (ausgedacht): „Ich habe alles angestrichen und finde jetzt nichts wieder. Hilfst du mir?“ Schreibe Paula: Teile den Zettel in zwei Abschnitte, gib jedem eine Überschrift und nenne je Abschnitt höchstens sechs Schlüsselwörter. Erkläre ihr, welche zwei kleinen Wörter sie auf keinen Fall weglassen darf.
+- Aufgabe: Paula schreibt dir (ausgedacht): „Ich habe alles angestrichen und finde jetzt nichts wieder. Hilfst du mir?“ Schreibe Paula: Teile den Zettel in zwei Abschnitte, gib jedem eine Überschrift und nenne je Abschnitt höchstens acht Schlüsselwörter. Erkläre ihr, welche zwei kleinen Wörter sie auf keinen Fall weglassen darf.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Der Schnitt liegt nach dem dritten Satz: erst die Probe am Montag, dann die Aufführung am Freitag. Quelle: [/markieren-und-gliedern/sinnabschnitte/#regel](../../../markieren-und-gliedern/sinnabschnitte/#regel)
   - P2 (Inhalt) Die Überschriften passen zu allen Sätzen, etwa „Probe am Montag“ und „Aufführung am Freitag“. Quelle: [/markieren-und-gliedern/sinnabschnitte/#regel](../../../markieren-und-gliedern/sinnabschnitte/#regel)
-  - P3 (Inhalt) Je Abschnitt höchstens sechs Wörter: Probe etwa nicht Aula, 15 Uhr, Musikraum, Textheft, keine Kostüme; Aufführung etwa Freitag, Aula, 18 Uhr, Karten. Quelle: [/markieren-und-gliedern/schluesselwoerter/#regel](../../../markieren-und-gliedern/schluesselwoerter/#regel)
+  - P3 (Inhalt) Je Abschnitt höchstens acht Wörter: Probe etwa nicht Aula, 15 Uhr, Musikraum, Textheft, keine Kostüme; Aufführung etwa Freitag, Aula, 18 Uhr, Karten. Quelle: [/markieren-und-gliedern/schluesselwoerter/#regel](../../../markieren-und-gliedern/schluesselwoerter/#regel)
   - P4 (Inhalt) „Nicht“ und „keine“: Ohne sie geht Paula in die Aula und bringt ein Kostüm mit. Quelle: [/markieren-und-gliedern/schluesselwoerter/#regel](../../../markieren-und-gliedern/schluesselwoerter/#regel)
 - Musterantwort: „Paula, schneide nach dem Satz mit den Kostümen. Der erste Teil heißt ‚Probe am Montag‘: nicht Aula, 15 Uhr, Musikraum, Textheft, keine Kostüme. Der zweite Teil heißt ‚Aufführung am Freitag‘: Freitag, Aula, 18 Uhr, Karten. Lass ‚nicht‘ und ‚keine‘ nie weg, sonst stehst du am Montag im Kostüm in der Aula.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

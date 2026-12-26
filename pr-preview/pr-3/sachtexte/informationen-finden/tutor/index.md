@@ -48,7 +48,8 @@ etwa wenn du für morgen nur wissen musst, wo ein Eichhörnchen wohnt.
 
 ### Erst der Wegweiser
 
-Lies den Sachtext einmal durch. Behalten musst du noch nichts.
+Lies den Sachtext einmal durch. Behalten musst du noch nichts. Bei „[Bild]“ steht die Bildunterschrift,
+„Wusstest du?“ ist der Kasten.
 
 Interaktiv: DAS EICHHÖRNCHEN: KLETTERER MIT VORRATSLAGER Rotbraunes Fell, buschiger Schwanz: Das Eichhörnchen kennt fast jedes Kind. Doch was tut es, wenn es kalt wird? WO ES WOHNT Das Eichhörnchen lebt in Wäldern, Parks und Gärten. Hoch oben im Baum baut es sein Nest, den Kobel. WAS ES FRISST Es frisst Samen von Buchen, Eichen und Fichten, außerdem Nüsse und Kastanien. \[Bild\] Ein Eichhörnchen vergräbt eine Haselnuss im Laub. DURCH DEN WINTER Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe. Im Herbst verstecken sie Nüsse. Viele Verstecke finden sie später mit dem Geruchssinn wieder, sogar unter Schnee. WUSSTEST DU? Aus vergessenen Verstecken können im Frühling junge Bäume wachsen.
 
@@ -178,7 +179,7 @@ Interaktiv: Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
   - F1: Ein Werkzeug gewählt, das beim Lesen zu einem anderen Zweck dient.
 - Link zu Nummer n: `../?if-werkzeug=n&via=tutor#if-werkzeug`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welches Werkzeug hilft dir hier? Eine Sachbuchseite hat viele Teile. Du willst verstehen, wie sie aufgebaut ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Bauplan
+  - Nr. 1: Welches Werkzeug hilft dir hier? Du schlägst eine volle Sachbuchseite auf und fragst dich, wo du überhaupt anfangen sollst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Bauplan
   - Nr. 2: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Fragezeichen
   - Nr. 3: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Leseziel
   - Nr. 4: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Erwartung
@@ -186,14 +187,14 @@ Interaktiv: Der Lese-Werkzeugkasten, eigenes Werkzeug: der Bauplan.
   - Nr. 6: Welches Werkzeug hilft dir hier? Bei einem Satz stutzt du und willst wissen, warum das so ist. Du hältst das fest. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Fragezeichen
   - Nr. 7: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Schere
   - Nr. 8: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Schere
-  - Nr. 9: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Marker
-  - Nr. 10: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Der Satz hilft dir nicht weiter. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Wörterbuch
+  - Nr. 9: Welches Werkzeug hilft dir hier? Du liest einen Absatz und merkst: Zwei, drei Angaben darin brauchst du später noch. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Marker
+  - Nr. 10: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Auch nach dem nächsten Satz weißt du nicht, was gemeint ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Wörterbuch
   - Nr. 11: Welches Werkzeug hilft dir hier? Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Lesetechnik
   - Nr. 12: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Erwartung
   - Nr. 13: Welches Werkzeug hilft dir hier? Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Leseziel
   - Nr. 14: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Wörterbuch
   - Nr. 15: Welches Werkzeug hilft dir hier? Dein Ziel steht fest: die Öffnungszeit des Museums. Jetzt überlegst du, wie du mit der langen Seite umgehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Lesetechnik
-  - Nr. 16: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Marker
+  - Nr. 16: Welches Werkzeug hilft dir hier? Morgen willst du in zehn Sekunden sehen, worum es in diesem Absatz ging. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Marker
   - Nr. 17: Welches Werkzeug hilft dir hier? Jemand fragt dich, worum es in deinem Text ging. Du hast eine halbe Minute. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Kernaussage
   - Nr. 18: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Vorwissen
   - Nr. 19: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage - Bauplan → Lösung: Vorwissen

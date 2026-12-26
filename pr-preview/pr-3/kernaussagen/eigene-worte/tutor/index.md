@@ -155,20 +155,25 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
 - Aufgabe: Im Text steht: „Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jule sagt: „Eichhörnchen finden ihre Nüsse, weil sie sich jede Stelle merken.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Den Weg hat Jule vertauscht: Laut Text hilft die Nase. – Vom Merken steht nichts im Text, er nennt den Geruchssinn.
+  - ✓ Jule hat den Grund verändert: Laut Text hilft die Nase. – Vom Merken steht nichts im Text, er nennt den Geruchssinn.
   - ✗ Alles stimmt, denn es sind Jules eigene Worte. – Eigene Worte reichen nicht, der Sinn muss stimmen.
   - ✗ Falsch ist nur, dass Jule das Wort „Nüsse“ benutzt. – Ein Wort aus dem Text darfst du übernehmen.
   - ✗ Jule hätte den Satz aus dem Text abschreiben müssen. – Abschreiben ist nicht das Ziel.
-- Lösung: Den Weg hat Jule vertauscht: Laut Text hilft die Nase.
+- Lösung: Jule hat den Grund verändert: Laut Text hilft die Nase.
 - Erklärung: Prüfe: stimmt, kurz, eigene Worte.
 - Link: [../?via=tutor#ew-pruefen](../?via=tutor#ew-pruefen)
 
 ### Aufgabe ew-zusammen
 
-- Aufgabe: Ein Text über den Regenwurm hat die Zwischenüberschriften „Atmen“, „Graben“ und „Düngen“. Ordne die drei Sätze zur Zusammenfassung in dieser Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Regenwurm atmet durch seine feuchte Haut., 2. Er lockert die Erde, indem er Gänge anlegt., 3. Aus verrottetem Laub macht er Nährstoffe für Pflanzen.
-- Erklärung: Die Zwischenüberschriften geben den Weg der Zusammenfassung vor.
+- Aufgabe: Text: „Regenwürmer ziehen altes Laub in den Boden und fressen es.“ Welche Wiedergabe ist kurz, stimmt und ist nicht abgeschrieben?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Würmer holen welke Blätter nach unten und verzehren sie. – Neue Wörter, gleicher Sinn.
+  - ✗ Regenwürmer ziehen altes Laub in den Boden und fressen es. – Das ist Wort für Wort abgeschrieben.
+  - ✗ Würmer holen welke Blätter nach unten und bauen ein Nest. – Von einem Nest steht nichts im Text.
+  - ✗ Alle Tiere im Boden räumen im Herbst die Blätter weg. – Im Text geht es um Regenwürmer, und vom Herbst steht nichts da.
+- Lösung: Würmer holen welke Blätter nach unten und verzehren sie.
+- Erklärung: Prüfe jede Fassung dreimal: stimmt sie, ist sie kurz, sind es eigene Worte?
 - Link: [../?via=tutor#ew-zusammen](../?via=tutor#ew-zusammen)
 
 ### Aufgabe ew-werkzeug
@@ -182,13 +187,13 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welches Werkzeug hilft dir hier? Jemand fragt dich, worum es in deinem Text ging. Du hast eine halbe Minute. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Kernaussage
   - Nr. 2: Welches Werkzeug hilft dir hier? Ein langer Text ohne Absätze wirkt wie eine Mauer. Du willst sehen, wo ein neues Thema beginnt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Schere
-  - Nr. 3: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Der Satz hilft dir nicht weiter. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Wörterbuch
+  - Nr. 3: Welches Werkzeug hilft dir hier? Im Text steht „Gezeiten“. Auch nach dem nächsten Satz weißt du nicht, was gemeint ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Wörterbuch
   - Nr. 4: Welches Werkzeug hilft dir hier? Du siehst nur die Überschrift und das Bild eines Textes und tippst, worum es gleich geht. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Erwartung
   - Nr. 5: Welches Werkzeug hilft dir hier? Am Ende des Kapitels willst du in zwei Sätzen aufschreiben, was du gelernt hast, ohne abzuschreiben. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Kernaussage
   - Nr. 6: Welches Werkzeug hilft dir hier? Du willst jedem Teil eines Textes einen eigenen Namen geben. Dafür brauchst du zuerst die Teile. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Schere
   - Nr. 7: Welches Werkzeug hilft dir hier? Vor dem Text über Burgen erzählt ihr euch, was ihr von Rittern gehört habt. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Vorwissen
   - Nr. 8: Welches Werkzeug hilft dir hier? Nach jedem Absatz willst du prüfen, ob du ihn wirklich verstanden hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Fragezeichen
-  - Nr. 9: Welches Werkzeug hilft dir hier? Du willst in einem Absatz einzelne Wörter so hervorheben, dass du sie morgen gleich siehst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
+  - Nr. 9: Welches Werkzeug hilft dir hier? Morgen willst du in zehn Sekunden sehen, worum es in diesem Absatz ging. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
   - Nr. 10: Welches Werkzeug hilft dir hier? Bevor du ein Kapitel über Vulkane liest, überlegst du, wozu du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
   - Nr. 11: Welches Werkzeug hilft dir hier? Ein Text heißt „Warum der Mond sein Gesicht wechselt“. Du überlegst, welche Antworten darin stehen könnten. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Erwartung
   - Nr. 12: Welches Werkzeug hilft dir hier? Du kannst einen Satz nicht verstehen, weil ein Fachwort darin steht, das du nie gehört hast. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Wörterbuch
@@ -197,7 +202,7 @@ Interaktiv: Der Lese-Werkzeugkasten, Fach „Nach dem Lesen“: Kernaussage.
   - Nr. 15: Welches Werkzeug hilft dir hier? Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten? - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Lesetechnik
   - Nr. 16: Welches Werkzeug hilft dir hier? Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Leseziel
   - Nr. 17: Welches Werkzeug hilft dir hier? Du liest gleich über Wale. Vorher schreibst du auf, was dir zu ihnen im Kopf ist. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Vorwissen
-  - Nr. 18: Welches Werkzeug hilft dir hier? In einem Absatz sollen die Wörter auffallen, die du dir merken willst. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
+  - Nr. 18: Welches Werkzeug hilft dir hier? Du liest einen Absatz und merkst: Zwei, drei Angaben darin brauchst du später noch. - Leseziel - Vorwissen - Erwartung - Lesetechnik - Marker - Schere - Fragezeichen - Wörterbuch - Kernaussage → Lösung: Marker
 
 ### Aufgabe ew-offen
 

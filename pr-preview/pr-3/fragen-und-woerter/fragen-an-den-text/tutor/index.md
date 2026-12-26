@@ -76,6 +76,8 @@ Dein Werkzeug dafür ist das **Fragezeichen** im Fach „Beim Lesen“.
 
 - Aufgabe `fr-wfrage` (unten)
 
+- Aufgabe `fr-offen` (unten)
+
 Manchmal findest du keine Antwort, weil du ein Wort nicht kennst. Solche Wörter klärst du als Nächstes.
 
 ### Aufgabe fr-einstieg
@@ -160,9 +162,7 @@ Manchmal findest du keine Antwort, weil du ein Wort nicht kennst. Solche Wörter
   - Nr. 58: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Was frisst der Biber im Winter vor allem? - Wie schwer ist ein Biber? - Warum sind die Nagezähne des Bibers orange? - Wo liegt der Eingang zur Biberburg? - Was frisst der Biber, und was davon vor allem im Winter? - Was erfährst du über den Körper des Bibers? → Lösung: - Was frisst der Biber im Winter vor allem? → An einer Stelle - Wie schwer ist ein Biber? → Nicht im Text - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Was frisst der Biber, und was davon vor allem im Winter? → An mehreren Stellen - Was erfährst du über den Körper des Bibers? → An mehreren Stellen
   - Nr. 59: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Was frisst der Biber, und was davon vor allem im Winter? - Was erfährst du über den Körper des Bibers? - Wie schwer ist ein Biber? - Wo liegt der Eingang zur Biberburg? - Was frisst der Biber im Winter vor allem? - Warum sind die Nagezähne des Bibers orange? → Lösung: - Was frisst der Biber, und was davon vor allem im Winter? → An mehreren Stellen - Was erfährst du über den Körper des Bibers? → An mehreren Stellen - Wie schwer ist ein Biber? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Was frisst der Biber im Winter vor allem? → An einer Stelle - Warum sind die Nagezähne des Bibers orange? → Nicht im Text
   - Nr. 60: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Wo liegt der Eingang zur Biberburg? - Wie schwer ist ein Biber? - Was frisst der Biber, und was davon vor allem im Winter? - Was erfährst du über den Körper des Bibers? - Warum sind die Nagezähne des Bibers orange? - Wie alt wird ein Biber? → Lösung: - Wo liegt der Eingang zur Biberburg? → An einer Stelle - Wie schwer ist ein Biber? → Nicht im Text - Was frisst der Biber, und was davon vor allem im Winter? → An mehreren Stellen - Was erfährst du über den Körper des Bibers? → An mehreren Stellen - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Wie alt wird ein Biber? → Nicht im Text
-  - Nr. 61: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Was frisst der Biber im Winter vor allem? - Warum sind die Nagezähne des Bibers orange? - Was frisst der Biber, und was davon vor allem im Winter? - Was erfährst du über den Körper des Bibers? - Wie schwer ist ein Biber? - Wo liegt der Eingang zur Biberburg? → Lösung: - Was frisst der Biber im Winter vor allem? → An einer Stelle - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Was frisst der Biber, und was davon vor allem im Winter? → An mehreren Stellen - Was erfährst du über den Körper des Bibers? → An mehreren Stellen - Wie schwer ist ein Biber? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle
-  - Nr. 62: Lies den Text über den Biber auf dieser Seite. Wo findest du die Antwort auf die Frage? An einer Stelle · An mehreren Stellen · Nicht im Text - Wie schwer ist ein Biber? - Was frisst der Biber, und was davon vor allem im Winter? - Warum sind die Nagezähne des Bibers orange? - Was erfährst du über den Körper des Bibers? - Wie alt wird ein Biber? - Wo liegt der Eingang zur Biberburg? → Lösung: - Wie schwer ist ein Biber? → Nicht im Text - Was frisst der Biber, und was davon vor allem im Winter? → An mehreren Stellen - Warum sind die Nagezähne des Bibers orange? → Nicht im Text - Was erfährst du über den Körper des Bibers? → An mehreren Stellen - Wie alt wird ein Biber? → Nicht im Text - Wo liegt der Eingang zur Biberburg? → An einer Stelle
-- Hier stehen die Nummern 1 bis 62 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fr-belege
 
@@ -189,3 +189,15 @@ Manchmal findest du keine Antwort, weil du ein Wort nicht kennst. Solche Wörter
 - Lösung: Warum staut der Biber das Wasser?
 - Erklärung: Das Fragewort verrät, welche Art Antwort du suchst.
 - Link: [../?via=tutor#fr-wfrage](../?via=tutor#fr-wfrage)
+
+### Aufgabe fr-offen
+
+- Aufgabe: Deine Banknachbarin hat den Biber-Text gelesen und sagt (ausgedacht): „Alles klar, hab ich.“ Schreib ihr drei Fragen, mit denen sie das prüfen kann: eine, deren Antwort in einem Satz steht, eine, für die man mehrere Sätze braucht, und eine, die der Text nicht beantwortet. Schreib zu jeder die Antwort dazu.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Frage eins hat ihre Antwort in genau einem Satz, etwa zu den Zähnen, zum Eingang oder zum Futter im Winter. Quelle: [/fragen-und-woerter/fragen-an-den-text/#regel](../../../fragen-und-woerter/fragen-an-den-text/#regel)
+  - P2 (Inhalt) Frage zwei braucht mehrere Sätze, etwa zum Körper oder zum Zuhause des Bibers. Quelle: [/fragen-und-woerter/fragen-an-den-text/#regel](../../../fragen-und-woerter/fragen-an-den-text/#regel)
+  - P3 (Inhalt) Frage drei beantwortet der Text nicht, und ich habe dort „steht nicht da“ geschrieben. Quelle: [/fragen-und-woerter/fragen-an-den-text/#regel](../../../fragen-und-woerter/fragen-an-den-text/#regel)
+- Musterantwort: „Wo liegt der Eingang der Burg? Unter Wasser. Wie wohnt der Biber? In einer Burg aus Ästen und Schlamm, mit dem Eingang unter Wasser, und bei flachem Wasser staut er es. Wie viele Junge bekommt er? Das steht nicht da.“
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#fr-offen](../?via=tutor#fr-offen)

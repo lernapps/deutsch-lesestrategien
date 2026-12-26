@@ -55,7 +55,7 @@ ist.“
 
 ### Nicht zu eng, nicht zu weit
 
-„Fledermäuse stoßen beim Fliegen laute Rufe aus“ stimmt, erzählt aber nur ein Stück: Die Jagd fehlt. Der Satz ist
+„Fledermäuse stoßen beim Fliegen oft Rufe aus“ stimmt, erzählt aber nur ein Stück: Die Jagd fehlt. Der Satz ist
 zu eng. „Fledermäuse sind Tiere“ stimmt auch, passt aber auf jeden Text über Fledermäuse. Er ist zu weit. Gesucht
 ist der Satz, unter dem alles Wichtige aus diesem Text Platz hat. Das ist nicht immer der erste Satz, deshalb
 schreibst du ihn nicht einfach ab, sondern prüfst deinen Vorschlag an jedem Satz des Textes.
@@ -68,11 +68,11 @@ Die **Kernaussage** ist das Werkzeug im dritten Fach, „Nach dem Lesen“.
 
 ### Übung
 
-- Aufgabe `kw-sortieren` (unten)
+- Aufgabe `kw-paare` (unten)
 
 - Aufgabe `kw-biber` (unten)
 
-- Aufgabe `kw-paare` (unten)
+- Aufgabe `kw-sortieren` (unten)
 
 Du findest jetzt die Kernaussage. Als Nächstes sagst du sie mit deinen eigenen Worten.
 
@@ -82,12 +82,33 @@ Du findest jetzt die Kernaussage. Als Nächstes sagst du sie mit deinen eigenen 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Fledermäuse sind Tiere. – Zu weit: Das stimmt, sagt aber nichts Besonderes.
-  - ✗ Fledermäuse stoßen beim Fliegen laute Rufe aus. – Zu eng: Wozu die Rufe dienen, fehlt.
+  - ✗ Fledermäuse stoßen beim Fliegen oft Rufe aus. – Zu eng: Wozu die Rufe dienen, fehlt.
   - ✓ Fledermäuse finden nachts mit Echos ihre Beute. – Jagd und Echo, beides steckt drin.
   - ✗ Insekten fliegen in der Nacht. – Es geht um die Fledermäuse.
 - Lösung: Fledermäuse finden nachts mit Echos ihre Beute.
 - Erklärung: Die Kernaussage passt zum ganzen Text.
 - Link: [../?via=tutor#kw-einstieg](../?via=tutor#kw-einstieg)
+
+### Aufgabe kw-paare
+
+- Aufgabe: Jeder kurze Text hat eine Kernaussage. Ordne zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Amseln fressen Würmer. Sie picken Insekten. Im Herbst holen sie sich Beeren.“ – Ihre Nahrung ist sehr abwechslungsreich.; „Amseln bauen ein Nest. Sie legen Eier. Beide Eltern füttern die Küken.“ – Vater und Mutter ziehen den Nachwuchs groß.; „Amselmännchen sind schwarz. Ihr Schnabel ist gelb. Die Weibchen sind braun.“ – An der Farbe erkennt man, wer Männchen ist.
+- Erklärung: Die Kernaussage fasst alle Sätze eines Textes zusammen.
+- Link: [../?via=tutor#kw-paare](../?via=tutor#kw-paare)
+
+### Aufgabe kw-biber
+
+- Aufgabe: Zum Text über den Biber: „Er frisst nur Pflanzen, wohnt in einer Burg mit Eingang unter Wasser und staut Wasser mit Dämmen.“ Welche Kernaussage passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Biber lebt in der Nähe von Wasser. – Zu weit: Wie er wohnt und was er frisst, fehlt.
+  - ✓ Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut. – Nahrung, Wohnung und Wasser stecken drin.
+  - ✗ Der Biber wohnt in einer Burg, die er selbst gebaut hat. – Zu eng: Nahrung und Dämme fehlen.
+  - ✗ Der Biber baut Dämme aus Ästen, die das Wasser im Bach aufstauen. – Zu eng: Nahrung und Burg fehlen.
+- Lösung: Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut.
+- Erklärung: Prüfe an jedem Teil des Textes. Der erste Satz allein wäre hier zu eng.
+- Link: [../?via=tutor#kw-biber](../?via=tutor#kw-biber)
 
 ### Aufgabe kw-sortieren
 
@@ -165,24 +186,3 @@ Du findest jetzt die Kernaussage. Als Nächstes sagst du sie mit deinen eigenen 
   - Nr. 65: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Regenwürmer sind wichtig. - Regenwürmer lockern und düngen den Boden. - Durch Würmer wird der Boden luftig und fruchtbar. - Im Boden leben viele nützliche Tiere. - Regenwürmer verarbeiten altes Laub. - Durch die Gänge dringt Wasser ein. → Lösung: - Regenwürmer sind wichtig. → Zu weit - Regenwürmer lockern und düngen den Boden. → Passt - Durch Würmer wird der Boden luftig und fruchtbar. → Passt - Im Boden leben viele nützliche Tiere. → Zu weit - Regenwürmer verarbeiten altes Laub. → Zu eng - Durch die Gänge dringt Wasser ein. → Zu eng
   - Nr. 66: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Regenwürmer sind wichtig. - Tiere sind für die Natur wichtig. - In der Natur hängt alles zusammen. - Durch die Gänge dringt Wasser ein. - Regenwürmer lockern und düngen den Boden. - Regenwürmer verarbeiten altes Laub. → Lösung: - Regenwürmer sind wichtig. → Zu weit - Tiere sind für die Natur wichtig. → Zu weit - In der Natur hängt alles zusammen. → Zu weit - Durch die Gänge dringt Wasser ein. → Zu eng - Regenwürmer lockern und düngen den Boden. → Passt - Regenwürmer verarbeiten altes Laub. → Zu eng
   - Nr. 67: Text: „Regenwürmer sind für den Boden wichtig. Sie graben Gänge, durch die Luft und Wasser eindringen, und sie machen aus altem Laub fruchtbare Erde.“ Wie gut passt jeder Satz als Kernaussage? Passt · Zu eng · Zu weit - Im Boden leben viele nützliche Tiere. - Durch die Gänge dringt Wasser ein. - Regenwürmer verarbeiten altes Laub. - Regenwürmer sind wichtig. - Durch Würmer wird der Boden luftig und fruchtbar. - Tiere sind für die Natur wichtig. → Lösung: - Im Boden leben viele nützliche Tiere. → Zu weit - Durch die Gänge dringt Wasser ein. → Zu eng - Regenwürmer verarbeiten altes Laub. → Zu eng - Regenwürmer sind wichtig. → Zu weit - Durch Würmer wird der Boden luftig und fruchtbar. → Passt - Tiere sind für die Natur wichtig. → Zu weit
-
-### Aufgabe kw-biber
-
-- Aufgabe: Zum Text über den Biber: „Er frisst nur Pflanzen, wohnt in einer Burg mit Eingang unter Wasser und staut Wasser mit Dämmen.“ Welche Kernaussage passt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Biber haben orange Zähne. – Zu eng und in dieser Zusammenfassung gar nicht genannt.
-  - ✓ Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut. – Nahrung, Wohnung und Wasser stecken drin.
-  - ✗ Manche Tiere bauen. – Zu weit: Das gilt für viele Tiere.
-  - ✗ Der Biber baut Dämme aus Ästen, die das Wasser im Bach aufstauen. – Zu eng: Nahrung und Burg fehlen.
-- Lösung: Der Biber ist ein Pflanzenfresser, der sich am Wasser ein Zuhause baut.
-- Erklärung: Prüfe an jedem Teil des Textes.
-- Link: [../?via=tutor#kw-biber](../?via=tutor#kw-biber)
-
-### Aufgabe kw-paare
-
-- Aufgabe: Jeder kurze Text hat eine Kernaussage. Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Amseln fressen Würmer. Sie picken Insekten. Im Herbst holen sie sich Beeren.“ – Ihre Nahrung ist sehr abwechslungsreich.; „Amseln bauen ein Nest. Sie legen Eier. Beide Eltern füttern die Küken.“ – Vater und Mutter ziehen den Nachwuchs groß.; „Amselmännchen sind schwarz. Ihr Schnabel ist gelb. Die Weibchen sind braun.“ – An der Farbe erkennt man, wer Männchen ist.
-- Erklärung: Die Kernaussage fasst alle Sätze eines Textes zusammen.
-- Link: [../?via=tutor#kw-paare](../?via=tutor#kw-paare)
