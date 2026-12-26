@@ -51,6 +51,9 @@ blocks:
     id: uebung
     title: "Übung"
     blocks:
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
       - type: vue-component
         id: gt-werkzeug
         component: Werkzeugkasten
@@ -89,7 +92,7 @@ blocks:
           beschriftung:
             woerter: Markiere die Schlüsselwörter.
             gliedern: "Teile den Text in Sinnabschnitte (Zahl der Schnitte: {m}) und wähle zu jedem eine Überschrift."
-            alles: "Markiere die Schlüsselwörter, teile den Text (Zahl der Schnitte: {m}) und wähle die Überschriften."
+            alles: "Lies alles. Teile dann den Text (Zahl der Schnitte: {m}), markiere die Schlüsselwörter und wähle die Überschriften."
             schnitt: Nach Satz {satz} schneiden
             abschnitt: Überschrift für Abschnitt {k}
             loesungWoerter: "Schlüsselwörter:"
@@ -106,6 +109,7 @@ blocks:
                   - 1:2
                   - 1:3
                   - 2:3
+                  - 3:3
                   - 3:4
                   - 4:1
                   - 4:5
@@ -140,16 +144,16 @@ blocks:
         text: "Ein Abschnitt erzählt, dass Eichhörnchen im Herbst Nüsse verstecken, sie mit der Nase wiederfinden und
           manche vergessen. Welche Überschrift passt?"
         options:
-          - text: "Nüsse"
+          - text: "Nüsse im feuchten Laub"
             correct: false
             info: "Zu eng: Verstecken, Finden und Vergessen fehlen."
           - text: "Der Vorrat für den Winter"
             correct: true
             info: "Alle drei Aussagen handeln vom Vorrat."
-          - text: "Tiere im Wald"
+          - text: "Wie Waldtiere überwintern"
             correct: false
             info: "Zu weit: Es geht um Eichhörnchen und ihre Verstecke."
-          - text: "Die Nase"
+          - text: "Die feine Spürnase"
             correct: false
             info: "Das ist nur ein Teil eines Satzes."
         explanation: "Die Überschrift nennt, was alle Sätze verbindet."
@@ -172,7 +176,7 @@ blocks:
           beschriftung:
             woerter: Markiere die Schlüsselwörter.
             gliedern: "Teile den Text in Sinnabschnitte (Zahl der Schnitte: {m}) und wähle zu jedem eine Überschrift."
-            alles: "Markiere die Schlüsselwörter, teile den Text (Zahl der Schnitte: {m}) und wähle die Überschriften."
+            alles: "Lies alles. Teile dann den Text (Zahl der Schnitte: {m}), markiere die Schlüsselwörter und wähle die Überschriften."
             schnitt: Nach Satz {satz} schneiden
             abschnitt: Überschrift für Abschnitt {k}
             loesungWoerter: "Schlüsselwörter:"
@@ -236,24 +240,23 @@ blocks:
           Paula schreibt dir (ausgedacht): „Ich habe alles angestrichen und finde jetzt nichts wieder. Hilfst du mir?“
 
           Schreibe Paula: Teile den Zettel in zwei Abschnitte, gib jedem eine Überschrift und nenne je Abschnitt höchstens
-          vier Schlüsselwörter. Erkläre ihr, welche zwei kleinen Wörter sie auf keinen Fall weglassen darf.
+          sechs Schlüsselwörter. Erkläre ihr, welche zwei kleinen Wörter sie auf keinen Fall weglassen darf.
         points:
           - text: "Der Schnitt liegt nach dem dritten Satz: erst die Probe am Montag, dann die Aufführung am Freitag."
             source: /markieren-und-gliedern/sinnabschnitte/#regel
           - text: "Die Überschriften passen zu allen Sätzen, etwa „Probe am Montag“ und „Aufführung am Freitag“."
             source: /markieren-und-gliedern/sinnabschnitte/#regel
-          - text: "Je Abschnitt höchstens vier Wörter, etwa Musikraum, 15 Uhr, Textheft und Freitag, Aula, 18 Uhr, Karten."
+          - text: "Je Abschnitt höchstens sechs Wörter: Probe etwa nicht Aula, 15 Uhr, Musikraum, Textheft, keine Kostüme; Aufführung etwa Freitag, Aula, 18 Uhr, Karten."
             source: /markieren-und-gliedern/schluesselwoerter/#regel
           - text: "„Nicht“ und „keine“: Ohne sie geht Paula in die Aula und bringt ein Kostüm mit."
             source: /markieren-und-gliedern/schluesselwoerter/#regel
         solution: |
-          „Paula, schneide nach dem Satz mit den Kostümen. Der erste Teil heißt ‚Probe am Montag‘: nicht Aula, Musikraum,
-          keine Kostüme. Uhrzeit 15 Uhr und das Textheft merkst du dir dazu. Der zweite Teil heißt ‚Aufführung am Freitag‘:
-          Aula, 18 Uhr, Karten, Sekretariat. Lass ‚nicht‘ und ‚keine‘ nie weg, sonst stehst du am Montag im Kostüm in der
-          Aula.“
+          „Paula, schneide nach dem Satz mit den Kostümen. Der erste Teil heißt ‚Probe am Montag‘: nicht Aula, 15 Uhr,
+          Musikraum, Textheft, keine Kostüme. Der zweite Teil heißt ‚Aufführung am Freitag‘: Freitag, Aula, 18 Uhr, Karten.
+          Lass ‚nicht‘ und ‚keine‘ nie weg, sonst stehst du am Montag im Kostüm in der Aula.“
       - type: text
         text: |
-          Das Fach „Beim Lesen“ hat jetzt Marker und Schere. Als Nächstes prüfst du, ob du einen Text verstanden hast.
+          Das Fach „Beim Lesen“ hat jetzt Marker und Schere. Im nächsten Kapitel prüfst du, ob du einen Text verstanden hast, und klärst Wörter.
       - type: vue-component
         component: WerkzeugkastenAnzeige
         props:

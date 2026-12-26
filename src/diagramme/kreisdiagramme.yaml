@@ -44,8 +44,7 @@ blocks:
           Weil der ganze Kreis alles ist, verraten dir die Stücke ihren Anteil schon durch ihre Form. Ein halber Kreis ist
           die Hälfte, ein rechter Winkel in der Mitte ein Viertel. Manchmal steht der Anteil in **Prozent**, das heißt „von
           hundert“: 50 Prozent sind die Hälfte, 25 Prozent ein Viertel. Eine **Mehrheit** hat erst, wer mehr als die Hälfte
-          hat, genau die Hälfte reicht nicht. Wie viele Kinder hinter einem Stück stehen, weißt du nur, wenn du die Zahl
-          aller Kinder kennst.
+          hat, genau die Hälfte reicht nicht.
 
           **Merke: Ein Stück zeigt den Anteil, nicht die Anzahl.**
       - type: definition
@@ -132,21 +131,24 @@ blocks:
               answer: stimmt
       - type: single-choice
         id: kd-grenze
-        text: "Ein Kreis zeigt: die Hälfte der Kinder mag Hunde. Weißt du, wie viele Kinder das sind?"
+        text: "In der Igelgruppe sind 20 Kinder, in der Fuchsgruppe 28. In beiden Kreisen ist das Stück „Hunde“ genau die Hälfte. Wo mögen mehr Kinder Hunde?"
         options:
-          - text: "Ja, es sind immer 50."
-            correct: false
-            info: "Die Hälfte ist ein Anteil, keine feste Zahl."
-          - text: "Nein, dafür brauchst du die Zahl aller Kinder."
+          - text: "In der Fuchsgruppe, und zwar 4 Kinder mehr."
             correct: true
-            info: "Die Hälfte von 20 ist etwas anderes als die Hälfte von 100."
-          - text: "Ja, es sind zwei Kinder."
+            info: "Die Hälfte von 28 ist 14, die Hälfte von 20 ist 10."
+          - text: "In beiden gleich viele, die Stücke sind gleich."
             correct: false
-            info: "Das kann niemand aus einem Anteil ablesen."
-          - text: "Nein, weil ein Kreis keine Kinder zeigen kann."
+            info: "Gleich große Stücke heißen gleicher Anteil, nicht gleiche Anzahl."
+          - text: "In der Fuchsgruppe, und zwar 8 Kinder mehr."
             correct: false
-            info: "Er zeigt Anteile von Kindern."
-        explanation: "Anteile sagen nichts über die Anzahl."
+            info: "8 ist der Unterschied aller Kinder, nicht der Hälften."
+          - text: "Das kann man trotz beider Zahlen nicht sagen."
+            correct: false
+            info: "Mit dem Anteil und der Zahl aller Kinder kannst du es ausrechnen."
+        explanation: "Ein Anteil wird erst mit der Gesamtzahl zur Anzahl."
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
       - type: vue-component
         id: kd-werkzeug
         component: Werkzeugkasten

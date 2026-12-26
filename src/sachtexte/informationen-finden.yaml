@@ -55,8 +55,8 @@ blocks:
         text: |
           Im Januar ist Winter, deshalb führt dich „Durch den Winter“ hin, obwohl deine Frage das Wort nicht enthält. So
           gehst du immer vor: Du klärst deine Frage, überlegst, welche Zwischenüberschrift dazu gehört, und liest dort
-          genau. Lies den Satz bis zum Ende. „Eichhörnchen halten keinen Winterschlaf, sondern Winterruhe“ hat zwei Hälften,
-          und wer bei „Winterschlaf“ aufhört, behauptet das Gegenteil. Steht unter der Überschrift nichts, schau in
+          genau. Lies den Satz bis zum Ende. „Das Freibad öffnet nicht im Mai, sondern erst im Juni“ hat zwei Hälften,
+          und wer bei „im Mai“ aufhört, behauptet das Gegenteil. Steht unter der Überschrift nichts, schau in
           Bildunterschrift und Kasten.
 
           **Merke: Die Überschrift führt dich zum Abschnitt, der ganze Satz gibt die Antwort.**
@@ -114,16 +114,16 @@ blocks:
         text: "Ein Kind sagt: „Das Eichhörnchen vergräbt Nüsse im Laub, und diese Vorräte findet es auch unter Schnee.“
           Woher stammen die beiden Angaben?"
         options:
-          - text: "beide aus der Einleitung"
+          - text: "beide nur aus der Einleitung oben"
             correct: false
             info: "Die Einleitung nennt weder Nüsse noch Schnee."
           - text: "aus Bildunterschrift und „Durch den Winter“"
             correct: true
             info: "Das Vergraben im Laub steht beim Bild, der Schnee im Absatz."
-          - text: "beide aus „Was es frisst“"
+          - text: "beide aus dem Abschnitt „Was es frisst“"
             correct: false
             info: "Dort steht nur, was es frisst."
-          - text: "aus Kasten und Überschrift"
+          - text: "aus dem Kasten und der Hauptüberschrift"
             correct: false
             info: "Im Kasten geht es um junge Bäume."
         explanation: "Manche Antwort setzt du aus zwei Bauteilen zusammen."
@@ -133,10 +133,10 @@ blocks:
         options:
           - text: "Eichhörnchen halten Winterschlaf."
             correct: false
-            info: "Der Text sagt: keinen Winterschlaf."
+            info: "Der Text sagt: keinen Winterschlaf. Beim Winterschlaf schläft ein Tier viel tiefer und länger als bei der Winterruhe."
           - text: "Sie halten Winterruhe und nutzen Vorräte."
             correct: true
-            info: "Beide Angaben stehen unter „Durch den Winter“."
+            info: "Beide Angaben stehen unter „Durch den Winter“. Winterruhe heißt: viel schlafen, aber oft aufwachen und fressen."
           - text: "Sie verlieren im Winter ihren Geruchssinn."
             correct: false
             info: "Er hilft ihnen gerade beim Finden."
@@ -144,6 +144,9 @@ blocks:
             correct: false
             info: "Im Text steht „viele“, nicht „alle“."
         explanation: "„Viele“ ist etwas anderes als „alle“."
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
       - type: vue-component
         id: if-werkzeug
         component: Werkzeugkasten

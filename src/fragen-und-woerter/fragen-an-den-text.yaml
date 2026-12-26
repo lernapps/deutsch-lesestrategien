@@ -56,9 +56,9 @@ blocks:
         text: |
           Lena hätte sich die Frage selbst stellen können, dann hätte sie die Lücke bemerkt. Nach jedem Absatz fragst du
           deshalb: Wer, was, wo, wann, warum, wie? Beim Suchen der Antwort erlebst du drei Fälle. Manchmal steht sie in
-          einem Satz („Wo ist der Eingang?“). Manchmal sammelst du sie aus mehreren („Wie sieht er aus?“). Und manchmal
-          steht sie gar nicht da („Wann kommen die Jungen zur Welt?“). Dann rätst du nicht, sondern sagst: Das sagt der
-          Text nicht.
+          einem Satz („Welche Farbe haben die Zähne?“). Manchmal sammelst du sie aus mehreren („Was erfährst du über sein
+          Zuhause?“). Und manchmal steht sie gar nicht da („Wann kommen die Jungen zur Welt?“). Dann rätst du nicht, sondern
+          sagst: Das sagt der Text nicht.
 
           **Merke: Eine Antwort gilt erst, wenn du die Stelle im Text zeigen kannst.**
       - type: definition
@@ -111,12 +111,12 @@ blocks:
           tasks:
             - task: "Frage: Wo liegt der Eingang? Markiere die Stelle mit der Antwort."
               category: Antwort
-              share: 0.4
+              share: 0.3
               passages:
                 - "Der Eingang liegt unter Wasser"
             - task: "Frage: Womit staut der Biber das Wasser? Markiere die Stelle mit der Antwort."
               category: Antwort
-              share: 0.4
+              share: 0.1
               passages:
                 - mit Dämmen
         examples:

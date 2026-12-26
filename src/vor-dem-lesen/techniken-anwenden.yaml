@@ -88,12 +88,12 @@ blocks:
           tasks:
             - task: Suche gezielt. Markiere die Stelle, an der steht, wann die Bücherei am Samstag geöffnet ist.
               category: Öffnungszeit
-              share: 0.4
+              share: 0.3
               passages:
                 - am Samstag von 10 bis 13 Uhr
             - task: Suche gezielt. Markiere die Stelle, an der steht, wann vorgelesen wird.
               category: Vorlesezeit
-              share: 0.4
+              share: 0.3
               passages:
                 - Jeden Freitag um 16 Uhr
         examples:
@@ -107,6 +107,9 @@ blocks:
               answer:
                 - from: 0
                   to: 0
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
       - type: vue-component
         id: ta-werkzeug
         component: Werkzeugkasten

@@ -62,7 +62,8 @@ blocks:
     blocks:
       - type: single-choice
         id: sw-keine
-        text: "„Igel halten keine Winterruhe, sondern Winterschlaf.“ Mia streicht „keine“, weil es so klein ist. Was
+        text:
+          "„Igel halten keine Winterruhe, sondern Winterschlaf.“ (Winterruhe: viel schlafen, aber oft aufwachen und fressen. Winterschlaf: tief und lange schlafen.) Mia streicht „keine“, weil es so klein ist. Was
           stimmt?"
         options:
           - text: Mia hat recht, kleine Wörter sind nie Schlüsselwörter.

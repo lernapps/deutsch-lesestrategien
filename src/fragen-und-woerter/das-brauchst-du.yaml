@@ -2,6 +2,8 @@
 title: "Das brauchst du hier"
 description: "Kurz wiederholt: ein Wort im Wörterbuch nachschlagen."
 recap: deutsch/im-woerterbuch-nachschlagen
+recapTitles:
+  deutsch/im-woerterbuch-nachschlagen: "Im Wörterbuch nachschlagen"
 scope: |
   Wiederholung: Ein Wörterbuch ist nach dem Alphabet geordnet. Die Kinder schlagen die Grundform eines Wortes
   nach, etwa den Infinitiv bei Verben und die Einzahl bei Nomen.
@@ -13,10 +15,8 @@ blocks:
       - type: text
         text: |
           In diesem Kapitel prüfst du, ob du einen Text wirklich verstanden hast, und klärst Wörter, die du nicht kennst.
-          Für manche Wörter brauchst du dabei das Wörterbuch. Das kannst du hier auffrischen.
-
-          Ich kann die Schreibung eines Wortes im Wörterbuch und mit einer digitalen Rechtschreibhilfe (ein Programm, das Fehler anzeigt)
-          nachschlagen.
+          Für manche Wörter brauchst du dabei das Wörterbuch. Damit du ihre Bedeutung findest, musst du wissen, wo du
+          suchst.
 
           So geht es: Ein Wörterbuch ist nach dem **Alphabet** geordnet. Bei gleichen ersten Buchstaben
           entscheidet der nächste. Du suchst die **Grundform**: bei „sie nagte“ suchst du „nagen“, bei „die

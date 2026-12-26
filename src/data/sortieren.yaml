@@ -38,14 +38,14 @@
       }
     - id: g1
       fach: ziel
-      text: "Meine Idee mit den Farben will ich beim Lesen überprüfen."
-      hinweis: "Achte auf „Ich will“: Sagt der Satz, wozu du liest?"
-      grenzfall: "Hier steckt eine Vermutung drin, aber der Satz sagt, wozu du liest. Er ist ein Leseziel."
+      text: "Vielleicht ist es schwer, aber danach will ich den Farbwechsel erklären können."
+      hinweis: "Geht es um das, was im Text steht, oder um das, was du nachher können willst?"
+      grenzfall: "„Vielleicht“ klingt nach Vermutung, doch der Satz sagt, was du nach dem Lesen können willst. Er ist ein Leseziel."
     - id: g2
       fach: erwartung
       text: "Der Titel redet von Farben, also geht es wohl ums Verstecken."
       hinweis: "Weißt du das oder vermutest du es?"
-      grenzfall: "„Wahrscheinlich“ zeigt: Du weißt es noch nicht. Du erwartest es."
+      grenzfall: "„Wohl“ zeigt: Du weißt es noch nicht. Du erwartest es."
 - id: technik
   auftrag: Welche Lesetechnik passt?
   faecher:
@@ -227,7 +227,7 @@
       fach: weit
       text: "Regenwürmer sind wichtig."
       hinweis: "Sagt der Satz, wofür oder warum?"
-      grenzfall: "Der erste Satz des Textes ist noch keine Kernaussage, wenn er nicht sagt, warum Würmer wichtig sind."
+      grenzfall: "Der Satz klingt wie der Anfang des Textes. Weil er nicht sagt, wofür Würmer wichtig sind, ist er zu weit."
 - id: eigene
   auftrag: |
     Text: „Eichhörnchen verstecken im Herbst viele Nüsse. Im Winter finden sie die Vorräte mit ihrem Geruchssinn
@@ -258,7 +258,7 @@
     - {
         id: o2,
         fach: eigen,
-        text: "Mit der Nase spüren Eichhörnchen im Winter ihren Vorrat auf.",
+        text: "Was sie im Herbst verstecken, spüren Eichhörnchen im Winter mit der Nase auf.",
         hinweis: "Sind die Wörter neu und stimmt der Sinn?",
       }
     - {
@@ -275,9 +275,9 @@
       }
     - id: g8
       fach: ab
-      text: "Eichhörnchen verstecken im Herbst sehr viele Nüsse."
+      text: "Viele Nüsse verstecken Eichhörnchen im Herbst."
       hinweis: "Was ist anders als im Text? Reicht das?"
-      grenzfall: "Ein einzelnes Wort mehr macht noch keine eigenen Worte. Der Satz ist fast abgeschrieben."
+      grenzfall: "Nur die Reihenfolge ist neu. Alle Wörter stehen so im Text, der Satz ist abgeschrieben."
 - id: bauteile
   auftrag: Du liest die Seite „Der Igel“ oben. An welcher Stelle findest du die Antwort?
   faecher:

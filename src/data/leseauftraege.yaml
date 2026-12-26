@@ -3,7 +3,7 @@
   werkzeug: leseziel
   hinweis: Klärst du hier, was du wissen willst, oder was du schon weißt?
 - id: ziel-kochen
-  auftrag: "Vor einem Rezept überlegst du: Will ich nachbacken oder nur wissen, ob Nüsse darin sind?"
+  auftrag: "Du hast ein Rezept vor dir und noch keine Zeile gelesen. Erst entscheidest du, wofür du es brauchst."
   werkzeug: leseziel
   hinweis: Geht es darum, wofür du liest, oder darum, was im Text stehen könnte?
 - id: wissen-wale
@@ -23,11 +23,11 @@
   werkzeug: erwartung
   hinweis: Fragst du nach dem, was du weißt, oder nach dem, was der Text bringen wird?
 - id: technik-museum
-  auftrag: Du willst auf einer langen Seite nur wissen, wann das Museum öffnet.
+  auftrag: "Dein Ziel steht fest: die Öffnungszeit des Museums. Jetzt überlegst du, wie du mit der langen Seite umgehst."
   werkzeug: technik
   hinweis: Musst du alles genau lesen, um eine einzelne Angabe zu finden?
 - id: technik-ueberblick
-  auftrag: Du willst in zwei Minuten wissen, ob ein Sachbuchkapitel zu deinem Thema passt.
+  auftrag: Du weißt, wonach du fragst. Für das lange Sachbuchkapitel hast du zwei Minuten. Wie gehst du durch die Seiten?
   werkzeug: technik
   hinweis: Brauchst du jedes Wort, um das Thema zu erkennen?
 - id: marker-absatz

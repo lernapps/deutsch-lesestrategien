@@ -88,22 +88,21 @@ blocks:
         explanation: "Die Überschrift fasst beide Sätze eines Abschnitts zusammen."
       - type: single-choice
         id: sa-grenze
-        text: "„Die Schule beginnt um acht. Alle kommen zu Fuß oder mit dem Rad. In der Pause spielen wir Fangen.“ Was
-          gehört nicht zum selben Sinnabschnitt wie der erste Satz?"
+        text: "„Die Schule beginnt um acht. Davor treffen wir uns am Tor. Dort erzählen wir vom Wochenende. In der Pause spielen wir Fangen. Auch Verstecken ist beliebt.“ Vor welchem Satz setzt du die Schere an?"
         options:
-          - text: "Der zweite Satz"
+          - text: "Vor „Davor treffen wir uns …“"
             correct: false
-            info: "Er handelt vom Weg zur Schule, also noch vom Anfang des Schultags."
-          - text: "Der dritte Satz"
+            info: "Das Treffen vor acht gehört noch zum Beginn des Schultags."
+          - text: "Vor „Dort erzählen wir …“"
+            correct: false
+            info: "„Dort“ meint das Tor: Es geht noch um die Zeit vor dem Unterricht."
+          - text: "Vor „In der Pause spielen …“"
             correct: true
-            info: "Jetzt geht es um die Pause: ein neuer Gedanke."
-          - text: "Auch schon der zweite Satz"
+            info: "Jetzt geht es um die Pause und die Spiele."
+          - text: "Vor „Auch Verstecken ist …“"
             correct: false
-            info: "Sie gehören zusammen."
-          - text: "Keiner, alles ist Schule"
-            correct: false
-            info: "Das Thema ist Schule, die Gedanken sind verschieden."
-        explanation: "Ein Thema kann mehrere Gedanken enthalten."
+            info: "Verstecken ist wie Fangen ein Pausenspiel."
+        explanation: "Ein neues Wort ist noch kein neuer Gedanke."
       - type: vue-component
         id: sa-gliedern
         component: TextMarker

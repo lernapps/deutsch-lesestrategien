@@ -95,7 +95,7 @@ blocks:
           - left: "Vorratslager"
             right: "hier liegt, was man erst später braucht"
           - left: "Saugnapf"
-            right: "eine runde Stelle, die am Glas kleben bleibt"
+            right: "eine runde Stelle, die sich am Glas festhält"
         explanation: "Die Teile eines Wortes verraten oft, was es meint."
       - type: single-choice
         id: uw-buch
@@ -116,15 +116,15 @@ blocks:
         explanation: "Wenn Satz und Bausteine nicht reichen, schlag nach."
       - type: text
         text: |
-          Lies: „Am Strand bauten wir eine Burg. Dann kamen die **Gezeiten**: Das Wasser stieg langsam, und am Nachmittag
-          stand die Burg unter Wasser.“
+          Lies: „Am Strand bauten wir eine Burg. Dann merkten wir die **Gezeiten**: Mittags stieg das Wasser und schwemmte
+          die Burg weg, am Abend war der Strand wieder breit und trocken.“
       - type: single-choice
         id: uw-gezeiten
         text: "Was bedeutet „Gezeiten“ hier? Suche den Hinweis im Text."
         options:
           - text: "das regelmäßige Steigen und Fallen des Meeres"
             correct: true
-            info: "„Das Wasser stieg“ erklärt das Wort."
+            info: "Das Wasser stieg, und später war der Strand wieder trocken."
           - text: "die Uhrzeiten, zu denen der Strand öffnet"
             correct: false
             info: "Der Text spricht vom Wasser, nicht von Öffnungszeiten."
@@ -152,6 +152,9 @@ blocks:
             correct: false
             info: "Der Satz spricht nicht von Schmerzen."
         explanation: "Wortbausteine prüfst du immer am Satz."
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
       - type: vue-component
         id: uw-werkzeug
         component: Werkzeugkasten

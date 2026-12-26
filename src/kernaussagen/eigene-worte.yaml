@@ -16,7 +16,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein Kind soll erzählen, was in diesem Satz steht: „Im Herbst verstecken Eichhörnchen viele Nüsse.“
+          Ein Kind soll erzählen, was in einem Satz steht, ohne ihn vorzulesen.
       - type: single-choice
         id: ew-einstieg
         text: "Im Satz steht: „Im Herbst verstecken Eichhörnchen viele Nüsse.“ Welcher Satz sagt dasselbe mit anderen
@@ -43,7 +43,7 @@ blocks:
         text: |
           Die gute Antwort hat neue Wörter und denselben Sinn. Das gelingt leichter, wenn der Text nicht vor deinen Augen
           liegt. Decke ihn zu und sage laut, was drinstand. Dann decke ihn auf und vergleiche: Stimmt alles? Ist aus
-          „viele“ nicht „alle“ geworden? Ist es kurz? Fachwörter wie „Regenwurm“ darfst du übernehmen, ganze Satzstücke
+          „viele“ nicht „alle“ geworden? Ist es kurz? Namen wie „Regenwurm“ darfst du übernehmen, ganze Satzstücke
           nicht. Aus „Regenwürmer graben Gänge, durch die Luft in den Boden kommt“ wird zum Beispiel: „Die Wurmgänge lüften
           die Erde.“
 
@@ -85,21 +85,20 @@ blocks:
                 o2: eigen
       - type: single-choice
         id: ew-pruefen
-        text: "Jule hat gesagt: „Eichhörnchen mögen Winter.“ Im Text steht, dass sie Nüsse verstecken und im Winter
-          finden. Was stimmt?"
+        text: "Im Text steht: „Im Winter finden sie die Vorräte mit ihrem Geruchssinn wieder.“ Jule sagt: „Eichhörnchen finden ihre Nüsse, weil sie sich jede Stelle merken.“ Was stimmt?"
         options:
-          - text: "Alles richtig, es sind eigene Worte."
+          - text: "Den Weg hat Jule vertauscht: Laut Text hilft die Nase."
+            correct: true
+            info: "Vom Merken steht nichts im Text, er nennt den Geruchssinn."
+          - text: "Alles stimmt, denn es sind Jules eigene Worte."
             correct: false
             info: "Eigene Worte reichen nicht, der Sinn muss stimmen."
-          - text: "Jule hat etwas behauptet, das nicht im Text steht."
-            correct: true
-            info: "Über Vorlieben sagt der Text nichts."
-          - text: "Jule hätte besser den ganzen Satz aus dem Text abgeschrieben."
+          - text: "Falsch ist nur, dass Jule das Wort „Nüsse“ benutzt."
+            correct: false
+            info: "Ein Wort aus dem Text darfst du übernehmen."
+          - text: "Jule hätte den Satz aus dem Text abschreiben müssen."
             correct: false
             info: "Abschreiben ist nicht das Ziel."
-          - text: "Jule muss einen längeren Satz sagen."
-            correct: false
-            info: "Länge hilft nicht, wenn der Sinn nicht stimmt."
         explanation: "Prüfe: stimmt, kurz, eigene Worte."
       - type: ordering
         id: ew-zusammen
@@ -110,6 +109,9 @@ blocks:
           - "Er lockert die Erde, indem er Gänge anlegt."
           - "Aus verrottetem Laub macht er Nährstoffe für Pflanzen."
         explanation: "Die Zwischenüberschriften geben den Weg der Zusammenfassung vor."
+      - type: text
+        text: |
+          Ein Rückblick auf deinen ganzen Werkzeugkasten, auch auf frühere Werkzeuge:
       - type: vue-component
         id: ew-werkzeug
         component: Werkzeugkasten

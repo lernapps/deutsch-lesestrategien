@@ -25,16 +25,16 @@ blocks:
         id: lt-einstieg
         text: "Vier Kinder lesen den Aushang. Wer muss einen Satz Wort für Wort lesen?"
         options:
-          - text: "Emil will nur wissen, wann das Fest anfängt."
+          - text: "Emil will den Beginn des Festes nicht verpassen."
             correct: false
             info: "Emil braucht nur eine Uhrzeit. Die findet er, ohne jedes Wort zu lesen."
           - text: "Lea will verkaufen und dabei nichts falsch machen."
             correct: true
             info: "An „nur“ und „bis Mittwoch“ hängt, ob sie verkaufen darf."
-          - text: "Jana will wissen, ob der Zettel sie etwas angeht."
+          - text: "Jana will nicht den ganzen Zettel umsonst lesen."
             correct: false
             info: "Dafür reicht ein Blick auf Anfang und Thema."
-          - text: "Ben will nachsehen, ob es Torwandschießen gibt."
+          - text: "Ben will vom Torwandschießen nichts verpassen."
             correct: false
             info: "Ben sucht ein einzelnes Wort."
         explanation: "Derselbe Zettel, aber jedes Kind braucht etwas anderes."
