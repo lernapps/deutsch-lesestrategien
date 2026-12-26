@@ -68,15 +68,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Sachtexte lesen“
 
 - Selbsteinschätzung des Kapitels
-- „Die Bauteile eines Sachtextes“ · Aufgaben A17, A18, A19, A20
+- „Die Bauteile eines Sachtextes“ · Aufgaben A17, A18, A19
 - „Informationen finden“ · nicht abgefragt
 
 ### Kapitel „Tabellen und Diagramme lesen“
 
 - Selbsteinschätzung des Kapitels
-- „Tabellen lesen“ · Aufgaben A21, A22
-- „Säulen- und Balkendiagramme“ · Aufgaben A23
-- „Kreisdiagramme“ · Aufgaben A24
+- „Tabellen lesen“ · Aufgaben A20, A21
+- „Säulen- und Balkendiagramme“ · Aufgaben A22
+- „Kreisdiagramme“ · Aufgaben A23
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
@@ -96,11 +96,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A14: Aufgabe kw-sortieren der Seite „Die Kernaussage finden“
 - A15: Aufgabe ew-sortieren der Seite „In eigenen Worten wiedergeben“
 - A16: Aufgabe ew-sortieren der Seite „In eigenen Worten wiedergeben“
-- A17: Aufgabe bt-sortieren der Seite „Die Bauteile eines Sachtextes“
-- A18: Aufgabe bt-sortieren der Seite „Die Bauteile eines Sachtextes“
-- A19: Aufgabe bt-kasten der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A20: Aufgabe bt-titel der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe bt-einstieg der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe bt-kasten der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe bt-titel der Seite „Die Bauteile eines Sachtextes“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A20: Aufgabe tb-lesen der Seite „Tabellen lesen“
 - A21: Aufgabe tb-lesen der Seite „Tabellen lesen“
-- A22: Aufgabe tb-lesen der Seite „Tabellen lesen“
-- A23: Aufgabe sb-saeulen der Seite „Säulen- und Balkendiagramme“
-- A24: Aufgabe kd-anteil der Seite „Kreisdiagramme“
+- A22: Aufgabe sb-saeulen der Seite „Säulen- und Balkendiagramme“
+- A23: Aufgabe kd-anteil der Seite „Kreisdiagramme“
